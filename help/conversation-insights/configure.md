@@ -66,7 +66,7 @@ ht-degree: 17%
    | 字段 | 描述 |
    |---------|----------|
    | **[!UICONTROL 名称]** | 指定配置的名称。 |
-   | **[!UICONTROL 沙盒]** | 选择包含要添加到连接的提示、响应和反馈事件数据集的Experience Platform沙盒。 如果所选沙盒没有兼容的数据集可用，您会收到通知。 |
+   | **[!UICONTROL 沙盒]** | Select Experience Platform沙盒，其中包含您要添加到连接的提示、响应和反馈事件数据集。 如果所选沙盒没有兼容的数据集可用，您会收到通知。 |
 
 1. 在&#x200B;**[!UICONTROL 数据集]**&#x200B;部分中，指定以下信息：
 
@@ -74,9 +74,9 @@ ht-degree: 17%
 
    | 字段 | 描述 |
    |---------|----------|
-   | **[!UICONTROL 提示事件数据集]** | 选择包含提示事件数据的数据集。 |
-   | **[!UICONTROL 响应事件数据集]** | 选择包含响应事件数据的数据集。 |
-   | **[!UICONTROL 反馈事件数据集]** | 选择包含反馈事件数据的数据集。 |
+   | **[!UICONTROL 提示事件数据集]** | Select包含提示事件数据的数据集。 |
+   | **[!UICONTROL 响应事件数据集]** | Select包含响应事件数据的数据集。 |
+   | **[!UICONTROL 反馈事件数据集]** | Select包含反馈事件数据的数据集。 |
 
    当某个数据集同时包含提示和响应时，请为&#x200B;**[!UICONTROL 提示事件数据集]**&#x200B;和&#x200B;**[!UICONTROL 响应事件数据集]**&#x200B;选择相同的数据集。
 
@@ -85,7 +85,7 @@ ht-degree: 17%
    * 所有数据集都可用。
    * 您有Customer Journey Analytics [权限编辑连接](/help/technotes/access-control.md)。
 
-1. 在&#x200B;**[!UICONTROL 连接]**&#x200B;部分中，如果尚未配置任何连接，请使用&#x200B;**[!UICONTROL 选择连接]**&#x200B;以选择连接。
+1. 在&#x200B;**[!UICONTROL 连接]**&#x200B;部分中，如果尚未配置任何连接，请使用&#x200B;**[!UICONTROL Select连接]**&#x200B;选择连接。
 
    ![对话分析连接](assets/conversation-insights-configuration-connection.png)
 
@@ -93,44 +93,44 @@ ht-degree: 17%
 
    ![对话分析编辑连接](assets/conversation-insights-configuration-edit-connection.png)
 
-   在&#x200B;**[!UICONTROL 选择连接]**&#x200B;对话框中：
+   在&#x200B;**[!UICONTROL Select]**&#x200B;对话框中：
 
-   ![对话分析选择连接](assets/conversation-insights-configuration-select-connection.png)
+   ![对话分析Select连接](assets/conversation-insights-configuration-select-connection.png)
 
-   1. 选中要向其添加提示、响应和反馈事件数据集的连接旁边的复选框。
-   1. 选择&#x200B;**[!UICONTROL 使用连接]**。
+   1. Select要向其中添加提示、响应和反馈事件数据集的连接旁边的复选框。
+   1. Select **[!UICONTROL 使用连接]**。
 
    * 若要在要从中进行选择的连接列表中搜索，请使用![搜索](/help/assets/icons/Search.svg)字段。
    * 要配置要在表中显示的列，请选择![ColumnSetting](/help/assets/icons/ColumnSetting.svg)。 在&#x200B;**[!UICONTROL 自定义表]**&#x200B;对话框中，选择要显示的列。 然后选择&#x200B;**[!UICONTROL 应用]**。
 
-1. 在&#x200B;**[!UICONTROL 数据视图]**&#x200B;部分中，如果尚未配置任何数据视图，请选择&#x200B;**[!UICONTROL 选择数据视图]**&#x200B;以选择数据视图。
+1. 在&#x200B;**[!UICONTROL 数据视图]**&#x200B;部分中，如果尚未配置任何数据视图，请选择&#x200B;**[!UICONTROL Select数据视图]**&#x200B;以选择数据视图。
 
    如果数据视图已配置，请选择![编辑](/help/assets/icons/Edit.svg) **[!UICONTROL 编辑数据视图选择]**&#x200B;以重新配置数据视图选择。
 
-   在&#x200B;**[!UICONTROL 选择多个数据视图]**&#x200B;对话框中：
+   在&#x200B;**[!UICONTROL Select多个数据视图]**&#x200B;对话框中：
 
-   ![对话分析选择数据视图](assets/conversation-insights-configuration-select-data-views.png)
+   ![对话分析Select数据视图](assets/conversation-insights-configuration-select-data-views.png)
 
-   1. 选择要用于对话分析配置的一个或多个数据视图。
+   1. 您要用于“对话分析”配置的Select一个或多个数据视图。
 
-   1. 选择&#x200B;**[!UICONTROL 使用数据视图]**&#x200B;以使用数据视图。 选择“取消”即可取消。
+   1. Select **[!UICONTROL 使用数据视图]**&#x200B;以使用数据视图。 选择“取消”即可取消。
 
    * 若要在要从中进行选择的数据视图列表中搜索，请使用![搜索](/help/assets/icons/Search.svg)字段。
    * 要配置要在表中显示的列，请选择![ColumnSetting](/help/assets/icons/ColumnSetting.svg)。 在&#x200B;**[!UICONTROL 自定义表]**&#x200B;对话框中，选择要显示的列。 然后选择&#x200B;**[!UICONTROL 应用]**。
 
 1. 要完成配置，请执行以下操作：
 
-   * 为尚未创建的新配置选择&#x200B;**[!UICONTROL 放弃]**。
+   * 对于未创建的新配置，Select **[!UICONTROL 放弃]**。
 
-   * 对于要保存但不想为其创建项目（例如数据视图的更新）的新配置，请选择&#x200B;**[!UICONTROL 保存以供以后使用]**。 您可以稍后重新访问配置，并完成配置的实际创建。
+   * Select **[!UICONTROL 保存以供以后使用]**&#x200B;用于要保存的新配置，但不想为其创建项目（例如数据视图的更新）。 您可以稍后重新访问配置，并完成配置的实际创建。
 
-   * 选择&#x200B;**[!UICONTROL 创建]**&#x200B;以创建新配置。
+   * Select **[!UICONTROL 创建]**&#x200B;以创建新配置。
 
-   * 选择&#x200B;**[!UICONTROL 保存]**&#x200B;以保存修改的配置。
+   * Select **[!UICONTROL 保存]**&#x200B;以保存修改的配置。
 
-   * 选择&#x200B;**[!UICONTROL 还原]**&#x200B;以还原配置以重新生成配置的新混合数据集。
+   * Select **[!UICONTROL 恢复]**&#x200B;以恢复配置以重新生成配置的新混合数据集。
 
-   * 选择&#x200B;**[!UICONTROL 退出]**&#x200B;以忽略对配置的任何更改。
+   * Select **[!UICONTROL 退出]**&#x200B;以忽略对配置的任何更改。
 
 ## 混合规范
 
@@ -139,7 +139,7 @@ ht-degree: 17%
 >id="conversationinsights_blend_specification"
 >title="配置混合规范"
 >abstract="您必须先完成这个对话洞察配置，并且所有数据集均可用，以及您拥有可以编辑连接的 Customer Journey Analytics 权限，这样您才能编辑混合规范。"
->additional-url="https://experienceleague.adobe.com/zhHans/docs/analytics-platform/using/technotes/access-control" text="访问控制"
+>additional-url="https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/technotes/access-control" text="访问控制"
 
 
 >[!CONTEXTUALHELP]
@@ -155,7 +155,7 @@ ht-degree: 17%
 
 要指定混合对话：
 
-1. 选择&#x200B;**[!UICONTROL 配置混合规范]**。
+1. Select **[!UICONTROL 配置混合规范]**。
 
 1. 在&#x200B;**[!UICONTROL Blend规范]**&#x200B;对话框中，对于每个&#x200B;**[!UICONTROL 字段名称]**，查看建议的&#x200B;**[!UICONTROL 数据集入选者]**，并选择性地选择其他数据集。
 
@@ -173,7 +173,7 @@ ht-degree: 17%
 
    * 特定标识字段（如&#x200B;**[!UICONTROL 对话ID]**&#x200B;或&#x200B;**[!UICONTROL 转换ID]**）没有可用的&#x200B;**[!UICONTROL 数据集获胜者]**&#x200B;选择。
 
-1. 选择&#x200B;**[!UICONTROL 保存]**&#x200B;以保存规范。 选择&#x200B;**[!UICONTROL 取消]**&#x200B;以取消规范。
+1. Select **[!UICONTROL 保存]**&#x200B;以保存规范。 Select **[!UICONTROL 取消]**&#x200B;以取消规范。
 
 ## 数据视图验证
 
