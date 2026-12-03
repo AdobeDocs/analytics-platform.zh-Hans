@@ -41,9 +41,9 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 35c542234e621cd340f47015b1055d0729c963f2
 workflow-type: tm+mt
-source-wordcount: '2440'
+source-wordcount: '2441'
 ht-degree: 9%
 ---
 # Customer Journey Analytics护栏
@@ -165,10 +165,10 @@ ht-degree: 9%
 | 名称 | 值 | 限制类型 | 描述 |
 |---|--:|---|---|
 | 字段 | 10,000 | 系统强制的护栏 | 数据集中每行属性或字段的最大数量。 |
-| 唯一字符串 | 1000万 — 10亿 | 系统强制的护栏 | 每个查找数据集的最大唯一键数。 依赖于Customer Journey Analytics包（请参阅产品描述）。<ul><li>基金会：1000万。</li><li>选择：1亿。</li><li>Prime：2.5亿。</li><li>Ultimate：10亿</li><ul> |
+| 唯一字符串 | 1000万 — 10亿 | 系统强制的护栏 | 每个查找数据集的最大唯一键数。 依赖于Customer Journey Analytics包（请参阅产品描述）。<ul><li>基金会：1000万。</li><li>Select：1亿。</li><li>Prime：2.5亿。</li><li>Ultimate：10亿</li><ul> |
 | 每人行数 | 100万 | 系统强制的护栏 | 连接内给定月份中每个唯一人员ID的最大行数。 |
 | 每日行数 | 25亿 | 性能护栏 | 连接中每天的最大平均行数。 |
-| 每年每个连接的行数 | 因分配的数据中心而异（有关更多信息，请参阅描述） | 性能护栏 | 连接中每年的行数限制。 下面列出的限制自2026年1月20日起生效，并可能会随着时间的推移而增加，以允许每个连接有更多的行。 <p>行限制因您分配的数据中心而异，如下所示：</p><ul><li>**美国Azure（美国客户的默认设置）**：约5000亿（约每月420亿）</li><li>**美国AWS（按美国客户要求提供）**：约300亿（约每月25亿）</li><li>**阿姆斯特丹**：约2000亿（约每月165亿）</li><li>**所有其他数据中心**：250亿（大约每月20亿）</li></ul><p>如果您希望超过这些限制并希望避免性能下降问题，请联系您的Adobe客户团队以讨论替代配置。</p><p>组织可以在最初实施AEP+应用程序时选择其数据中心。 此决策通常基于每个客户自己的数据驻留要求。 选择数据中心时，应考虑所有AEP+Apps用例（不只是Customer Journey Analytics中的行卷）。</p><p>有关如何查看您被分配到哪个数据中心的信息，请参阅[Customer Journey Analytics托管位置](/help/technotes/data-centers.md)。</p> |
+| 每年每个连接的行数 | 因分配的数据中心而异（有关更多信息，请参阅描述） | 性能护栏 | 连接中每年的行数限制。 下面列出的限制可能会随着时间的推移而增加，以允许每个连接有更多的行。 <p>行限制因您分配的数据中心而异，如下所示：</p><ul><li>**美国Azure（美国客户的默认设置）**：约5000亿（约每月420亿）</li><li>**美国AWS（按美国客户要求提供）**：约2500亿（约每月210亿）</li><li>**阿姆斯特丹**：约2500亿（约每月210亿）</li><li>**加拿大**：约2500亿（约每月210亿）</li><li>**所有其他数据中心**：250亿（大约每月20亿）</li></ul><p>如果您希望超过这些限制并希望避免性能下降问题，请联系您的Adobe客户团队以讨论替代配置。</p><p>组织可以在最初实施AEP+应用程序时选择其数据中心。 此决策通常基于每个客户自己的数据驻留要求。 选择数据中心时，应考虑所有AEP+Apps用例（不只是Customer Journey Analytics中的行卷）。</p><p>有关如何查看您被分配到哪个数据中心的信息，请参阅[Customer Journey Analytics托管位置](/help/technotes/data-centers.md)。</p> |
 | 行大小 | 2 | 性能护栏/系统强制的护栏 | 摄取到Customer Journey Analytics的每行数据的平均大小(KB)（软限制）。 行大小的静态限制由Experience Platform中用于数据摄取的护栏决定。 |
 
 {style="table-layout:auto"}

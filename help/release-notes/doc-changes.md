@@ -55,9 +55,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: a46dfefa38e5c4d7f4daa51871b4de75bf5304e1
+source-git-commit: 35c542234e621cd340f47015b1055d0729c963f2
 workflow-type: tm+mt
-source-wordcount: '7516'
+source-wordcount: '7541'
 ht-degree: 91%
 ---
 
@@ -69,6 +69,8 @@ Customer Journey Analytics 文档自创建以来进行了以下更新。
 
 | 功能 | 描述 |
 |---|---|
+| **2026年12月** | |
+| 每年每个连接的行数的护栏 | 对于某些数据中心，更新了每年[&#128279;](/help/technotes/guardrails.md#data-transfer-limits)每个连接行数的护栏，上限较高。 |
 | **2026年11月** | |
 | 升级到Customer Journey Analytics时使用合作者 | 更新了[从Adobe Analytics升级到Customer Journey Analytics](/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md)，其中包含指向新Adobe CX Enterprise Coworker功能的链接，如生成升级步骤和验证数据。 |
 | 指标去重范围 | 删除了将[量度的重复数据删除范围设置为“人员](/help/data-views/component-settings/metric-deduplication.md)”时所应用的警告，该设置表明已使用完整的日历月评估该量度。 对于将重复数据删除范围设置为“人员”的量度，重复数据删除现在仅适用于选定的报表窗口。 |
