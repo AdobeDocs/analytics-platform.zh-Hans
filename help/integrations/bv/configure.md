@@ -15,9 +15,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e3958dfbad19f5fdd78b2755817d21afad8f8e84
+source-git-commit: 44c643e04886e54c2b3c76133d9a0aee8afea923
 workflow-type: tm+mt
-source-wordcount: '2118'
+source-wordcount: '2154'
 ht-degree: 0%
 ---
 # 设置和配置入站集成
@@ -40,7 +40,7 @@ ht-degree: 0%
 1. 品牌可见度正在接收和检测相关站点的日志。 然后，便可以在Experience Platform的Adobe Brand Visibility源中选择该站点。
 
 BYOCDN日志转发提供用于自动代理流量分析的服务器端CDN请求数据。 数据并不依赖于浏览器中运行的JavaScript标记。 必需
-CDN日志馈送可确保下游摘要数据集包含预期的品牌可见度代理流量数据。 有关详细信息，请参阅[BYOCDN日志转发引用](https://experienceleague.adobe.com/zh-hans/docs/brand-visibility/using/log-forwarding/log-forwarding-overview)。
+CDN日志馈送可确保下游摘要数据集包含预期的品牌可见度代理流量数据。 有关详细信息，请参阅[BYOCDN日志转发引用](https://experienceleague.adobe.com/en/docs/brand-visibility/using/log-forwarding/log-forwarding-overview)。
 
 ### 所需信息
 
@@ -126,15 +126,15 @@ Brand Visibility使用CDN访问日志来识别来自机器人和自动代理的�
 1. 在Experience Platform中，选择要存储数据集的沙盒。 网站只能分配一次，因此请确保此沙盒是您想要的。
 1. 依次转到&#x200B;**[!UICONTROL 源]**、**[!UICONTROL 目录]**&#x200B;和Adobe应用程序。 在&#x200B;**[!UICONTROL Adobe Brand Visibility]**&#x200B;卡上，首次选择&#x200B;**[!UICONTROL 设置]**。 之后，卡会显示&#x200B;**[!UICONTROL 添加数据]**。
 
-   ![从源中选择品牌可见度](assets/aep-sources-select-bv.png)
+   ![来自源的品牌可见度](assets/aep-sources-select-bv.png)
 
-1. 选择&#x200B;**[!UICONTROL 添加数据]**。
+1. Select **[!UICONTROL 添加数据]**。
 
    ![将数据添加到品牌可见度源](assets/aep-sources-bv-add-data.png)
 
-1. 在➊ **[!UICONTROL 选择数据]**&#x200B;步骤中：
+1. 在➊ **[!UICONTROL Select数据]**&#x200B;步骤中：
 
-   1. 从&#x200B;**[!UICONTROL 站点名称]**&#x200B;表中选择站点。 将站点分配给数据流后，您将无法在该沙盒或任何其他沙盒中再次选择站点。
+   1. 从&#x200B;**[!UICONTROL 站点名称]**&#x200B;表Select站点。 将站点分配给数据流后，您将无法在该沙盒或任何其他沙盒中再次选择站点。
 
       ![品牌可见度源配置的步骤1](assets/bv-source-step-1.png)
 
@@ -182,7 +182,7 @@ Brand Visibility使用CDN访问日志来识别来自机器人和自动代理的�
 
    创建数据流后：
    1. 登录到&#x200B;**[!UICONTROL Experience Platform]**。
-   1. 选择您在其中创建数据流的沙盒。
+   1. Select您在其中创建数据流的沙盒。
    1. 在&#x200B;**[!UICONTROL 数据集]**&#x200B;中找到品牌可见度网站的数据集。
    1. 确认数据集与预期的品牌可见度站点关联。
    1. 记录&#x200B;**[!UICONTROL 数据集ID]**&#x200B;并链接&#x200B;**[!UICONTROL 架构]**。
@@ -210,7 +210,7 @@ Brand Visibility使用CDN访问日志来识别来自机器人和自动代理的�
    数据集成为连接的一部分后：
    1. 登录Customer Journey Analytics。
    1. [创建新数据视图或编辑与预期报告用例关联的数据视图](/help/data-views/create-dataview.md)。
-   1. 选择包含托管品牌可见度数据集的连接。
+   1. Select包含托管品牌可见度数据集的连接。
    1. 将所需的架构字段添加为维度或量度。
    1. 包括计划分析所需的字段，例如：
       * **[!UICONTROL CDN机器人类型]**
@@ -307,3 +307,8 @@ Brand Visibility使用CDN访问日志来识别来自机器人和自动代理的�
 * 您已将数据集添加到预期的CJA连接。
 * 您已配置相关的CJA数据视图组件。
 
+>[!MORELIKETHIS]
+>
+>* [Adobe Brand Visibility源连接器](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/bv)
+>* [将Adobe Brand Visibility连接到Experience Platform](https://experienceleague.adobe.com/en/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/bv)
+>
