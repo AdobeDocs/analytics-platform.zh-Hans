@@ -22,16 +22,16 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 88e67c92fc170b340149c9ab73ad5eea2122da2b
+source-git-commit: 2a6805aeba3616c6567aa642dcb4b7e1a92baaa5
 workflow-type: tm+mt
-source-wordcount: '1960'
-ht-degree: 1%
+source-wordcount: '1936'
+ht-degree: 0%
 ---
 # 使用同事的产品内体验
 
->[!AVAILABILITY]
+>[!NOTE]
 >
->本部分描述的功能处于发布的有限测试阶段，因此可能在您的环境中尚不可用。 此外，Co-worker使用生成人工智能，这会产生不准确或意外的结果。 在对其采取行动或共享项目之前，请查看同事的响应以及它对您的项目所做的任何更改。
+>Co-worker使用创新型人工智能，这会产生不准确或意外的结果。 在对其采取行动或共享项目之前，请查看同事的响应以及它对您的项目所做的任何更改。
 
 Co-worker的产品内体验位于Analysis Workspace右侧的聊天面板中。 同事使用打开的项目作为上下文，因此您可以询问有关分析的问题或让同事构建项目，而无需解释其中包含的内容。
 
@@ -118,7 +118,7 @@ FOLLOW-UP: Coworker permissions are still being finalized. The Coworker permissi
 
 1. 在Customer Journey Analytics中，打开现有的Workspace项目或创建新项目。
 
-1. 选择标题右上角的&#x200B;**同事**&#x200B;图标![询问同事](/help/assets/icons/coworker.svg)以打开同事聊天面板。
+1. Select标题右上角的&#x200B;**同事**&#x200B;图标![询问同事](/help/assets/icons/coworker.svg)以打开同事聊天面板。
 
 1. 在聊天面板中，描述您希望同事做什么。
 
@@ -153,7 +153,7 @@ FOLLOW-UP: Coworker permissions are still being finalized. The Coworker permissi
 
 1. 在Customer Journey Analytics中，打开现有的Workspace项目或创建新项目。
 
-1. 选择标题右上角的&#x200B;**同事**&#x200B;图标![询问同事](/help/assets/icons/coworker.svg)以打开同事聊天面板。
+1. Select标题右上角的&#x200B;**同事**&#x200B;图标![询问同事](/help/assets/icons/coworker.svg)以打开同事聊天面板。
 
 1. 在聊天面板中，描述您希望同事做什么。
 
