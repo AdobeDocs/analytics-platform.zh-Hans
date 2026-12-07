@@ -104,7 +104,7 @@ Content Analytics 事件由以下各项组成：
 Content Analytics 事件按以下序列收集：
 
 1. [录制的视图或单击](#recorded-view-or-click)。
-1. 用于发送Content Analytics事件](#trigger-to-send-a-content-analytics-event)的[触发器。
+1. 用于发送Content Analytics事件[&#128279;](#trigger-to-send-a-content-analytics-event)的触发器。
 
 Content Analytics按此顺序收集数据，而不是收集视图或单击操作，即在收集视图或单击操作之后立即单独收集事件。 这种收集Content Analytics数据的方法还可以减少收集的数据量。
 
@@ -163,7 +163,7 @@ Content Analytics通过以下方式处理Web渠道的身份：
 * 不支持基于字段的拼合，因为架构由系统管理。 要支持基于字段的拼合，您无法将其他字段添加到该架构。
 
 
-要确保在字段级别正确拼接Content Analytics标识数据和Web SDK标识数据，请在事件发送](https://experienceleague.adobe.com/en/docs/experience-platform/collection/js/commands/configure/onbeforeeventsend){target="_blank"}回调之前修改Web SDK [。
+要确保在字段级别正确拼接Content Analytics标识数据和Web SDK标识数据，请在事件发送[&#128279;](https://experienceleague.adobe.com/en/docs/experience-platform/collection/js/commands/configure/onbeforeeventsend){target="_blank"}回调之前修改Web SDK 。
 
 1. 导航至包含 Adobe Experience Platform Web SDK 扩展和 Adobe Content Analytics 扩展的&#x200B;**[!UICONTROL 标记]**&#x200B;属性。
 1. 选择![插件](/help/assets/icons/Plug.svg)**[!UICONTROL 扩展]**。
