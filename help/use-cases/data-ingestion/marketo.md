@@ -47,31 +47,31 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 9d4f64103cb8a270fd34e2ff4b55806b83fb3215
 workflow-type: tm+mt
-source-wordcount: '1476'
-ht-degree: 9%
+source-wordcount: '1497'
+ht-degree: 7%
 ---
 # 报告Marketo Engage数据
 
-您可以利用Experience Platform中提供的Marketo Engage数据集，为B2B营销人员提供有价值的分析和报表解决方案。 然后在Customer Journey Analytics中报告这些数据集。
+要向B2B营销人员提供有价值的分析和报表解决方案，请利用Experience Platform中提供的Marketo Engage数据集。 然后在Customer Journey Analytics中报告这些数据集。
 
 请注意：
 
 * Marketo Engage报表最适合直接在Marketo中衡量和优化营销项目，具有快速、规范性并且便于营销人员使用。
-* Customer历程分析为跨越多个渠道、产品和业务部门的客户历程提供了一个更广泛的、可自定义的分析解决方案，其中包括但不限于Marketo数据。
+* Customer Journey Analytics为客户历程提供了一个范围更广、可自定义的分析解决方案，该解决方案涵盖多个渠道、产品和业务部门，包括但不限于Marketo数据。
 
 有关详细信息，请参阅[报表比较](#reporting-comparison)。
 
 >[!NOTE]
 >
->您可以考虑[Customer Journey Analytics B2B edition](/help/getting-started/cja-b2b-edition.md)以从Marketo Engage数据中获取更多的价值。 您可以将Marketo Engage数据集与帐户和查找数据集结合使用。 并报告Customer Journey Analytics B2B edition中的客户和机会级别。
+>考虑[Customer Journey Analytics B2B edition](/help/getting-started/cja-b2b-edition.md)，以便从Marketo Engage数据中获取更多的价值。 您可以将Marketo Engage数据集与帐户和查找数据集结合使用。 并报告Customer Journey Analytics B2B edition中的客户和机会级别。
 >
 
 
 要在Customer Journey Analytics中报告Marketo Engage数据，请执行以下步骤：
 
-+++选择ID策略
++++Select ID策略
 
 如果要将Marketo活动数据摄取到Customer Journey Analytics，您需要选择适当的ID策略，以确保Marketo数据可以链接到Customer Journey Analytics数据。
 
@@ -96,16 +96,18 @@ Marketo数据本身不包含ECID，但ECID字段可以添加为随`munchkin.js`�
 基于图形的拼合是链接Marketo和Customer Journey Analytics数据的可行解决方案，原因如下：
 
 * Web事件数据的每行都有一个永久性ID（例如，ECID）。
-* Marketo数据通过Munckin ID、ECID和电子邮件在数据中包含可靠的ID。
+* Marketo数据通过Munchkin ID、ECID和电子邮件包含可靠的ID。
 * 基于图形的拼接可决定性地将ECID与Munchkin ID、电子邮件或Marketo数据中任何其他可用的ID连接起来。
 * 基于图形的拼接使用明确配置的身份图形链接规则和命名空间。
 
-要验证此ID策略，您应该运行基于受控图形的拼合试点。
+要验证此ID策略，请运行受控的基于图形的拼合试点。
 
-1. 将ECID添加为Marketo中的自定义字段，并将该自定义字段添加到munckin.js客户端JavaScript代码中，以进行Marketo Engage数据收集。
+1. 将ECID添加为Marketo中的自定义字段，并将该自定义字段添加到munchkin.js客户端JavaScript代码中，以进行Marketo Engage数据收集。
 1. 设置一个临时客户历程连接，该连接至少包含一个Marketo数据集和一个Web事件数据集。
-1. 定义一个狭窄的数据范围，以引入有限但可表示的数据量。
+1. 定义狭窄的数据范围以导入有限但可表示的数据量。
 1. 在Workspace中设置数据视图和报表来验证拼合。 有关更多信息，请参阅下面的步骤。
+
+要提供更稳定的数据摄取和身份管理行为，请参阅Experience Platform文档中的[将ECID映射从人员数据集迁移到Activity数据集](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/sources/connectors/adobe-applications/marketo/migration){target="_blank"}。
 
 +++
 
@@ -117,7 +119,7 @@ Marketo数据本身不包含ECID，但ECID字段可以添加为随`munchkin.js`�
 
 +++将Marketo数据摄取到Adobe Experience Platform
 
-使用[Marketo Engage连接器](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/sources/connectors/adobe-applications/marketo/marketo)将数据从Marketo引入Experience Platform，并使用Experience Platform应用程序使这些数据保持最新。
+使用[Marketo Engage连接器](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/sources/connectors/adobe-applications/marketo/marketo)将数据从Marketo传送到Experience Platform，并使用Experience Platform应用程序使这些数据保持最新。
 
 +++
 
@@ -130,13 +132,13 @@ Marketo数据本身不包含ECID，但ECID字段可以添加为随`munchkin.js`�
 
 +++创建一个或多个数据视图
 
-[数据视图](/help/data-views/data-views.md) 是 Customer Journey Analytics 专属的容器，通过它，可决定如何解释来自连接的数据。 它指定所有可在 Analysis Workspace 中找到的维度和量度，在本例中，特指 Marketo 的量度和维度。 它还指定这些维度和量度从哪些列获取数据。 为准备 Analysis Workspace 中的报表而定义数据视图。
+[数据视图](/help/data-views/data-views.md) 是 Customer Journey Analytics 专属的容器，通过它，可决定如何解释来自连接的数据。 它指定了Analysis Workspace中可用的所有维度和指标，包括特定于Marketo的指标和维度。 它还指定这些维度和量度从哪些列获取数据。 数据视图是为在Analysis Workspace中生成报表而定义的。
 
 +++ 
 
 +++Analysis Workspace中的报表
 
-您可以探索的一个用例是：2020年4月至6月，潜在客户访问了多少网页？
+要探索的一个用例是：2020年4月至6月，潜在客户访问了多少网页？
 
 1. 打开 [Analytics Workspace](/help/analysis-workspace/home.md) 并创建新项目。
 拥有B2B/B2P CDP的客户可以在Customer Journey Analytics中进行B2C风格分析。 B2B 对象尚不可用。
@@ -153,7 +155,7 @@ Marketo数据本身不包含ECID，但ECID字段可以添加为随`munchkin.js`�
 
    ![自由格式表，显示事件和workEmail.Address及网页视图。](../assets/marketo-freeform2.png)
 
-Customer Journey Analytics中的Marketo Engage数据可能与您在Marketo Engage中的报表中看到的不同。
+Customer Journey Analytics中的Marketo Engage数据可能与Marketo Engage中的报表不同。
 
 +++
 
@@ -180,7 +182,7 @@ Customer Journey Analytics是基于Adobe Experience Platform构建的高级跨�
 * 跨多个渠道和接触点的高级客户历程映射。
 * 在线和离线数据的复杂分段和混合。
 * 用于执行级别和运营报告的自定义KPI仪表板。
-* 全面归因建模（不仅限于数字或电子邮件）。
+* 归因建模（数字或电子邮件之外）。
 
 
 ### Marketo Engage
@@ -190,7 +192,7 @@ Marketo Engage提供了着重于营销自动化KPI、项目和营销活动测量
 #### 关键功能
 
 * **本机营销分析**：电子邮件、登陆页面、营销活动、潜在客户、商机、管道和收入归因的标准报表（首次联系、最近联系、多点联系）。
-* **高级BI分析（加载项）**：拖放、点击式自定义Report Builder以分析项目/帐户/商机数据（请参阅最近的高级BI分析概述）。
+* **高级BI Analytics（加载项）**：拖放、点击式自定义Report Builder以分析项目/帐户/商机数据（请参阅最近的高级BI Analytics概述）。
 * **预建功能板**：对于营销活动效果、渠道效果、管道/收入贡献。
 * **项目和渠道分析**：特定于Marketo管理的历程的归因和ROI。
 * **以营销为中心**：重点关注那些需要提高营销funnel透明度的用户：电子邮件统计信息、表单、智能营销活动和收入影响。
