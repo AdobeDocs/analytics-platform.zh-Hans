@@ -205,7 +205,7 @@ ht-degree: 90%
 
 >[!BEGINSHADEBOX]
 
-观看演示视频的![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [连接到数据源](https://experienceleague.adobe.com/zh-hans/docs/customer-journey-analytics-learn/tutorials/connections/connecting-customer-journey-analytics-to-data-sources-in-platform){target="_blank"}。
+观看演示视频的![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg)[连接到数据源](https://experienceleague.adobe.com/en/docs/customer-journey-analytics-learn/tutorials/connections/connecting-customer-journey-analytics-to-data-sources-in-platform){target="_blank"}。
 
 >[!ENDSHADEBOX]
 
@@ -241,7 +241,7 @@ ht-degree: 90%
 
 ### Customer Journey Analytics
 
-在&#x200B;**[!UICONTROL 连接]** > **[!UICONTROL *连接的名称&#x200B;*]**&#x200B;屏幕中：
+在&#x200B;**[!UICONTROL 连接]** > **[!UICONTROL *连接的名称&#x200B;*]**屏幕中：
 
 ![无标题连接设置](assets/create-conn1.png)
 
@@ -262,7 +262,7 @@ ht-degree: 90%
    | 列 | 描述 |
    |---|---|
    | **[!UICONTROL 数据集名称]** | 选择您要提取到 Customer Journey Analytics 的一个或多个数据集，并选择&#x200B;**[!UICONTROL 添加。]**<p>（如果您有许多数据集可供选择，可以使用数据集列表上方的搜索数据集搜索栏搜索正确的数据集。） |
-   | ![更多](/help/assets/icons/More.svg) | 选择![更多](/help/assets/icons/More.svg)，可打开选定数据集的上下文菜单。 根据数据集（的类型），您可以选择：<ul><li>![CrossSize75](/help/assets/icons/CrossSize400.svg)  **[!UICONTROL 删除数据集]**，以[删除一个数据集](#delete-a-dataset)。</li><li>![编辑](/help/assets/icons/Edit.svg) **[!UICONTROL 编辑数据集]**，以[编辑一个数据集](#edit-a-dataset)。</li><li>![历史记录](/help/assets/icons/History.svg) **[!UICONTROL 过去的回填]**，以显示[&#128279;](#past-backfills)数据集过去的回填。 |
+   | ![更多](/help/assets/icons/More.svg) | 选择![更多](/help/assets/icons/More.svg)，可打开选定数据集的上下文菜单。 根据数据集（的类型），您可以选择：<ul><li>![CrossSize75](/help/assets/icons/CrossSize400.svg)  **[!UICONTROL 删除数据集]**，以[删除一个数据集](#delete-a-dataset)。</li><li>![编辑](/help/assets/icons/Edit.svg) **[!UICONTROL 编辑数据集]**，以[编辑一个数据集](#edit-a-dataset)。</li><li>![历史记录](/help/assets/icons/History.svg) **[!UICONTROL 过去的回填]**，以显示](#past-backfills)数据集过去的回填[。 |
    | **[!UICONTROL 上次更新时间]** | 仅对于事件数据集，此设置会自动设置为 Experience Platform 中基于事件的架构的默认时间戳字段。 “N/A”表示该数据集不包含数据。 |
    | **[!UICONTROL 记录数]** | Experience Platform 中数据集上个月的总记录数。 |
    | **[!UICONTROL 架构]** | 在 Adobe Experience Platform 中创建数据集所依据的[架构。](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/xdm/schema/composition) |
@@ -282,7 +282,7 @@ ht-degree: 90%
 
 [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}
 
-在&#x200B;**[!UICONTROL 连接]** > **[!UICONTROL *连接的名称&#x200B;*]**&#x200B;屏幕中：
+在&#x200B;**[!UICONTROL 连接]** > **[!UICONTROL *连接的名称&#x200B;*]**屏幕中：
 
 ![无标题连接设置](assets/create-conn1-b2b.png)
 
@@ -305,7 +305,7 @@ ht-degree: 90%
    | 列 | 描述 |
    |---|---|
    | **[!UICONTROL 数据集名称]** | 选择您要提取到 Customer Journey Analytics 的一个或多个数据集，并选择&#x200B;**[!UICONTROL 添加。]**<p>（如果您有许多数据集可供选择，可以使用数据集列表上方的搜索数据集搜索栏搜索正确的数据集。） |
-   | ![更多](/help/assets/icons/More.svg) | 选择![更多](/help/assets/icons/More.svg)，可打开选定数据集的上下文菜单。 根据数据集（的类型），您可以选择：<ul><li>![CrossSize75](/help/assets/icons/CrossSize400.svg)  **[!UICONTROL 删除数据集]**，以[删除一个数据集](#delete-a-dataset)。</li><li>![编辑](/help/assets/icons/Edit.svg) **[!UICONTROL 编辑数据集]**，以[编辑一个数据集](#edit-a-dataset)。</li><li>![历史记录](/help/assets/icons/History.svg) **[!UICONTROL 过去的回填]**，以显示[&#128279;](#past-backfills)数据集过去的回填。 |
+   | ![更多](/help/assets/icons/More.svg) | 选择![更多](/help/assets/icons/More.svg)，可打开选定数据集的上下文菜单。 根据数据集（的类型），您可以选择：<ul><li>![CrossSize75](/help/assets/icons/CrossSize400.svg)  **[!UICONTROL 删除数据集]**，以[删除一个数据集](#delete-a-dataset)。</li><li>![编辑](/help/assets/icons/Edit.svg) **[!UICONTROL 编辑数据集]**，以[编辑一个数据集](#edit-a-dataset)。</li><li>![历史记录](/help/assets/icons/History.svg) **[!UICONTROL 过去的回填]**，以显示](#past-backfills)数据集过去的回填[。 |
    | **[!UICONTROL 上次更新时间]** | 仅对于事件数据集，此设置会自动设置为 Experience Platform 中基于事件的架构的默认时间戳字段。 “N/A”表示该数据集不包含数据。 |
    | **[!UICONTROL 记录数]** | Experience Platform 中数据集上个月的总记录数。 |
    | **[!UICONTROL 架构]** | 在 Adobe Experience Platform 中创建数据集所依据的[架构。](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/xdm/schema/composition) |
@@ -532,7 +532,7 @@ ht-degree: 90%
 |---|---|---|---|---|
 | **[!UICONTROL 事件]** | 表示时间事件的数据。 例如，网站访问量、互动量、交易量、POS 数据、调查数据、广告展示数据等等。 该数据可能是典型的点击流数据，带有客户 ID 或 Cookie ID 以及时间戳。 对于事件数据，您可以灵活地使用哪个ID作为人员ID。 | 设置为 [!UICONTROL Experience Platform] 中基于事件的架构的默认时间戳字段。 | 任何一个基于 XDM 类且具有&#x200B;*时间序列*&#x200B;行为的内置或自定义架构。 示例包括 *XDM 体验事件*&#x200B;或&#x200B;*XDM 决策事件*。 | 您可以选取您想要包含的人员 ID 或帐户 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}。 在Experience Platform中定义的每个数据集架构，可以拥有自己定义的一个或多个身份集，并与身份命名空间关联。 这些标识中的任何一个都可以用作人员 ID 或帐户 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}。 示例包括 Cookie ID、拼接 ID、用户 ID、跟踪代码、帐户 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}等。 |
 | **[!UICONTROL 查找]** | 您可以将数据集添加为所有数据集类型中的字段查找：轮廓、查找和事件数据集（后者始终受支持）。 此附加功能扩展了 Customer Journey Analytics 的能力，以支持包括 B2B 在内的复杂数据模型。 此数据用于查找在事件、轮廓或查找数据中找到的值或键。 您最多可以添加三级查找。 例如，您可以上传将事件数据中的数字 ID 映射到产品名称的查找数据。 有关示例，请参阅 [B2B 示例](/help/use-cases/b2b/example.md)。 <br/><br/>**注释**： <ul><li>[派生字段](/help/data-views/derived-fields/derived-fields.md)不能用作连接内查找的匹配键。</li><li>[客户管理的密钥](/help/privacy/cmk.md)和[临时数据集](#ad-hoc-dataset)不支持大型查找。</li></ul> | 不适用 | 任何基于 XDM 类且具有&#x200B;*记录*&#x200B;行为的内置或自定义架构，*XDM 个体轮廓*&#x200B;类除外。 | 不适用 |
-| **[!UICONTROL 轮廓]** | [!UICONTROL 事件]数据中应用于您的帐户、人员、用户或客户的数据。 例如，允许您上传关于客户的 CRM 数据。 | 不适用 | 任何基于 *XDM 个体轮廓*&#x200B;类的内置或自定义架构。 | 您可以选取您想要包含的人员 ID/帐户 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}。 在 [!DNL Experience Platform] 中定义的每个数据集（摘要数据集除外）都定义了自己的一组或多组人员 ID 或帐户 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}。 例如，Cookie ID、拼接 ID、用户 ID、跟踪代码、帐户 ID 等。<br>![人员 ID &#x200B;](assets/person-id.png)**注意**：如果您创建的连接包含具有不同 ID 的数据集，报告会反映这一点。 要合并数据集，您需要使用相同的人员 ID 或帐户 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}。 |
+| **[!UICONTROL 轮廓]** | [!UICONTROL 事件]数据中应用于您的帐户、人员、用户或客户的数据。 例如，允许您上传关于客户的 CRM 数据。 | 不适用 | 任何基于 *XDM 个体轮廓*&#x200B;类的内置或自定义架构。 | 您可以选取您想要包含的人员 ID/帐户 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}。 在 [!DNL Experience Platform] 中定义的每个数据集（摘要数据集除外）都定义了自己的一组或多组人员 ID 或帐户 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}。 例如，Cookie ID、拼接 ID、用户 ID、跟踪代码、帐户 ID 等。<br>![人员 ID ](assets/person-id.png)**注意**：如果您创建的连接包含具有不同 ID 的数据集，报告会反映这一点。 要合并数据集，您需要使用相同的人员 ID 或帐户 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}。 |
 | **摘要** | 不与任何人员 ID 相关联的时间序列数据。 摘要数据代表不同聚合级别的聚合数据，例如活动。 您可以在 Customer Journey Analytics 中使用这些数据来支持各种用例。 有关更多信息，请参阅[摘要数据](/help/data-views/summary-data.md)。 | 自动设置为 Experience Platform 中基于事件的摘要量度架构的默认时间戳字段。 仅支持每小时或每天的粒度。 | 任何基于 *XDM 摘要量度*&#x200B;类的内置或自定义架构。 | 不适用 |
 
 或者，上面列出的数据集类型也可以基于一个临时架构或关系架构，而不是基于 XDM 的一般架构。
@@ -560,7 +560,7 @@ ht-degree: 90%
 
    | 列 | 描述 |
    |---|---|
-   | **[!UICONTROL 数据集]** | 数据集的名称。 选择名称即可将您定向到 Experience Platform 中的数据集。 选择![信息大纲](/help/assets/icons/InfoOutline.svg)以显示包含数据集更多详细信息的弹出窗口。 您可以选择 **[!UICONTROL 在 Platform 中编辑]** 以直接在 Experience Platform 中编辑数据集。 |
+   | **[!UICONTROL 数据集]** | 数据集的名称。 选择名称即可将您定向到 Experience Platform 中的数据集。 Select ![信息大纲](/help/assets/icons/InfoOutline.svg)以显示包含数据集更多详细信息的弹出窗口。 您可以选择 **[!UICONTROL 在 Platform 中编辑]** 以直接在 Experience Platform 中编辑数据集。 |
    | **[!UICONTROL 数据集类型]** | 数据集的类型：[事件](#event-dataset)、[轮廓](#profile-dataset)、[查找](#lookup-dataset)、[摘要](#summary-dataset)、[临时](#ad-hoc-dataset)或[关系](#relational-dataset)。 |
    | **[!UICONTROL 记录数]** | Experience Platform 中数据集上个月的总记录数。 |
    | **[!UICONTROL 架构]** | 数据集的架构。 选择名称即可转到 Experience Platform 中的架构。 |
@@ -593,11 +593,11 @@ ht-degree: 90%
    * 要显示表中每个列的命名空间，请启用&#x200B;**[!UICONTROL 显示列命名空间]**。
    * 要在示例数据中搜索，请使用![搜索](/help/assets/icons/Search.svg)。
    * 要配置要显示的列，请选择![ColumnSetting](/help/assets/icons/ColumnSetting.svg)。 <br/>在&#x200B;**[!UICONTROL 自定义表]**&#x200B;对话框中：
-     1. 选择要显示在表中的列。
-     1. 选择&#x200B;**[!UICONTROL 应用]**&#x200B;以应用选择，或选择&#x200B;**[!UICONTROL 取消]**&#x200B;以取消选择。
+     1. Select要在表格中显示的列。
+     1. Select **[!UICONTROL 应用]**&#x200B;以应用选择，或&#x200B;**[!UICONTROL 取消]**&#x200B;以取消选择。
    * 要显示包含数组或对象数据的列的数据，请选择&#x200B;**[!UICONTROL 值]**。
 
-   **[!UICONTROL 数据集信息]**&#x200B;窗格显示有关数据集的详细信息。 选择&#x200B;**[!UICONTROL 架构]**&#x200B;或&#x200B;**[!UICONTROL 数据集]**&#x200B;的值，以在新浏览器选项卡中打开Experience Platform中的相关界面。
+   **[!UICONTROL 数据集信息]**&#x200B;窗格显示有关数据集的详细信息。 使用&#x200B;**[!UICONTROL 架构]**&#x200B;或&#x200B;**[!UICONTROL 数据集]**&#x200B;的值Select，在新的浏览器选项卡中打开Experience Platform中的相关界面。
 
    * 要从连接中删除数据集，请选择![RemoveCircle](/help/assets/icons/RemoveCircle.svg) **[!UICONTROL Remove]**。
    * 要后退一步，请选择&#x200B;**[!UICONTROL 后退]**。
@@ -656,11 +656,11 @@ ht-degree: 90%
 
 #### 对于基于人员的连接
 
-1. 选择![编辑](/help/assets/icons/Edit.svg) **[!UICONTROL 编辑连接]**。
-1. 为要编辑的数据集表中列出的数据集选择![更多](/help/assets/icons/More.svg)。
+1. Select ![编辑](/help/assets/icons/Edit.svg) **[!UICONTROL 编辑连接]**。
+1. Select ![更多](/help/assets/icons/More.svg)，适用于要编辑的数据集表中列出的数据集。
 1. 选择![编辑](/help/assets/icons/Edit.svg) **[!UICONTROL 编辑数据集]**。
 
-1. 在❶ **[!UICONTROL 数据集设置]**&#x200B;中，在&#x200B;**[!UICONTROL 编辑数据集：_数据集名称_]**&#x200B;对话框中配置[数据集设置](#dataset-settings)。
+1. 在❶ **[!UICONTROL 数据集设置]**&#x200B;中，在&#x200B;**[!UICONTROL 编辑数据集：_数据集名称_]**对话框中配置[数据集设置](#dataset-settings)。
 
    ![编辑数据集](assets/edit-dataset-b2c.png)
 
@@ -685,11 +685,11 @@ ht-degree: 90%
    * 要显示表中每个列的命名空间，请启用&#x200B;**[!UICONTROL 显示列命名空间]**。
    * 要在示例数据中搜索，请使用![搜索](/help/assets/icons/Search.svg)。
    * 要配置要显示的列，请选择![ColumnSetting](/help/assets/icons/ColumnSetting.svg)。 <br/>在&#x200B;**[!UICONTROL 自定义表]**&#x200B;对话框中：
-     1. 选择要显示在表中的列。
-     1. 选择&#x200B;**[!UICONTROL 应用]**&#x200B;以应用选择，或选择&#x200B;**[!UICONTROL 取消]**&#x200B;以取消选择。
+     1. Select要在表格中显示的列。
+     1. Select **[!UICONTROL 应用]**&#x200B;以应用选择，或&#x200B;**[!UICONTROL 取消]**&#x200B;以取消选择。
    * 要显示包含数组或对象数据的列的数据，请选择&#x200B;**[!UICONTROL 值]**。
 
-   **[!UICONTROL 数据集信息]**&#x200B;窗格显示有关数据集的详细信息。 选择&#x200B;**[!UICONTROL 架构]**&#x200B;或&#x200B;**[!UICONTROL 数据集]**&#x200B;的值，以在新浏览器选项卡中打开Experience Platform中的相关界面。
+   **[!UICONTROL 数据集信息]**&#x200B;窗格显示有关数据集的详细信息。 使用&#x200B;**[!UICONTROL 架构]**&#x200B;或&#x200B;**[!UICONTROL 数据集]**&#x200B;的值Select，在新的浏览器选项卡中打开Experience Platform中的相关界面。
 
    * 要从连接中删除数据集，请选择![RemoveCircle](/help/assets/icons/RemoveCircle.svg) **[!UICONTROL Remove]**。
    * 要后退一步，请选择&#x200B;**[!UICONTROL 后退]**。
@@ -700,11 +700,11 @@ ht-degree: 90%
 
 #### 对于基于帐户的连接
 
-1. 选择![编辑](/help/assets/icons/Edit.svg) **[!UICONTROL 编辑连接]**。
-1. 为要编辑的数据集表中列出的数据集选择![更多](/help/assets/icons/More.svg)。
+1. Select ![编辑](/help/assets/icons/Edit.svg) **[!UICONTROL 编辑连接]**。
+1. Select ![更多](/help/assets/icons/More.svg)，适用于要编辑的数据集表中列出的数据集。
 1. 选择![编辑](/help/assets/icons/Edit.svg) **[!UICONTROL 编辑数据集]**。
 
-1. 在&#x200B;**[!UICONTROL 编辑数据集：_数据集名称_]**&#x200B;对话框中配置[数据集设置](#dataset-settings)。
+1. 在&#x200B;**[!UICONTROL 编辑数据集：_数据集名称_]**对话框中配置[数据集设置](#dataset-settings)。
 
    ![编辑数据集](assets/edit-dataset-b2b.png)
 
@@ -777,7 +777,7 @@ ht-degree: 90%
 
 | 设置 | 描述 |
 | --- | --- |
-| **[!UICONTROL 全球帐户 ID]** | 适用于已将全球帐户作为容器添加到连接的情况。<br/>从Experience Platform的数据集架构中定义的可用非标识或非人员标识字段中，选择一个全局帐户ID（帐户的唯一标识符）。 如果“人员到帐户”数据集中没有相关的帐户 ID 信息可用，所包含的值就会用作行级别的唯一帐户标识符。  <p>如果记录中不包含您已选择用作事件数据集的帐户 ID 的身份标识值，就会跳过该记录。 |
+| **[!UICONTROL 全球帐户 ID]** | 适用于已将全球帐户作为容器添加到连接的情况。<br/>从Experience Platform的数据集架构中定义的可用非标识或非人员标识字段中，Select全局帐户ID（帐户的唯一标识符）。 如果“人员到帐户”数据集中没有相关的帐户 ID 信息可用，所包含的值就会用作行级别的唯一帐户标识符。  <p>如果记录中不包含您已选择用作事件数据集的帐户 ID 的身份标识值，就会跳过该记录。 |
 | **[!UICONTROL 帐户 ID]** | 从 Experience Platform 的数据集架构中定义的可用身份标识中选择一个帐户 ID（帐户的唯一标识符）。 适用于未将全球帐户作为容器添加到连接的情况。 |
 | **[!UICONTROL 机会 ID]** | 从 Experience Platform 的数据集架构中定义的可用身份标识中选择一个机会 ID（机会的唯一标识符）。 |
 | **[!UICONTROL 购买群组 ID]** | 从 Experience Platform 的数据集架构中定义的可用身份标识中选择一个购买群组 ID（购买群组的唯一标识符）。 |
@@ -936,7 +936,7 @@ ht-degree: 90%
 
 ### 过去的回填
 
-在界面中选择![历史记录](/help/assets/icons/History.svg) **[!UICONTROL 过去的回填]**&#x200B;后，**[!UICONTROL 过去的回填： _数据集名称_]**&#x200B;对话框就会显示该数据集中最近的回填。
+在界面中选择![历史记录](/help/assets/icons/History.svg) **[!UICONTROL 过去的回填]**&#x200B;后，**[!UICONTROL 过去的回填： _数据集名称_]**对话框就会显示该数据集中最近的回填。
 
 
 ## 连接预览 {#preview}
@@ -1017,5 +1017,5 @@ Customer Journey Analytics 支持将身份标识图用作其人员 ID。 身份�
 >[!MORELIKETHIS]
 >
 >* [数据摄取概述](/help/data-ingestion/data-ingestion.md)
->* 博客：[如何利用 Adobe Customer Journey Analytics 中的事件、查找和轮廓数据集](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/how-to-leverage-event-lookup-and-profile-datasets-in-adobe-customer-journey-analytics-12699?lang=zh_cn)
+>* 博客：[如何利用 Adobe Customer Journey Analytics 中的事件、查找和轮廓数据集](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/how-to-leverage-event-lookup-and-profile-datasets-in-adobe-customer-journey-analytics-12699)
 

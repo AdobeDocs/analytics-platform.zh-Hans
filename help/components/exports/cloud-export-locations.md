@@ -70,13 +70,13 @@ ht-degree: 21%
 
 1. 在Customer Journey Analytics中，选择&#x200B;[!UICONTROL **组件**] > [!UICONTROL **导出**]。
 
-1. 选择&#x200B;[!UICONTROL **位置**]&#x200B;选项卡，然后选择&#x200B;[!UICONTROL **添加位置**]。
+1. Select [!UICONTROL **位置**]&#x200B;选项卡，然后选择&#x200B;[!UICONTROL **添加位置**]。
 
    ![选定了“位置”选项卡的“导出”窗口，突出显示“添加位置”按钮](assets/location-add.png)
 
    或
 
-   选择&#x200B;[!UICONTROL **位置帐户**]&#x200B;选项卡，在要添加位置的现有帐户上选择3点图标，然后选择&#x200B;[!UICONTROL **添加位置**]。
+   在&#x200B;[!UICONTROL **位置帐户**]&#x200B;选项卡的Select中，选择要添加位置的现有帐户上的3点图标，然后选择&#x200B;[!UICONTROL **添加位置**]。
 
    ![GCP帐户和省略号下拉菜单，显示添加选定位置](assets/add-location-existing-account.png)
 
@@ -89,7 +89,7 @@ ht-degree: 21%
    | [!UICONTROL **名称**] | 位置的名称。 |
    | [!UICONTROL **描述**] | 提供位置的简短描述，以帮助将其与帐户上的其他位置区分开来。 |
    | [!UICONTROL **使位置对组织中的所有用户都可用**] | 启用此选项可允许组织中的其他用户使用该位置。 <p>共享位置时，请考虑以下事项：</p><ul><li>无法取消共享您共享的位置。</li><li>共享位置只能由位置的所有者编辑。</li><li>仅当与位置关联的帐户也共享时，才能共享位置。</li></ul> |
-   | [!UICONTROL **位置帐户**] | 选择要创建位置的帐户。 有关如何创建帐户的信息，请参阅[配置云导出帐户](/help/components/exports/cloud-export-accounts.md)。 |
+   | [!UICONTROL **位置帐户**] | Select您要创建位置的帐户。 有关如何创建帐户的信息，请参阅[配置云导出帐户](/help/components/exports/cloud-export-accounts.md)。 |
 
 1. 在&#x200B;[!UICONTROL **位置属性**]&#x200B;部分中，指定特定于位置帐户的帐户类型的信息。
 
@@ -132,16 +132,16 @@ ht-degree: 21%
 
    1. 打开[Microsoft Azure Storage Explorer](https://azure.microsoft.com/en-us/products/storage/storage-explorer/)。
 
-   1. 转到&#x200B;[!UICONTROL **存储帐户**] > [!UICONTROL **（附加的容器）**] > [!UICONTROL **Blob容器**] > **[!UICONTROL cjaexport-_number_]**>*** your_container_name &#x200B;***。
+   1. 转到&#x200B;[!UICONTROL **存储帐户**] > [!UICONTROL **（附加的容器）**] > [!UICONTROL **Blob容器**] > **[!UICONTROL cjaexport-_number_]**>*** your_container_name ***。
 
       >[!NOTE]
       >
-      >文件夹名称&#x200B;**[!UICONTROL cjaexport-_number_]**&#x200B;是Azure Storage Explorer提供的默认名称。 如果您只有与SAS URI关联的单个连接（正常），则此文件夹的名称将为&#x200B;**[!UICONTROL cjaexport-1]**。
+      >文件夹名称&#x200B;**[!UICONTROL cjaexport-_number_]**是Azure Storage Explorer提供的默认名称。 如果您只有与SAS URI关联的单个连接（正常），则此文件夹的名称将为&#x200B;**[!UICONTROL cjaexport-1]**。
 
 
       ![访问Azure存储资源管理器中的文件](assets/azure-storage-explorer-access.png)
 
-   1. 选择要下载的导出，然后选择&#x200B;[!UICONTROL **下载**]&#x200B;进行下载。
+   1. Select要下载的导出，然后选择&#x200B;[!UICONTROL **下载**]&#x200B;进行下载。
 
 ### Amazon S3 Role ARN
 
