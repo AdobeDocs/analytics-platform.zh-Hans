@@ -398,7 +398,7 @@ select identityMap.ecid from demosys_cja_ee_v1_website_global_v1_1 limit 15;
 
 您可以通过Experience Platform UI导出和计划导出输出数据集。 本节介绍所涉及的步骤。
 
-#### 选择目标
+#### Select目标
 
 确定要将输出数据集导出到的云存储目标。 然后，[选择目标](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/destinations/ui/activate/export-datasets#select-destination)。 如果尚未为首选云存储配置目标，则必须[创建新的目标连接](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/destinations/ui/connect-destination)。
 
@@ -411,7 +411,7 @@ select identityMap.ecid from demosys_cja_ee_v1_website_global_v1_1 limit 15;
 
 #### 选择数据集
 
-选择目标后，在下一个&#x200B;**[!UICONTROL 选择数据集]**&#x200B;步骤中，您必须从数据集列表中选择输出数据集。 如果您创建了多个计划查询，并且希望将输出数据集发送到同一云存储目标，则可以选择相应的输出数据集。 有关详细信息，请参阅[选择您的数据集](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/destinations/ui/activate/export-datasets#select-datasets)。
+选择目标后，在下一个&#x200B;**[!UICONTROL Select数据集]**&#x200B;步骤中，您必须从数据集列表中选择输出数据集。 如果您创建了多个计划查询，并且希望将输出数据集发送到同一云存储目标，则可以选择相应的输出数据集。 有关详细信息，请参阅[Select您的数据集](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/destinations/ui/activate/export-datasets#select-datasets)。
 
 #### 计划数据集导出
 

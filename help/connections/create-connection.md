@@ -560,7 +560,7 @@ ht-degree: 90%
 
    | 列 | 描述 |
    |---|---|
-   | **[!UICONTROL 数据集]** | 数据集的名称。 选择名称即可将您定向到 Experience Platform 中的数据集。 选择![信息大纲](/help/assets/icons/InfoOutline.svg)以显示包含数据集更多详细信息的弹出窗口。 您可以选择 **[!UICONTROL 在 Platform 中编辑]** 以直接在 Experience Platform 中编辑数据集。 |
+   | **[!UICONTROL 数据集]** | 数据集的名称。 选择名称即可将您定向到 Experience Platform 中的数据集。 Select ![信息大纲](/help/assets/icons/InfoOutline.svg)以显示包含数据集更多详细信息的弹出窗口。 您可以选择 **[!UICONTROL 在 Platform 中编辑]** 以直接在 Experience Platform 中编辑数据集。 |
    | **[!UICONTROL 数据集类型]** | 数据集的类型：[事件](#event-dataset)、[轮廓](#profile-dataset)、[查找](#lookup-dataset)、[摘要](#summary-dataset)、[临时](#ad-hoc-dataset)或[关系](#relational-dataset)。 |
    | **[!UICONTROL 记录数]** | Experience Platform 中数据集上个月的总记录数。 |
    | **[!UICONTROL 架构]** | 数据集的架构。 选择名称即可转到 Experience Platform 中的架构。 |
@@ -593,11 +593,11 @@ ht-degree: 90%
    * 要显示表中每个列的命名空间，请启用&#x200B;**[!UICONTROL 显示列命名空间]**。
    * 要在示例数据中搜索，请使用![搜索](/help/assets/icons/Search.svg)。
    * 要配置要显示的列，请选择![ColumnSetting](/help/assets/icons/ColumnSetting.svg)。 <br/>在&#x200B;**[!UICONTROL 自定义表]**&#x200B;对话框中：
-     1. 选择要显示在表中的列。
-     1. 选择&#x200B;**[!UICONTROL 应用]**&#x200B;以应用选择，或选择&#x200B;**[!UICONTROL 取消]**&#x200B;以取消选择。
+     1. Select要在表格中显示的列。
+     1. Select **[!UICONTROL 应用]**&#x200B;以应用选择，或&#x200B;**[!UICONTROL 取消]**&#x200B;以取消选择。
    * 要显示包含数组或对象数据的列的数据，请选择&#x200B;**[!UICONTROL 值]**。
 
-   **[!UICONTROL 数据集信息]**&#x200B;窗格显示有关数据集的详细信息。 选择&#x200B;**[!UICONTROL 架构]**&#x200B;或&#x200B;**[!UICONTROL 数据集]**&#x200B;的值，以在新浏览器选项卡中打开Experience Platform中的相关界面。
+   **[!UICONTROL 数据集信息]**&#x200B;窗格显示有关数据集的详细信息。 使用&#x200B;**[!UICONTROL 架构]**&#x200B;或&#x200B;**[!UICONTROL 数据集]**&#x200B;的值Select，在新的浏览器选项卡中打开Experience Platform中的相关界面。
 
    * 要从连接中删除数据集，请选择![RemoveCircle](/help/assets/icons/RemoveCircle.svg) **[!UICONTROL Remove]**。
    * 要后退一步，请选择&#x200B;**[!UICONTROL 后退]**。
@@ -656,8 +656,8 @@ ht-degree: 90%
 
 #### 对于基于人员的连接
 
-1. 选择![编辑](/help/assets/icons/Edit.svg) **[!UICONTROL 编辑连接]**。
-1. 为要编辑的数据集表中列出的数据集选择![更多](/help/assets/icons/More.svg)。
+1. Select ![编辑](/help/assets/icons/Edit.svg) **[!UICONTROL 编辑连接]**。
+1. Select ![更多](/help/assets/icons/More.svg)，适用于要编辑的数据集表中列出的数据集。
 1. 选择![编辑](/help/assets/icons/Edit.svg) **[!UICONTROL 编辑数据集]**。
 
 1. 在❶ **[!UICONTROL 数据集设置]**&#x200B;中，在&#x200B;**[!UICONTROL 编辑数据集：_数据集名称_]**&#x200B;对话框中配置[数据集设置](#dataset-settings)。
@@ -685,11 +685,11 @@ ht-degree: 90%
    * 要显示表中每个列的命名空间，请启用&#x200B;**[!UICONTROL 显示列命名空间]**。
    * 要在示例数据中搜索，请使用![搜索](/help/assets/icons/Search.svg)。
    * 要配置要显示的列，请选择![ColumnSetting](/help/assets/icons/ColumnSetting.svg)。 <br/>在&#x200B;**[!UICONTROL 自定义表]**&#x200B;对话框中：
-     1. 选择要显示在表中的列。
-     1. 选择&#x200B;**[!UICONTROL 应用]**&#x200B;以应用选择，或选择&#x200B;**[!UICONTROL 取消]**&#x200B;以取消选择。
+     1. Select要在表格中显示的列。
+     1. Select **[!UICONTROL 应用]**&#x200B;以应用选择，或&#x200B;**[!UICONTROL 取消]**&#x200B;以取消选择。
    * 要显示包含数组或对象数据的列的数据，请选择&#x200B;**[!UICONTROL 值]**。
 
-   **[!UICONTROL 数据集信息]**&#x200B;窗格显示有关数据集的详细信息。 选择&#x200B;**[!UICONTROL 架构]**&#x200B;或&#x200B;**[!UICONTROL 数据集]**&#x200B;的值，以在新浏览器选项卡中打开Experience Platform中的相关界面。
+   **[!UICONTROL 数据集信息]**&#x200B;窗格显示有关数据集的详细信息。 使用&#x200B;**[!UICONTROL 架构]**&#x200B;或&#x200B;**[!UICONTROL 数据集]**&#x200B;的值Select，在新的浏览器选项卡中打开Experience Platform中的相关界面。
 
    * 要从连接中删除数据集，请选择![RemoveCircle](/help/assets/icons/RemoveCircle.svg) **[!UICONTROL Remove]**。
    * 要后退一步，请选择&#x200B;**[!UICONTROL 后退]**。
@@ -700,8 +700,8 @@ ht-degree: 90%
 
 #### 对于基于帐户的连接
 
-1. 选择![编辑](/help/assets/icons/Edit.svg) **[!UICONTROL 编辑连接]**。
-1. 为要编辑的数据集表中列出的数据集选择![更多](/help/assets/icons/More.svg)。
+1. Select ![编辑](/help/assets/icons/Edit.svg) **[!UICONTROL 编辑连接]**。
+1. Select ![更多](/help/assets/icons/More.svg)，适用于要编辑的数据集表中列出的数据集。
 1. 选择![编辑](/help/assets/icons/Edit.svg) **[!UICONTROL 编辑数据集]**。
 
 1. 在&#x200B;**[!UICONTROL 编辑数据集：_数据集名称_]**&#x200B;对话框中配置[数据集设置](#dataset-settings)。
@@ -777,7 +777,7 @@ ht-degree: 90%
 
 | 设置 | 描述 |
 | --- | --- |
-| **[!UICONTROL 全球帐户 ID]** | 适用于已将全球帐户作为容器添加到连接的情况。<br/>从Experience Platform的数据集架构中定义的可用非标识或非人员标识字段中，选择一个全局帐户ID（帐户的唯一标识符）。 如果“人员到帐户”数据集中没有相关的帐户 ID 信息可用，所包含的值就会用作行级别的唯一帐户标识符。  <p>如果记录中不包含您已选择用作事件数据集的帐户 ID 的身份标识值，就会跳过该记录。 |
+| **[!UICONTROL 全球帐户 ID]** | 适用于已将全球帐户作为容器添加到连接的情况。<br/>从Experience Platform的数据集架构中定义的可用非标识或非人员标识字段中，Select全局帐户ID（帐户的唯一标识符）。 如果“人员到帐户”数据集中没有相关的帐户 ID 信息可用，所包含的值就会用作行级别的唯一帐户标识符。  <p>如果记录中不包含您已选择用作事件数据集的帐户 ID 的身份标识值，就会跳过该记录。 |
 | **[!UICONTROL 帐户 ID]** | 从 Experience Platform 的数据集架构中定义的可用身份标识中选择一个帐户 ID（帐户的唯一标识符）。 适用于未将全球帐户作为容器添加到连接的情况。 |
 | **[!UICONTROL 机会 ID]** | 从 Experience Platform 的数据集架构中定义的可用身份标识中选择一个机会 ID（机会的唯一标识符）。 |
 | **[!UICONTROL 购买群组 ID]** | 从 Experience Platform 的数据集架构中定义的可用身份标识中选择一个购买群组 ID（购买群组的唯一标识符）。 |

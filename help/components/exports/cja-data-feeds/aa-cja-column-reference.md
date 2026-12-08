@@ -443,7 +443,7 @@ EF ID，用于Adobe Advertising集成。
 
 1. 使用`event.tsv`查找将每个数值映射到其度量名称。
 1. 使用您的解决方案设计文档将每个Analytics事件名称映射到Customer Journey Analytics中相应的量度名称。
-1. 在数据视图UI中选择映射的组件并记下其组件ID。 如果组件ID太笨重，您可以填充数据馈送别名ID字段并使用它。
+1. Select数据视图UI中的映射组件，并记下其组件ID。 如果组件ID太笨重，您可以填充数据馈送别名ID字段并使用它。
 1. 对您的组织使用的每个指标重复执行上述操作。
 
 {{cja-df-post}}
@@ -483,7 +483,7 @@ Customer Journey Analytics不接受开箱即用的“排除的点击”。 但�
 1. 确保将标记已排除点击的XDM字段作为一个组件（维度或量度，具体取决于您如何设置此标记）包含在内。 在报告[&#128279;](https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-dataviews/component-settings/overview)中选择隐藏组件可能对此字段有益。
 1. 在[数据视图设置](/help/data-views/session-settings.md)中，选择&#x200B;**[!UICONTROL 添加区段]**&#x200B;下拉菜单，然后选择&#x200B;**[!UICONTROL 创建区段]**。
 1. 创建一个区段，以排除存在排除点击组件的所有事件或包含要排除的值。
-1. 在区段和数据视图上选择&#x200B;**[!UICONTROL 保存]**。
+1. Select **[!UICONTROL 在区段和数据视图上保存]**。
 
 现在，Customer Journey Analytics报表中不存在排除的点击，但在数据馈送导出中仍然可用。
 

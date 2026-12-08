@@ -124,7 +124,7 @@ Analysis Workspace通过考虑以下项目元素来创建数据故事：
 
 1. 转到包含要用作幻灯片演示文稿基础的数据的Workspace项目。
 
-1. 选择页面右上角的&#x200B;**[!UICONTROL 生成幻灯片]**。
+1. Select **[!UICONTROL 在页面的右上角生成幻灯片]**。
 
    此时将显示“生成幻灯片”对话框。
 
@@ -144,13 +144,13 @@ Analysis Workspace通过考虑以下项目元素来创建数据故事：
    - **[!UICONTROL Annotations]** - Choose whether annotations are visible in your generated slide presentation. For more information about annotations, see [Annotations overview](/help/components/annotations/overview.md).  -  
    -->
 
-1. （视情况而定）如果您希望以较少的步骤生成幻灯片，并且幻灯片演示不需要公司主题，请选择&#x200B;**[!UICONTROL 默认主题]**。
+1. （视情况而定）如果您希望以较少的步骤生成幻灯片，并且幻灯片演示不需要公司主题，则Select **[!UICONTROL 默认主题]**。
 
    只需通过选择所需颜色来选择演示文稿的颜色主题即可。
 
    ![使用默认主题生成幻灯片](assets/generate-slides-default-theme.png)
 
-1. （视情况而定）如果您的幻灯片演示文稿需要匹配公司主题，请选择&#x200B;**[!UICONTROL 上传模板]**。 此选项要求您上传自定义模板并应用自定义样式。
+1. （视情况而定）如果您的幻灯片演示文稿需要匹配公司主题，请Select **[!UICONTROL 上传模板]**。 此选项要求您上传自定义模板并应用自定义样式。
 
    您上传的最新自定义模板存储在本地浏览器缓存中，并在生成将来的幻灯片演示文稿时可用。
 
@@ -170,7 +170,7 @@ Analysis Workspace通过考虑以下项目元素来创建数据故事：
 
       或
 
-      选择&#x200B;**[!UICONTROL 浏览]**，然后浏览并选择从文件系统应用了自定义样式的空白模板。
+      Select **[!UICONTROL 浏览]**，然后浏览并选择从文件系统应用了自定义样式的空白模板。
 
    1. 在&#x200B;**[!UICONTROL 布局映射]**&#x200B;部分中，生成的演示文稿中使用的每个幻灯片布局都会自动映射到上载主题中的幻灯片。 查看所选内容以确保其正确无误。
 
@@ -188,7 +188,7 @@ Analysis Workspace通过考虑以下项目元素来创建数据故事：
 
       或
 
-      选择&#x200B;**[!UICONTROL 浏览]**，然后浏览并从文件系统中选择您的自定义模板。
+      Select **[!UICONTROL 浏览]**，然后浏览并从文件系统中选择您的自定义模板。
 
       确保上传的文件具有具有以下名称的主布局：“Title_Slide”、“Section_Divider”、“Title_Text”、“Title_Chart”、“Title_Two_Content_Mixed”、“Title_Three_Content_Mixed”。
 
@@ -206,7 +206,7 @@ Analysis Workspace通过考虑以下项目元素来创建数据故事：
 
    +++
 
-1. 选择&#x200B;**[!UICONTROL 导出PPT]**。
+1. Select **[!UICONTROL 导出PPT]**。
 
    .pptx演示文稿会自动下载到您的工作站。
 
@@ -224,10 +224,10 @@ Analysis Workspace通过考虑以下项目元素来创建数据故事：
 
 在[!UICONTROL Adobe Admin Console]中，[!UICONTROL 报表工具] **[!UICONTROL Data storytelling]**&#x200B;权限决定了对此功能的访问权限。 如果[产品配置文件管理员](https://helpx.adobe.com/cn/enterprise/using/manage-product-profiles.html)想要禁用访问权限，则需要在[!UICONTROL Admin Console]中执行这些步骤：
 1. 导航至 **[!UICONTROL Admin Console]** > **[!UICONTROL 产品和服务]** > **[!UICONTROL Customer Journey Analytics]** > **[!UICONTROL 产品配置文件]**。
-1. 选择您要为其提供[!UICONTROL 数据storytelling]访问权限的产品配置文件的标题。
+1. Select要为其提供[!UICONTROL 数据storytelling]访问权限的产品配置文件的标题。
 1. 在具体的产品配置文件中，选择&#x200B;**[!UICONTROL 权限]**。
 1. 选择![编辑](/help/assets/icons/Edit.svg)来编辑&#x200B;**[!UICONTROL 报告工具]**。
-1. 选择![AddCircle](/help/assets/icons/RemoveCircle.svg)以从&#x200B;**[!UICONTROL 包含的权限项]**&#x200B;中删除&#x200B;**Data storytelling**。
+1. Select ![AddCircle](/help/assets/icons/RemoveCircle.svg)从&#x200B;**[!UICONTROL 包含的权限项]**&#x200B;中删除&#x200B;**Data storytelling**。
 
    <!--add screenshot of permission in the admin console-->
 
