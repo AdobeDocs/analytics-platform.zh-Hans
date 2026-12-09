@@ -41,9 +41,9 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 35c542234e621cd340f47015b1055d0729c963f2
+source-git-commit: ce4c06290385493708dee973ee69de87209ddd8e
 workflow-type: tm+mt
-source-wordcount: '2441'
+source-wordcount: '2491'
 ht-degree: 9%
 ---
 # Customer Journey Analytics护栏
@@ -88,13 +88,9 @@ ht-degree: 9%
 | 每个面板的可视化图表 | 25 | 系统强制的护栏 | 每个面板的[可视化图表的最大数量](../analysis-workspace/home.md#visualizations)。 |
 | 每个自由格式表的派生字段 | 5 | 系统强制的护栏 | 单个自由格式表中不同派生字段的最大数量。 |
 | 每个项目的评论 | 1,000 | 系统强制的护栏 | 每个项目的最大评论数。 |
-| 每个项目的评论 | 1,000 | 系统强制的护栏 | 每个项目的最大评论数。 |
 | 每个评论的回复 | 100 | 系统强制的护栏 | 每个评论的最大回复数。 |
 | 每个评论的图像数 | 5 | 系统强制的护栏 | 每个评论的最大图像数。 |
 | 图像大小 | 2 | 系统强制的护栏 | 每个图像的最大上传大小（以MB为单位）。 |
-| 每个评论的回复 | 100 | 系统强制的护栏 | 每个评论的最大回复数。 |
-| 每个评论的图像数 | 5 | 系统强制的护栏 | 每个评论的最大图像数。 |
-| 图像大小 | 2 | 系统强制的护栏 | 每个图像的最大上传大小（以MB为单位） |
 
 {style="table-layout:auto"}
 
@@ -122,11 +118,11 @@ ht-degree: 9%
 | 受众刷新频率 | 4 | 系统强制的护栏 | 可以刷新[受众](../components/audiences/audiences-overview.md)的最大频率（小时）。 |
 | 受众刷新回顾窗口 | 90 | 系统强制的护栏 | 刷新回顾时间范围的最大天数。 |
 | 刷新受众过期日期 | 13 | 系统强制的护栏 | 受众从创建日期起停止刷新的最大月数。 客户可以将其延长13个月。 |
-| 刷新受众的数量 | 75 - 150 | 系统强制的护栏 | 配置为按计划频率刷新[&#128279;](/help/components/audiences/publish.md#audience-builder)的受众的最大数目（一次性刷新不计入此限制）。 值因Customer Journey Analytics包而异（请参阅产品描述）。 |
+| 刷新受众的数量 | 75 - 150 | 系统强制的护栏 | 配置为按计划频率刷新](/help/components/audiences/publish.md#audience-builder)的[受众的最大数目（一次性刷新不计入此限制）。 值因Customer Journey Analytics包而异（请参阅产品描述）。 |
 
 {style="table-layout:auto"}
 
-另请参阅Experience Platform [Real-time Customer Data Platform护栏](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/rtcdp/guardrails/overview)。
+另请参阅Experience Platform [Real-time Customer Data Platform护栏](https://experienceleague.adobe.com/en/docs/experience-platform/rtcdp/guardrails/overview)。
 
 
 ## 自动数据集过期
@@ -144,8 +140,8 @@ ht-degree: 9%
 | 名称 | 值 | 限制类型 | 描述 |
 |---|--:|---|---|
 | 项目 | 50,000 | 系统强制的护栏 | 组织的最大项目数。 |
-| 数据视图 | 5,000 | 系统强制的护栏 | 组织的最大[数据视图](../data-views/data-views.md)数。 |
-| 数据视图 | 500-1000 | 系统强制的护栏 | 连接的最大数据视图数。 值因Customer Journey Analytics包而异（请参阅产品描述）。 |
+| 每个组织的数据查看次数 | 5,000 | 系统强制的护栏 | 组织的最大[数据视图](../data-views/data-views.md)数。 |
+| 每个连接的数据视图 | 500-1000 | 系统强制的护栏 | 连接的最大数据视图数。 值因Customer Journey Analytics包而异（请参阅产品描述）。 |
 | 数据集 | 100 | 系统强制的护栏 | 每个连接最多[个数据集](https://experienceleague.adobe.com/docs/experience-platform/catalog/datasets/overview.html?lang=zh_Hans)。 |
 | 连接 | 1000 | 系统强制的护栏 | 组织的最大[连接数](../connections/overview.md)。 |
 | 连接标题 | 500 | 系统强制的护栏 | 连接标题的最大字符数。 |
@@ -173,7 +169,7 @@ ht-degree: 9%
 
 {style="table-layout:auto"}
 
-另请参阅Experience Platform [数据摄取的护栏](https://experienceleague.adobe.com/docs/experience-platform/ingestion/guardrails.html?lang=zh-Hans)。
+另请参阅Experience Platform [数据摄取的护栏](https://experienceleague.adobe.com/docs/experience-platform/ingestion/guardrails.html)。
 
 
 ## 目标数据导出
@@ -185,7 +181,7 @@ ht-degree: 9%
 
 {style="table-layout:auto"}
 
-另请参阅Experience Platform [数据集导出护栏](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/destinations/guardrails#dataset-exports)
+另请参阅Experience Platform [数据集导出护栏](https://experienceleague.adobe.com/en/docs/experience-platform/destinations/guardrails#dataset-exports)
 
 
 ## 数据登陆区
@@ -204,7 +200,7 @@ ht-degree: 9%
 |---|--:|---|---|
 | 拼接数据集 | 5 - 50 | 系统强制的护栏 | 每个客户的最大拼合数据集数。 值因Customer Journey Analytics包而异（请参阅产品描述）。 |
 | 回填长度 | 6 - 25 | 系统强制的护栏 | 回填数据的最大月数。 值因Customer Journey Analytics包而异（请参阅产品描述）。 |
-| 回看窗口期/重放频率 | 1/1 - 30/7 | 系统强制的护栏 | 最大回看时段（以天为单位）/重放频率。 值因Customer Journey Analytics包而异（请参阅产品描述）。 |
+| 重放窗口/重放频率 | 1/1 - 30/7 | 系统强制的护栏 | 最大回看时段（以天为单位）/重放频率。 值因Customer Journey Analytics包而异（请参阅产品描述）。 |
 
 {style="table-layout:auto"}
 
@@ -215,7 +211,17 @@ ht-degree: 9%
 |---|--:|---|---|
 | 拼接数据集 | 15 - 50 | 系统强制的护栏 | 每个客户的最大拼合数据集数。 值因Customer Journey Analytics包而异（请参阅产品描述）。 |
 | 回填长度 | 6 - 25 | 系统强制的护栏 | 回填数据的最大月数。 值因Customer Journey Analytics包而异（请参阅产品描述）。 |
-| 回看窗口期/重放频率 | 1/1 - 30/7 | 系统强制的护栏 | 最大回看时段（以天为单位）/重放频率。 值因Customer Journey Analytics包而异（请参阅产品描述）。 |
+| 重放窗口/重放频率 | 1/1 - 30/7 | 系统强制的护栏 | 最大回看时段（以天为单位）/重放频率。 值因Customer Journey Analytics包而异（请参阅产品描述）。 |
+
+
+## B2B人员与帐户拼接
+
+| 名称 | 值 | 限制类型 | 描述 |
+|---|--:|---|---|
+| 短期重放窗口/重放频率 | 7/7 | 系统强制的护栏 | 以天为单位的回看时段/以天为单位的重放频率。 每周[B2B帐户拼接人员](../stitching/b2b/b2b-person-to-account-stitching.md#data-update-schedule)都会更新过去7天的数据。 |
+| 长期重放时段/重放频率 | 3至6个月/每月 | 系统强制的护栏 | 每个月，帐户拼合的B2B人员都会更新过去3个月(Prime)或6个月(Ultimate)的数据。 |
+
+{style="table-layout:auto"}
 
 
 ## 区段和计算量度
@@ -295,15 +301,14 @@ ht-degree: 9%
 | 名称 | 值 | 限制类型 | 描述 |
 |---|--:|---|---|
 | 可报告业务人员配置文件(BPP)可报告行 | 100万 | 性能护栏 | 每1000个可报告业务人员配置文件的平均可报告行数。 |
-
-
+| 每个帐户的可报告行数 | 100万 — 3百万 | 性能护栏 | 给定月份中每个帐户的最大可报告行数（软限制）。 |
 
 
 ## 延迟
 
 >[!NOTE]
 >
->以下处理时间是护栏，而不是合同服务级别协议(SLA)。 滞后时间因客户配置、数据卷和使用者应用程序而异。 实际处理时间通常更快。 请参阅您的Customer Journey Analytics合同，以了解具体的合同条款和SLA。 有关详细信息，请参阅Experience Platform [数据摄取的护栏](https://experienceleague.adobe.com/docs/experience-platform/ingestion/guardrails.html?lang=zh-Hans)。
+>以下处理时间是护栏，而不是合同服务级别协议(SLA)。 滞后时间因客户配置、数据卷和使用者应用程序而异。 实际处理时间通常更快。 请参阅您的Customer Journey Analytics合同，以了解具体的合同条款和SLA。 有关详细信息，请参阅Experience Platform [数据摄取的护栏](https://experienceleague.adobe.com/docs/experience-platform/ingestion/guardrails.html)。
 
 | 数据流 | 预期延迟 |
 |---|---|
