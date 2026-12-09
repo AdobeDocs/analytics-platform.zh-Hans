@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 6db3ace5744a4277477c2a712c12fdd9a5f57c82
+source-git-commit: ec6599d9d27a12ad53d65f4aa16a450cb03efa1c
 workflow-type: tm+mt
-source-wordcount: '4331'
-ht-degree: 15%
+source-wordcount: '4292'
+ht-degree: 14%
 ---
 # 创建数据馈送
 
@@ -69,8 +69,8 @@ ht-degree: 15%
 
 >[!CONTEXTUALHELP]
 >id="cja_datafeed_frequency_granularity"
->title="频率和粒度"
->abstract="**传递频率**（实时数据馈送）：数据馈送的传递频率。 每小时传递的数据包含一小时的数据量；每日传递的数据包含一天的数据量。<p>每次投放还会回溯滚动 30 天的处理窗口，以判定细分、计算会话数并持久化维度值。 处理窗口和处理延迟都会影响包含哪些事件。</p><p>**粒度**（回填数据源）：用于划分历史数据的时间间隔。 每个数据块包含一天的数据，并会尽快传递，而非每天传递一次。 此字段始终设置为“每日”，无法修改。</p>"
+>title="频率"
+>abstract="**传递频率**（实时数据馈送）：数据馈送的传递频率。 每小时传递的数据包含一小时的数据量；每日传递的数据包含一天的数据量。<p>每次投放还会回溯滚动 30 天的处理窗口，以判定细分、计算会话数并持久化维度值。 处理窗口和处理延迟都会影响包含哪些事件。"
 
 <!-- markdownlint-enable MD034 -->
 
@@ -80,9 +80,9 @@ ht-degree: 15%
 
 1. 在顶部导航栏中，转到&#x200B;[!UICONTROL **组件**] > [!UICONTROL **导出**]。
 
-1. 选择&#x200B;[!UICONTROL **数据馈送**]&#x200B;选项卡。
+1. Select [!UICONTROL **数据馈送**]&#x200B;选项卡。
 
-1. 选择屏幕右上角的&#x200B;[!UICONTROL **创建**]。
+1. 在屏幕右上角的Select [!UICONTROL **创建**]。
 
    或者，如果之前未创建任何数据馈送，则在空表中选择&#x200B;[!UICONTROL **创建数据馈送**]。
 
@@ -97,7 +97,7 @@ ht-degree: 15%
    | [!UICONTROL **名称**] | 数据馈送的名称。 名称在所选数据视图中必须是唯一的，长度最多为255个字符。<!--[Learn more](/help/export/analytics-data-feed/df-faq.md#must-feed-names-be-unique)--> |
    | [!UICONTROL **标记**] | 将任何标记应用到数据馈送以方便分类。<!--You can filter on tags as described in [Filter and search the list of data feeds](/help/export/analytics-data-feed/df-manage-feeds.md#filter-and-search-the-list-of-data-feeds) in [Manage data feeds](/help/export/analytics-data-feed/df-manage-feeds.md).--> |
    | [!UICONTROL **描述**] | 指定数据馈送的说明（最多500个字符）。 编辑数据馈送时，您添加的描述可见。 |
-   | [!UICONTROL **数据视图**] | 选择包含要导出的数据的数据视图。<p>选择数据视图时，请考虑以下事项：</p> <ul><li>如果为同一数据视图创建了多个数据馈送，则每个数据馈送必须具有不同的列定义。</li><li>可用列的列表取决于所选数据视图所属的登录公司。 如果更改数据视图，则可用列的列表可以更改。 </li></ul> |
+   | [!UICONTROL **数据视图**] | Select包含要导出数据的数据视图。<p>选择数据视图时，请考虑以下事项：</p> <ul><li>如果为同一数据视图创建了多个数据馈送，则每个数据馈送必须具有不同的列定义。</li><li>可用列的列表取决于所选数据视图所属的登录公司。 如果更改数据视图，则可用列的列表可以更改。 </li></ul> |
 
 1. 选择&#x200B;[!UICONTROL **下一步**]。
 
@@ -122,8 +122,8 @@ ht-degree: 15%
 1. 将组件添加到数据馈送配置。 左边栏仅显示对数据馈送有效的组件。
 
    * **拖放**：将组件从左边栏拖到画布上。 按住&#x200B;**[!UICONTROL Shift]**，或按住&#x200B;**[!UICONTROL Command]** (macOS)或&#x200B;**[!UICONTROL Ctrl]** (Windows)以同时选择和拖动多个组件。
-   * **加号按钮**：选择左边栏中任何组件旁边的加号![添加](/help/assets/icons/Add.svg)图标以将其添加到画布中。
-   * **[!UICONTROL 全部显示]**：选择组件列表底部的&#x200B;**[!UICONTROL 全部显示]**&#x200B;以打开显示所有可用组件的对话框。 选中要添加的每个组件旁边的复选框，然后选择&#x200B;**[!UICONTROL 添加选定项]**。 当搜索词或筛选器标记在左边栏中处于活动状态时，还会显示&#x200B;**[!UICONTROL 全部添加]**&#x200B;按钮，允许您一次添加所有筛选结果。
+   * **加号按钮**：在左边栏中的任何组件旁边，Select加号![添加](/help/assets/icons/Add.svg)图标以将其添加到画布中。
+   * **[!UICONTROL 全部显示]**： Select **[!UICONTROL 在组件列表底部全部显示]**&#x200B;以打开显示所有可用组件的对话框。 Select选中要添加的每个组件旁边的复选框，然后选择&#x200B;**[!UICONTROL 添加选定项]**。 当搜索词或筛选器标记在左边栏中处于活动状态时，还会显示&#x200B;**[!UICONTROL 全部添加]**&#x200B;按钮，允许您一次添加所有筛选结果。
 
    添加字段时，请考虑以下事项：
 
@@ -156,7 +156,7 @@ ht-degree: 15%
 
    1. 将鼠标悬停在画布上的组件上，然后选择信息图标![信息](/help/assets/icons/InfoOutline.svg)。
 
-   1. 选择ID旁边的编辑图标![编辑](/help/assets/icons/Edit.svg)，然后指定新的输出ID。
+   1. Select该ID旁边的编辑图标![编辑](/help/assets/icons/Edit.svg)，然后指定新的输出ID。
 
       <!--add screenshot-->
 
@@ -166,7 +166,7 @@ ht-degree: 15%
 
    1. 在&#x200B;**[!UICONTROL 架构预览]**&#x200B;面板下，选择&#x200B;**[!UICONTROL 批量编辑输出ID]**。
 
-   1. 选择&#x200B;**[!UICONTROL 复制]**，然后将JSON粘贴到文本编辑器或其他工具中。
+   1. Select **[!UICONTROL 复制]**，然后将JSON粘贴到文本编辑器或其他工具中。
 
    1. 更新`id`值，即输出ID。 您无法更改组件名称(`name`)或类型（`type`和`dataType`）。
 
@@ -174,7 +174,7 @@ ht-degree: 15%
 
    1. 查看已更改的ID数、未更改的ID数和错误数。 如果出现错误，请选择&#x200B;**[!UICONTROL 上一步]**&#x200B;以修复错误。
 
-   1. 选择&#x200B;**[!UICONTROL 应用更改]**。
+   1. Select **[!UICONTROL 应用更改]**。
 
    <!--SME CHECK: How are JSON entries matched to components (order or name)? What happens if entries are reordered, removed, or added? Where are error details shown?-->
 
@@ -194,14 +194,13 @@ ht-degree: 15%
 
    | 字段 | 功能 |
    |---------|----------|
-   | [!UICONTROL **馈送类型**] | 选择要创建的信息源类型：<ul><li>[!UICONTROL **实时馈送**]：导出当前和未来的数据。</li><li>[!UICONTROL **回填馈送**]：导出历史数据。 </li></ul> |
+   | [!UICONTROL **馈送类型**] | Select您要创建的馈送类型：<ul><li>[!UICONTROL **实时信息源**]：对于每小时信息源，每小时导出当前和未来数据；对于每日信息源，每天导出当前和未来数据，具体取决于您的频率窗口。</li><li>[!UICONTROL **回填馈送**]：导出历史数据。 使用回填馈送时，将历史数据划分为多个块，每个块包含数据视图时区的从午夜到午夜的一整天的数据。 数据按天分组，每天不传送一次。 尽快提供回填数据。</p></li></ul> |
    | [!UICONTROL **开始日期**] | 数据馈送开始的日期。 对于实时馈送，这必须是今天或未来的日期。 对于回填馈送，此日期必须是数据视图的数据保留窗口中的过去日期。 开始日期基于数据视图的时区。 |
    | [!UICONTROL **到期日期**] <br/>仅适用于实时馈送 | 数据馈送过期且不再运行的日期。 日期基于数据视图的时区。 |
    | [!UICONTROL **结束日期**]<br/>&#x200B;仅适用于回填馈送 | 数据馈送结束的日期。 结束日期不能是将来的日期。 日期基于数据视图的时区。 |
-   | [!UICONTROL **频率**]<br/>&#x200B;仅适用于实时馈送 | 选择应发送数据馈送的频率。 时间戳位于频率范围内的事件将包含在数据馈送交付中。 <p>选择以包含一小时的数据或一天的数据。</p><ul><li>**每日**：馈送包含一整天的数据，从数据视图时区的午夜到午夜。</li><li>**小时**：馈送包含一小时的数据。</li></ul> <p>每次投放还使用滚动的30天处理时段（在频率时段之前或之后），来限定区段、计算会话以及保留维度值。 处理窗口和&#x200B;[!UICONTROL **处理延迟**]&#x200B;设置都会影响包含哪些事件。 有关详细信息，请参阅[了解处理窗口](#data-feed-processing-window)和[了解处理延迟](#data-feed-processing-delay)。</p> |
-   | [!UICONTROL **粒度**]<br/>&#x200B;仅适用于回填馈送 | 用于将历史数据划分为块的时间间隔。 每个区块包含一整天的数据，时间范围从数据视图时区的午夜到午夜。 <p>粒度决定着数据的分组方式，而不是数据的提交频率。 回填数据会尽快提供，而不是每天提供一次。</p><p>此字段始终设置为&#x200B;[!UICONTROL **每日**]，无法修改。</p> |
+   | [!UICONTROL **频率**]<br/>&#x200B;仅适用于实时馈送 | Select应多久发送一次数据馈送。 时间戳位于频率范围内的事件将包含在数据馈送交付中。 <p>Select ，可包含1小时数据或1天数据。</p><ul><li>**每日**：馈送包含一整天的数据，从数据视图时区的午夜到午夜。</li><li>**小时**：馈送包含一小时的数据。</li></ul> <p>每次投放还使用滚动的30天处理时段（在频率时段之前或之后），来限定区段、计算会话以及保留维度值。 处理窗口和&#x200B;[!UICONTROL **处理延迟**]&#x200B;设置都会影响包含哪些事件。 有关详细信息，请参阅[了解处理窗口](#data-feed-processing-window)和[了解处理延迟](#data-feed-processing-delay)。</p> |
    | [!UICONTROL **处理延迟**] | Customer Journey Analytics 在处理数据馈送文件之前等待的时间。 在处理延迟期间到达的所有迟到事件都会包含在数据馈送中。 <p>选择足够长的延迟，以便连接中最慢的数据完成处理。 如果延迟时间过短，仍在处理中的数据将不会包含在数据馈送文件中。</p><p>最小处理延迟为2小时。 默认值基于连接中的数据集。 例如，如果启用了拼接，则默认为6小时。 某些类型的数据需要较长的延迟。 您选择的延迟取决于连接中的数据类型，例如流式传输、批处理、拼接、查找或配置文件数据。</p><p>在配置此选项之前，请参阅以下部分中描述的详细信息和示例，[了解处理延迟](#data-feed-processing-delay)。</p> |
-   | [!UICONTROL **压缩格式**] | 为传送到云目标的Parquet输出文件选择压缩格式。 从以下格式中选择：<ul><li>[!UICONTROL **Snappy**]：文件大小适中的快速压缩和解压缩。 现代数据平台（如BigQuery、Snowflake和Apache Spark）广泛支持。</li><li>[!UICONTROL **GZip**]：广泛兼容，包括与本身不支持Snappy的工具兼容。 如果您的下游管道需要广泛识别的压缩标准，则建议使用。</li><li>[!UICONTROL **Z标准(Zstd)**]：压缩效率高，解压缩速度快。 如果优先考虑最小化文件大小，并且您的工具支持Zstd，则适合。</li></ul><p>所有格式都压缩每个Parquet文件中的数据，一次压缩一列，因此您的数据仓库仍然可以只读取查询所需的列。</p><p>有关Parquet的优势以及如何在文件传送后查询或加载文件的信息，请参阅[在数据馈送中使用Parquet文件](/help/components/exports/cja-data-feeds/df-parquet.md)。</p> |
+   | [!UICONTROL **压缩格式**] | Select为发送到云目标的Parquet输出文件提供的压缩格式。 从以下格式中选择：<ul><li>[!UICONTROL **Snappy**]：文件大小适中的快速压缩和解压缩。 现代数据平台（如BigQuery、Snowflake和Apache Spark）广泛支持。</li><li>[!UICONTROL **GZip**]：广泛兼容，包括与本身不支持Snappy的工具兼容。 如果您的下游管道需要广泛识别的压缩标准，则建议使用。</li><li>[!UICONTROL **Z标准(Zstd)**]：压缩效率高，解压缩速度快。 如果优先考虑最小化文件大小，并且您的工具支持Zstd，则适合。</li></ul><p>所有格式都压缩每个Parquet文件中的数据，一次压缩一列，因此您的数据仓库仍然可以只读取查询所需的列。</p><p>有关Parquet的优势以及如何在文件传送后查询或加载文件的信息，请参阅[在数据馈送中使用Parquet文件](/help/components/exports/cja-data-feeds/df-parquet.md)。</p> |
 
 1. 在&#x200B;[!UICONTROL **投放**]&#x200B;选项卡的&#x200B;[!UICONTROL **目标**]&#x200B;部分中，配置要将数据发送到的目标。
 
@@ -221,8 +220,8 @@ ht-degree: 15%
    | 字段 | 功能 |
    |---------|----------|
    | [!UICONTROL **查看所有用户的目标**] | 如果您是系统管理员，则可以启用此选项以查看由组织中的所有用户创建的目标。 禁用此选项后，仅显示您创建的目标。 |
-   | [!UICONTROL **帐户**] | 执行以下其中一项操作：<ul><li>**使用现有帐户：**&#x200B;选择&#x200B;**[!UICONTROL 帐户]**&#x200B;字段旁边的下拉菜单。 或者，开始键入帐户名称，然后从下拉菜单中选择该名称。 <p>只有在配置帐户或与您所属的某个组织共享帐户后，您才可以使用帐户。</p></li><li>**创建新帐户：**&#x200B;在&#x200B;**[!UICONTROL 帐户]**&#x200B;下拉菜单中选择&#x200B;**[!UICONTROL 添加帐户]**。 有关如何配置帐户的信息，请参阅[配置云导出帐户](/help/components/exports/cloud-export-accounts.md)。</li></ul> |
-   | [!UICONTROL **位置**] | 执行以下其中一项操作：<ul><li>**使用现有位置：**&#x200B;选择&#x200B;**[!UICONTROL 位置]**&#x200B;字段旁边的下拉菜单。 或者，开始键入位置名称，然后从下拉菜单中选择该位置。</li><li>**创建新位置：**&#x200B;在&#x200B;**[!UICONTROL 位置]**&#x200B;下拉菜单中选择&#x200B;**[!UICONTROL 添加位置]**。 有关如何配置位置的信息，请参阅[配置云导出位置](/help/components/exports/cloud-export-locations.md)。</li></ul> |
+   | [!UICONTROL **帐户**] | 执行以下其中一项操作：<ul><li>**使用现有帐户：** Select **[!UICONTROL 帐户]**&#x200B;字段旁边的下拉菜单。 或者，开始键入帐户名称，然后从下拉菜单中选择该名称。 <p>只有在配置帐户或与您所属的某个组织共享帐户后，您才可以使用帐户。</p></li><li>**创建新帐户：** Select **[!UICONTROL 在**[!UICONTROL &#x200B;帐户&#x200B;]**下拉菜单中添加帐户]**。 有关如何配置帐户的信息，请参阅[配置云导出帐户](/help/components/exports/cloud-export-accounts.md)。</li></ul> |
+   | [!UICONTROL **位置**] | 执行以下其中一项操作：<ul><li>**使用现有位置：** Select **[!UICONTROL 位置]**&#x200B;字段旁边的下拉菜单。 或者，开始键入位置名称，然后从下拉菜单中选择该位置。</li><li>**创建新位置：** Select **[!UICONTROL 在**[!UICONTROL &#x200B;位置&#x200B;]**下拉菜单中添加位置]**。 有关如何配置位置的信息，请参阅[配置云导出位置](/help/components/exports/cloud-export-locations.md)。</li></ul> |
    | [!UICONTROL **覆盖默认路径或文件名**] | 启用此选项可覆盖为所选位置设置的默认路径或文件名。 覆盖仅适用于这个数据馈送，并决定了数据馈送文件发送到哪里。<p>启用此选项后，将显示&#x200B;[!UICONTROL **路径或文件名**]&#x200B;字段。</p> |
    | [!UICONTROL **路径或文件名**]<br/>&#x200B;仅在启用&#x200B;[!UICONTROL **覆盖默认路径或文件名**]&#x200B;时可用 | 指定一个路径或文件名（或两者），以确定文件发送到选定位置中的什么地方。 要将文件保存到位置的顶层文件夹，请指定`/`。<p>对于实时馈送，您可以使用以下任意变量使路径或文件名成为动态路径：</p><ul><li>**{yyyy}**： 4位数的日历年（区分大小写）</li><li>**{yy}**：2位数的日历年（区分大小写）</li><li>**{MM}**：2位数月份（区分大小写）</li><li>**{dd}**：2位数日（区分大小写）</li><li>**{HH}**：2位数小时（区分大小写）</li><li>**{mm}**：2位数的分钟数（区分大小写）</li><li>**{ss}**：2位数秒数（区分大小写）</li><li>**{fff}**： 3位数纳秒（区分大小写）</li><li>**{instance_id}**：请求（实例） UUID</li><li>**{export_id}**：导出（计划） UUID</li><li>**{idx}**：索引从0开始（每个文件都增加）</li><li>**{total}**：整个传输作业的文件总数</li><li>**{completion_millis}**：传输时间（以毫秒为单位）</li></ul><p>例如，如果您指定`${yyyy}/${MM}/${dd}/my-feed-${instance_id}-${idx}`，则在2027年1月15日交付的实时馈送将具有以下文件路径和名称： `[prefix_folder_name]/2027/01/15/my-feed-[UUID]-1.parquet`</p> |
    | [!UICONTROL **完成时和到期时通知问题**] | 指定一个或多个电子邮件地址，以便在数据馈送完成、即将过期或遇到问题时接收通知。 请使用逗号分隔多个电子邮件地址。 |
@@ -280,7 +279,7 @@ ht-degree: 15%
 
 * [!UICONTROL **会话**]：值将保留到会话结束为止。 如果会话在处理窗口之前启动，则不会考虑在处理窗口之前设置的值。
 * [!UICONTROL **人员报告窗口**]：30天的处理窗口用作过期时间。 只有在处理窗口中设置的值会保留。
-* [!UICONTROL **自定义时间**]：维度上设置的自定义时间的值将保留。 如果自定义时间长于30天处理时段，则数据馈送会在处理时段（最长90天）开始之前进行回顾，这样在处理时段之前设置的维度值可以保留到投放中的事件。
+* [!UICONTROL **自定义时间**]：维度上设置的自定义时间的值将保留。 如果自定义时间长于30天处理时段，则数据馈送会在处理时段（在B2B edition中为90天或13个月）开始之前进行回顾，这样在处理时段之前设置的维度值可以保留到投放中的事件。
 
   <!--FOLLOW-UP: Remove this note when the persistence back-end change (AN-495620) ships. Also remove the matching sentence in df-comparison-workspace.md (Dimension persistence bullet).-->
 
@@ -306,7 +305,7 @@ ht-degree: 15%
 
 * 在处理时段&#x200B;**内的某个时间该用户符合原始营销活动**&#x200B;的资格。
 
-  如果用户在9天前符合原始营销活动的资格，则原始营销活动&#x200B;**包含在数据馈送中**。 如果用户在45天前符合条件，则不包括原始营销活动&#x200B;**&#x200B;**，因为它在30天处理窗口之外。
+  如果用户在9天前符合原始营销活动的资格，则原始营销活动&#x200B;**包含在数据馈送中**。 如果用户在45天前符合条件，则不包括原始营销活动&#x200B;****，因为它在30天处理窗口之外。
 
 >[!ENDSHADEBOX]
 

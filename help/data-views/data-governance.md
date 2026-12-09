@@ -34,13 +34,11 @@ topic_v2:
     internal-label: Governance
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 0b6dc1d738b5f1a8aa430c990f8eb24df5d95653
+source-git-commit: 9e21b24fa4eb64ff084b406f2f780789e28591c4
 workflow-type: tm+mt
-source-wordcount: 770
-ht-degree: 65%
-
+source-wordcount: '780'
+ht-degree: 64%
 ---
-
 # 标签、策略和营销操作
 
 在 Experience Platform 中创建数据集时，可以为数据集中的部分或所有元素创建[数据使用情况标签](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/data-governance/labels/reference)。 可以在 Customer Journey Analytics 中查看这些标签和政策。
@@ -50,17 +48,17 @@ Customer Journey Analytics特别关注以下标签和营销操作：
 
 | 标签 | 营销操作 | 定义 |
 |---------|----------|---------|
-| `C2` | [!UICONTROL 导出到第三方] | 标签和关联的营销操作表示，如果启用了相应的DULE策略，则数据无法导出到第三方。 |
-| `C3` | [!UICONTROL 与可直接识别的数据合并] | 标签和关联的营销操作表示，如果启用了相应的DULE策略，则数据无法与直接可识别的信息组合或以其他方式使用。 |
-| `C8` | [!UICONTROL Analytics] | 标签和关联的营销操作表示，如果启用了相应的DULE策略，则数据无法用于组织网站或应用程序上的分析。 |
-| `C9` | [!UICONTROL 数据科学] | 标签和关联的营销操作意味着，如果启用了相应的DULE策略，则数据无法在数据科学工作流中使用。 |
-| `C12` | [!UICONTROL 数据导出] | 标签和相关营销操作表明，如果启用了相应的DULE策略，则无法从Customer Journey Analytics（通过报表、导出、API等）导出或下载以这种方式标记的架构字段。 |
+| `C2` | [!UICONTROL 导出到第三方] | 标签和相关联的营销操作表示如果启用了相应的数据使用标签策略，则数据无法导出到第三方。 |
+| `C3` | [!UICONTROL 与可直接识别的数据合并] | 标签和关联的营销操作表示，如果启用了相应的数据使用标签策略，则数据无法与直接可识别的信息组合或以其他方式使用。 |
+| `C8` | [!UICONTROL Analytics] | 标签和关联的营销操作表示，如果启用了相应的数据使用标签策略，则数据无法用于组织网站或应用程序上的分析。 |
+| `C9` | [!UICONTROL 数据科学] | 标签和关联的营销操作意味着，如果启用了相应的数据使用标签策略，则数据无法在数据科学工作流中使用。 |
+| `C12` | [!UICONTROL 数据导出] | 标签和相关营销操作表明，如果启用了相应的数据使用标签策略，则无法从Customer Journey Analytics（通过报表、导出、API等）导出或下载以这种方式标记的架构字段。 |
 
 >[!NOTE]
 >
->数据使用情况标签不会自动传播到拼合数据集。 但可以手动添加它们。
+>数据使用标签不会自动传播到拼合数据集。 但可以手动添加它们。
 
-标签本身并不意味着强制执行这些数据使用情况标签。 这就是政策的用途。 您可以使用 [Experience Platform UI](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/data-governance/policies/user-guide) 或通过 Experience Platform 中的[政策服务 API](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/data-governance/api/overview) 创建政策。
+仅有标签本身并不意味着这些数据使用情况标签会被强制执行。 这就是政策的用途。 您可以使用 [Experience Platform UI](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/data-governance/policies/user-guide) 或通过 Experience Platform 中的[政策服务 API](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/data-governance/api/overview) 创建政策。
 
 Experience Platform中提供了五个Adobe定义的策略，这些策略可能会在Customer Journey Analytics中显示，并影响报表和数据导出：
 
@@ -94,7 +92,7 @@ Experience Platform中提供了五个Adobe定义的策略，这些策略可能�
 
 单击&#x200B;**[!UICONTROL 应用]**&#x200B;查看哪些组件附有标签。
 
-## 筛选数据视图中的数据管理策略
+## 筛选数据视图中的数据治理策略
 
 您可以检查某个策略（例如，您创建的名为 **[!UICONTROL 强制分析]** 的策略）是否已启用。 以及该策略是否阻止使用某些 Customer Journey Analytics 数据视图元素进行分析或数据导出。
 
