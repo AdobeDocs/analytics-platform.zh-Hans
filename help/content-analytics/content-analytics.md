@@ -41,13 +41,11 @@ topic_v2:
     internal-label: Machine learning
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: e3936b74ba4b4cf23e1b7235e545091a8cb546ed
+source-git-commit: 9e21b24fa4eb64ff084b406f2f780789e28591c4
 workflow-type: tm+mt
-source-wordcount: 1019
+source-wordcount: '1020'
 ht-degree: 43%
-
 ---
-
 
 # Content Analytics 概述
 
@@ -105,7 +103,7 @@ Content Analytics使用Experience Platform事件数据集中的Web和移动图�
 
 >[!NOTE]
 >
->如果您已许可Privacy and Security Shield插件，请注意，DULE标签设置或客户管理的密钥不涵盖受Content Analytics约束的体验和资源。 而且，Content Analytics 不是 HIPAA 就绪的服务。
+>如果您已许可Privacy and Security Shield加载项，请注意，数据使用标签或客户管理的密钥不涵盖受Content Analytics约束的体验和资源。 而且，Content Analytics 不是 HIPAA 就绪的服务。
 >
 
 >[!IMPORTANT]
@@ -118,6 +116,6 @@ Content Analytics使用Experience Platform事件数据集中的Web和移动图�
 >
 >[Content Analytics报表](report/report.md)
 >[配置 Content Analytics](config/configuration.md)
->[在 Customer Journey Analytics 中计算跳出次数和跳出率](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/calculating-bounces-bounce-rate-in-adobe-customer-journey-analytics-options-and-implications-12722?profile.language=zh-Hans&lang=zh_cn)
+>[在 Customer Journey Analytics 中计算跳出次数和跳出率](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/calculating-bounces-bounce-rate-in-adobe-customer-journey-analytics-options-and-implications-12722?lang=zh_cn)
 >
 
