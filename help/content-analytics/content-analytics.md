@@ -84,7 +84,7 @@ Content Analytics使用Experience Platform事件数据集中的Web和移动图�
 ![Content Analytics 工作原理](assets/aca-overview-new-paid-media.gif)
 
 
-1. 当用户访问为Content Analytics](config/configuration.md)配置的网站或应用程序[时，Experience Platform Web或Mobile SDK会记录与内容的展示次数和交互情况。
+1. 当用户访问为Content Analytics[&#128279;](config/configuration.md)配置的网站或应用程序时，Experience Platform Web或Mobile SDK会记录与内容的展示次数和交互情况。
 付费媒体数据每天从源连接器（例如，到Google和Meta）收集到数据集中。 Content Analytics监控[配置的付费媒体数据集](config/configuration.md)以获取新的无特征化资源和体验，并使用广告数据集元数据来撰写体验HTML。 该体验HTML会作为付费媒体体验与资源详细信息相结合。
 
 1. 身份和功能化服务会处理这些交互（来自Web和移动设备）和体验（来自付费媒体）。 该流程包括检索服务，该服务会修订定义交互的已配置URL的面向公众的版本，以及定义体验的HTML。 对于所有这些检索到的URL和HTML，Identity Service将唯一标识体验和资源。 功能化服务应用AI/ML服务来发现体验和资产元数据和属性。
