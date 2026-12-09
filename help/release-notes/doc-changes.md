@@ -55,10 +55,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 35c542234e621cd340f47015b1055d0729c963f2
+source-git-commit: e182afd27c3541b9cf06170e75d63b6b3082c724
 workflow-type: tm+mt
-source-wordcount: '7541'
-ht-degree: 91%
+source-wordcount: '7581'
+ht-degree: 90%
 ---
 
 # Customer Journey Analytics - 文档更新
@@ -70,6 +70,7 @@ Customer Journey Analytics 文档自创建以来进行了以下更新。
 | 功能 | 描述 |
 |---|---|
 | **2026年12月** | |
+| B2B人员帐户拼接的护栏 | 为每个帐户的可报告行添加了[护栏](/help/technotes/guardrails.md)，并将B2B人员添加到帐户拼接回顾窗口和重播频率。 还删除了重复行并阐明了数据视图护栏的名称。 |
 | 每年每个连接的行数的护栏 | 对于某些数据中心，更新了每年[&#128279;](/help/technotes/guardrails.md#data-transfer-limits)每个连接行数的护栏，上限较高。 |
 | **2026年11月** | |
 | 升级到Customer Journey Analytics时使用合作者 | 更新了[从Adobe Analytics升级到Customer Journey Analytics](/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md)，其中包含指向新Adobe CX Enterprise Coworker功能的链接，如生成升级步骤和验证数据。 |
