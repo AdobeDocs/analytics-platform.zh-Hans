@@ -83,7 +83,7 @@ Analysis Workspace中的矩阵可视化图表允许您查看来自两个维度�
 
 | 洞察 | 示例 | 矩阵配置 |
 |---------|----------|---------|
-| 按渠道比较营销支出，例如您在[Adobe Marketing Campaign Analytics](https://experienceleague.adobe.com/zh-hans/docs/marketing-campaign-analytics/using/overview)中使用的支出数据。 | <ul><li>哪些营销渠道将趋势金额一起支出？ 这有助于您了解以下问题：在假日营销活动中，电视和付费社交支出是否都会增加？</li><li>哪些渠道的支出独立于其他渠道，或流向相反？ 这可以帮助你理解一些问题，比如，当你把预算从电视转移到付费社交时，电视支出会随着付费社交支出的增加而下降吗？</li></ul> | 例如，在[配置“矩阵”可视化图表](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization)时，您可以使用以下组件和值来查看哪些营销渠道的支出金额呈共同趋势：<ul><li>[!UICONTROL **矩阵类型**]：[!UICONTROL **关联强度**]</li><li>[!UICONTROL **行维度**]：_营销渠道_</li><li>[!UICONTROL **列维度**]： _营销渠道_</li><li>[!UICONTROL **量度**]：_支出_</li></ul><p>每个单元格都会显示这两个营销渠道趋势的紧密程度，从–1到+1。</p> |
+| 按渠道比较营销支出，例如您在[Adobe Marketing Campaign Analytics](https://experienceleague.adobe.com/en/docs/marketing-campaign-analytics/using/overview)中使用的支出数据。 | <ul><li>哪些营销渠道将趋势金额一起支出？ 这有助于您了解以下问题：在假日营销活动中，电视和付费社交支出是否都会增加？</li><li>哪些渠道的支出独立于其他渠道，或流向相反？ 这可以帮助你理解一些问题，比如，当你把预算从电视转移到付费社交时，电视支出会随着付费社交支出的增加而下降吗？</li></ul> | 例如，在[配置“矩阵”可视化图表](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization)时，您可以使用以下组件和值来查看哪些营销渠道的支出金额呈共同趋势：<ul><li>[!UICONTROL **矩阵类型**]：[!UICONTROL **关联强度**]</li><li>[!UICONTROL **行维度**]：_营销渠道_</li><li>[!UICONTROL **列维度**]： _营销渠道_</li><li>[!UICONTROL **量度**]：_支出_</li></ul><p>每个单元格都会显示这两个营销渠道趋势的紧密程度，从–1到+1。</p> |
 | 比较页面或产品的趋势。 | <ul><li>哪些页面的页面查看次数共同呈现这种趋势？ 这可以帮助您了解以下问题：当新产品页面的页面查看次数在发布后增加时，该产品常见问题页面的页面查看次数是否也会增加？</li><li>哪些产品的销售趋势是同时出现的，哪些产品的销售趋势是相反的？ 这有助于您了解以下问题：当新款手机的销量上升时，旧款手机的销量会下降吗？</li></ul> | 例如，在[配置矩阵可视化图表](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization)时，您可以使用以下组件和值来查看哪些页面的页面查看呈共同趋势：<ul><li>[!UICONTROL **矩阵类型**]：[!UICONTROL **关联强度**]</li><li>[!UICONTROL **行维度**]：_页面_</li><li>[!UICONTROL **列维度**]： _页_</li><li>[!UICONTROL **量度**]：_页面查看次数_</li></ul><p>每个单元格都会显示这两个页面的页面查看趋势之间的紧密程度，从–1到+1。</p> |
 | 找到共同的外部影响，例如季节性或营销策划。 Dimension项目可能会同时呈趋势，即使它们很少同时出现。 | <ul><li>哪些产品的销售额会同时上升和下降，即使它们很少一起购买？ 这可以帮助你理解这样的问题，比如防晒霜和泳衣的销量在夏天都上升了吗？</li></ul> | 例如，在[配置矩阵可视化图表](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization)时，您可以使用以下组件和值来查看哪些产品的销售额同时上升和下降：<ul><li>[!UICONTROL **矩阵类型**]：[!UICONTROL **关联强度**]</li><li>[!UICONTROL **行维度**]：_产品名称_</li><li>[!UICONTROL **列维度**]： _产品名称_</li><li>[!UICONTROL **量度**]：_收入_</li></ul><p>每个单元格显示了这两种产品的收入在–1到+1之间的趋势程度。 很少一起购买的产品之间的强烈相关性，可能表明它们有着共同的外部影响，例如季节性。</p> |
 
@@ -93,7 +93,7 @@ Analysis Workspace中的矩阵可视化图表允许您查看来自两个维度�
 
 ## 在矩阵、自由格式表、维恩图或散点图可视化图表之间进行选择
 
-矩阵可视化图表与使用自由格式表[&#128279;](/help/analysis-workspace/visualizations/freeform-table/freeform-table-multidimensions.md)中的多个维度列的、[维恩可视化图表](/help/analysis-workspace/visualizations/venn.md)和[散点可视化图表](/help/analysis-workspace/visualizations/scatterplot.md)具有相似之处。 每个可视化图表都会显示组件如何相互关联，但它们使用的组件以及显示结果的方式有所不同。
+矩阵可视化图表与使用自由格式表](/help/analysis-workspace/visualizations/freeform-table/freeform-table-multidimensions.md)中的多个维度列的[、[维恩可视化图表](/help/analysis-workspace/visualizations/venn.md)和[散点可视化图表](/help/analysis-workspace/visualizations/scatterplot.md)具有相似之处。 每个可视化图表都会显示组件如何相互关联，但它们使用的组件以及显示结果的方式有所不同。
 
 ### 何时使用每个可视化图表
 
