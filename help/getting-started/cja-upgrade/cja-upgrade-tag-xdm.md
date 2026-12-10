@@ -28,10 +28,10 @@ topic_v2:
     internal-label: Customer journeys
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: ff8dd2ce69882beaf23249929b0a3803dbec3550
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '1377'
-ht-degree: 95%
+source-wordcount: '1412'
+ht-degree: 90%
 ---
 # 将 XDM 数据收集逻辑添加到您的标记中 {#upgrade-tag-xdm}
 
@@ -94,9 +94,7 @@ ht-degree: 95%
 
      ![使用页面信息创建日期元素](assets/create-dataelement-1.png)
 
-     或者您可以使用数据层变量中的值，例如 `pageName` 和 [!UICONTROL JavaScript 变量]数据元素类型来定义数据元素。
-
-     ![使用页面信息创建数据元素](assets/create-dataelement-2.png)
+     或者，如果您的网站使用[Adobe客户端数据层](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/collection/acdl/overview)，则原本可以使用数据层中的值。 安装Adobe客户端数据层扩展，然后使用其[数据层计算状态](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state)数据元素类型以及诸如`page.name`之类的路径。
 
 1. 选择&#x200B;**[!UICONTROL 保存]**。
 

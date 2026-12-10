@@ -37,10 +37,10 @@ topic_v2:
     internal-label: Implementation
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '10578'
-ht-degree: 98%
+source-wordcount: '10616'
+ht-degree: 97%
 ---
 # 派生字段 {#derived-fields}
 
@@ -392,6 +392,8 @@ ht-degree: 98%
 ### 简单易用的机器人检测 {#botdetection}
 
 此函数模板实现了轻量级的机器人识别功能。
+
+如果您通过启用了[数据流机器人检测](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/datastreams/bot-detection)的Edge Network收集数据，则您的事件已包含机器人得分，您可以直接对其进行分段。 请参阅[设置（区段）](/help/data-views/create-dataview.md#segment-settings)。
 
 +++ 详细信息
 

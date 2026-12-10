@@ -45,10 +45,10 @@ topic_v2:
     internal-label: Data management
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '3516'
-ht-degree: 82%
+source-wordcount: '3551'
+ht-degree: 80%
 ---
 # 通过Web SDK引入数据
 
@@ -93,7 +93,7 @@ ht-degree: 82%
 
 1. 选择&#x200B;**[!UICONTROL 创建架构]**。
 
-1. 在“创建模式”向导的“选择类”步骤中：
+1. 在Select中，“创建架构”向导的类步骤：
 
    1. 选择&#x200B;**[!UICONTROL 体验事件]**。
 
@@ -343,9 +343,7 @@ Web SDK从Edge Network获取ECID，因此您无需将[!UICONTROL Experience Clou
 
      ![使用页面信息创建日期元素](./assets/create-dataelement-1.png)
 
-     或者您可以使用数据层变量中的值，例如 `pageName` 和 [!UICONTROL JavaScript 变量]数据元素类型来定义数据元素。
-
-     ![使用页面信息创建数据元素](./assets/create-dataelement-2.png)
+     或者，如果您的网站使用[Adobe客户端数据层](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/collection/acdl/overview)，则原本可以使用数据层中的值。 安装Adobe客户端数据层扩展，然后使用其[数据层计算状态](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state)数据元素类型以及诸如`page.name`之类的路径。
 
    - 选择&#x200B;**[!UICONTROL 保存]**。
 

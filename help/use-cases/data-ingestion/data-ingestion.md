@@ -40,10 +40,10 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: cd12bd7f6943be6c58694af1374d32a1639d1578
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '827'
-ht-degree: 86%
+source-wordcount: '841'
+ht-degree: 80%
 ---
 # Customer Journey Analytics 的数据摄取选项
 
@@ -55,7 +55,7 @@ ht-degree: 86%
 
 ### 通过 Adobe Experience Platform 中的标记（以前称为 [!UICONTROL Launch]）
 
-1. [创建数据层](https://experienceleague.adobe.com/docs/analytics/implementation/prepare/data-layer.html?lang=zh-Hans)（如果尚未创建）。 数据层是网站上 JavaScript 对象的框架，其中包含实施中使用的所有变量值。 它让您可以在实施中拥有更大的控制力且更便于维护。
+1. [创建数据层](https://experienceleague.adobe.com/zh-hans/docs/analytics/implementation/prepare/data-layer)（如果尚未创建）。 数据层是网站上的JavaScript结构，用于公开实施中使用的数据。 它让您可以在实施中拥有更大的控制力且更便于维护。 Adobe建议[Adobe客户端数据层](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/collection/acdl/overview)。
 1. 使用 [Adobe Experience Platform 标记](https://experienceleague.adobe.com/docs/analytics/implementation/launch/overview.html?lang=zh-Hans)在您的站点上实施代码以收集数据（如果尚未实施）。 这一标记管理解决方案可让您在满足其他标记要求的同时部署 Analytics 代码。 标记提供了与其他解决方案和产品的集成，并允许您部署自定义代码。 所有这些任务都可以在不依赖组织中的任何开发团队更新您网站代码的情况下完成。
 1. 在 Adobe Experience Platform 中创建一个 [Adobe Analytics Source Connector](https://experienceleague.adobe.com/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/analytics.html?lang=zh-Hans)。 该源连接器将会在名为[体验数据模型 (XDM) 系统](https://experienceleague.adobe.com/docs/experience-platform/xdm/home.html?lang=zh-Hans)的标准化框架中，将分析数据摄取到 Experience Platform。 另查看[在 Customer Journey Analytics 中使用 Adobe Analytics 报告包](/help/getting-started/aa-vs-cja/aa-data-in-cja.md)。
 1. 使用 [Customer Journey Analytics](https://experienceleague.adobe.com/docs/analytics-platform/using/cja-overview/cja-getting-started.html?lang=zh-Hans) 创建一个或多将纳入您的跨渠道报表的连接和数据视图。

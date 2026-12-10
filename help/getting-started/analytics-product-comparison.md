@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Reporting
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 86424aaa6a40c7d3fb4f8ae6559f9ec2dfa4c6dd
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '461'
+source-wordcount: '399'
 ht-degree: 43%
 ---
 
@@ -33,14 +33,14 @@ ht-degree: 43%
 
 使用此页面可比较关键属性上的Customer Journey Analytics报告和导出工具，以帮助您根据分析或数据导出需求选择适当的工具。
 
-| 产品名称和帮助链接 | [Analysis Workspace](/help/analysis-workspace/home.md) | [Report Builder](/help/report-builder/rb-overview.md) | [完整表格导出](/help/analysis-workspace/export/export-cloud.md) | [数据馈送](/help/components/exports/cja-data-feeds/data-feed-overview.md) | [API](https://developer.adobe.com/cja-apis/docs/) | MCP | BI 扩展 | 同事 |
+| 产品名称和帮助链接 | [Analysis Workspace](/help/analysis-workspace/home.md) | [Report Builder](/help/report-builder/rb-overview.md) | [完整表格导出](/help/analysis-workspace/export/export-cloud.md) | [数据馈送](/help/components/exports/cja-data-feeds/data-feed-overview.md) | [API](https://developer.adobe.com/cja-apis/docs/) | MCP | BI 扩展 | Coworker |
 |---|---|---|---|---|---|---|---|---|
 | **访问方法** | 浏览器 | Microsoft Excel | 浏览器 | 通过浏览器进行设置 | RESTful API工具 | 与MCP兼容的工具 | BI 工具 | 与MCP兼容的工具 |
 | **数据粒度** | 汇总 | 汇总 | 汇总 | 事件 | 汇总 | 汇总 | 汇总 | 汇总 |
 | **ECID可用** | 否 | 否 | 否 | 是 | 否 | 否 | 否 | 否 |
 | **时间戳可用** | 否 | 否 | 否 | 是 | 否 | 否 | 否 | 否 |
 | **处理级别** | 完全处理 | 完全处理，具有单独的实时报表 | 完全处理 | 完全处理 | 完全处理 | 完全处理 | 完全处理 | 完全处理 |
-| **应用机器人过滤的位置** | 在[数据流](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/datastreams/bot-detection)内和/或[CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection)内 | 在[数据流](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/datastreams/bot-detection)内和/或[CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection)内 | 在[数据流](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/datastreams/bot-detection)内和/或[CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection)内 | 在[数据流](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/datastreams/bot-detection)内和/或[CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection)内 |  |  | 在[数据流](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/datastreams/bot-detection)内和/或[CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection)内 | |
+| **应用机器人过滤的位置** <br> [了解详情](/help/data-views/create-dataview.md#segment-settings) | 数据视图 | 数据视图 | 数据视图 | 数据视图 | 数据视图 | 数据视图 | 数据视图 | 数据视图 |
 | **可见的行限制（分页前）** | 400 | 50,000 | 限额为 300 万、3000 万、1.5 亿或 3 亿，具体取决于等级 | 依赖层 | 50,000 | 50,000 | 50,000 | 50,000 |
 | **多个数据视图** | 是，一个项目可以包含来自多个数据视图的数据 | 是，一个项目可以包含来自多个数据视图的数据 | 否，导出只能包含一个数据视图中的数据 | 否，导出只能包含一个数据视图中的数据 | 否，每个查询只能引用一个数据视图 | 否，每个查询只能引用一个数据视图 | 否，每个查询只能引用一个数据视图 | 是，如果用户提示 |
 | **维度列数** | 最多5个 | ? | 最多10 | 无限制 | 最多5个 | ? | ? | ? |

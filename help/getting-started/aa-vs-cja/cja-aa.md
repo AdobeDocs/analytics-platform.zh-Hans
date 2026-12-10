@@ -81,10 +81,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 86424aaa6a40c7d3fb4f8ae6559f9ec2dfa4c6dd
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '3089'
-ht-degree: 97%
+source-wordcount: '3125'
+ht-degree: 96%
 ---
 # Customer Journey Analytics 功能支持
 
@@ -130,7 +130,7 @@ ht-degree: 97%
 | **异常检测** | 全面支持 |
 | **资产转移** | 全面支持 |
 | **归因功能** | 全面支持 |
-| **机器人检测** | [全面支持](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/datastreams/bot-detection) |
+| **机器人检测** | 全面支持。 [数据流机器人检测](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/datastreams/bot-detection)为`botDetection.score`字段中的每个事件添加机器人分数，这允许您创建包括或排除机器人数据的区段。 您还可以使用[简单机器人检测](/help/data-views/derived-fields/derived-fields.md#botdetection)派生的字段模板。 |
 | **计算量度** | 全面支持。 传统 Analysis Workspace 中的任何现有计算量度都不会移植到 Customer Journey Analytics。 |
 | **日程表事件** | 全面支持。 日程表事件在 Workspace 中已作为[注释](/help/components/annotations/overview.md)实施。 |
 | **CSV 下载** | 全面支持 |

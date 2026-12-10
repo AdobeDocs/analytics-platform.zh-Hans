@@ -38,10 +38,10 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '707'
-ht-degree: 54%
+source-wordcount: '744'
+ht-degree: 52%
 ---
 # 升级替代方案：将数据层发送到 Customer Journey Analytics {#data-collection-data-layer}
 
@@ -95,6 +95,8 @@ ht-degree: 54%
 将整个数据层发送到Customer Journey Analytics的基本步骤如下：
 
 1. 配置实施以在所需时间将数据发送到 Adobe，并将 JSON 负载配置为完整的数据层。
+
+   如果您的站点使用Adobe客户端数据层，请在`data`对象中发送其计算状态。 请参阅[发送数据层以在数据流](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/collection/acdl/web-sdk#data)中进行映射。
 
 1. 将每个数据层元素映射到所需的 XDM 字段。
 

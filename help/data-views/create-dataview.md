@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Governance
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: bee7d50a93c222e945f8a5f9a30e50a410d3f1f2
 workflow-type: tm+mt
-source-wordcount: '3192'
-ht-degree: 76%
+source-wordcount: '3274'
+ht-degree: 74%
 ---
 # 创建或编辑数据视图
 
@@ -130,7 +130,7 @@ ht-degree: 76%
 
 <!-- markdownlint-enable MD034 -->
 
-选择&#x200B;**[!UICONTROL 启用Data Insights Agent]**&#x200B;以启用Data Insights Agent的数据视图。 Data Insights Agent是一款创新型人工智能对话代理，可帮助您通过文本提示快速分析数据。 代理使用数据视图中的组件并使用实际数据在Analysis Workspace中构建相关可视化图表。
+为Data Insights Agent启用Select **[!UICONTROL 启用]**&#x200B;以启用Data Insights Agent的数据视图。 Data Insights Agent是一款创新型人工智能对话代理，可帮助您通过文本提示快速分析数据。 代理使用数据视图中的组件并使用实际数据在Analysis Workspace中构建相关可视化图表。
 
 
 ### 日程表
@@ -182,7 +182,7 @@ ht-degree: 76%
 
 要重命名系统容器，请执行以下操作：
 
-1. 选择![编辑](/help/assets/icons/Edit.svg)以编辑容器的&#x200B;**[!UICONTROL 显示名称]**。
+1. Select ![编辑](/help/assets/icons/Edit.svg)以编辑容器的&#x200B;**[!UICONTROL 显示名称]**。
 1. 为容器定义新名称。
 1. 选择&#x200B;**[!UICONTROL 保存]**。
 
@@ -197,16 +197,16 @@ ht-degree: 76%
 
 要添加自定义容器，请执行以下操作：
 
-1. 选择&#x200B;**[!UICONTROL 添加自定义容器]**。
+1. Select **[!UICONTROL 添加自定义容器]**。
 1. 在&#x200B;**[!UICONTROL 添加容器]**&#x200B;对话框中：
-   1. 从&#x200B;**[!UICONTROL 容器]**&#x200B;下拉菜单中选择一个容器。 例如： **[!UICONTROL productListItems.productCategories]**。 选择后，您会看到&#x200B;**[!UICONTROL 架构路径]**&#x200B;和&#x200B;**[!UICONTROL 架构类型]**&#x200B;的更新值。
+   1. 从&#x200B;**[!UICONTROL Container]**&#x200B;下拉菜单中Select容器。 例如： **[!UICONTROL productListItems.productCategories]**。 选择后，您会看到&#x200B;**[!UICONTROL 架构路径]**&#x200B;和&#x200B;**[!UICONTROL 架构类型]**&#x200B;的更新值。
 
    1. 输入容器的&#x200B;**[!UICONTROL 显示名称]**。 例如：`Product Categories`。
    1. 选择&#x200B;**[!UICONTROL 保存]**。
 
 要编辑自定义容器，请执行以下操作：
 
-1. 为&#x200B;**[!UICONTROL 显示名称]**&#x200B;列中的自定义容器选择![更多](/help/assets/icons/More.svg)。
+1. 在&#x200B;**[!UICONTROL 显示名称]**&#x200B;列中自定义容器的Select ![更多](/help/assets/icons/More.svg)。
 1. 从上下文菜单中选择![编辑](/help/assets/icons/Edit.svg)**[!UICONTROL 编辑]**。
 1. 在&#x200B;**[!UICONTROL 编辑容器]**&#x200B;对话框中：
    1. 修改&#x200B;**[!UICONTROL 容器]**&#x200B;或&#x200B;**[!UICONTROL 显示名称]**，或同时修改两者。
@@ -214,8 +214,8 @@ ht-degree: 76%
 
 要删除自定义容器，请执行以下操作：
 
-1. 在“显示名称”列中为自定义容器选择![更多](/help/assets/icons/More.svg)。
-1. 从上下文菜单中选择![删除](/help/assets/icons/Delete.svg) **[!UICONTROL 删除]**。
+1. 在“显示名称”列中自定义容器的Select ![更多](/help/assets/icons/More.svg)。
+1. Select ![删除](/help/assets/icons/Delete.svg) **[!UICONTROL 从上下文菜单删除]**。
 
    >[!NOTE]
    >
@@ -224,9 +224,9 @@ ht-degree: 76%
 
 要更改自定义容器的列表，请执行以下操作：
 
-1. 选择![ColumnSetting](/help/assets/icons/ColumnSetting.svg)。
+1. Select ![列设置](/help/assets/icons/ColumnSetting.svg)。
 1. 在&#x200B;**[!UICONTROL 自定义表]**&#x200B;中：
-   1. 选择要显示的列。
+   1. Select要显示的列。
    1. 选择&#x200B;**[!UICONTROL 保存]**。
 
 
@@ -269,7 +269,7 @@ ht-degree: 76%
 
 ### 重复的指标或维度
 
-复制量度或维度，然后修改特定设置，是从单个架构字段创建多个量度或维度的有效方法。 在指标或维度在右上角的名称下选择[!UICONTROL 复制]设置。 修改新维度或量度，并以更具描述性的名称保存它。
+复制量度或维度，然后修改特定设置，是从单个架构字段创建多个量度或维度的有效方法。 在右上角的量度或维度名称下Select [!UICONTROL 复制]设置。 修改新维度或量度，并以更具描述性的名称保存它。
 
 ### 筛选架构字段或数据集
 
@@ -340,8 +340,8 @@ ht-degree: 76%
 
   * **[!UICONTROL 数据类型]** - 您可以选择以下一种或多种数据类型：[!UICONTROL 字符串]、[!UICONTROL 整数]、[!UICONTROL 短整数]、[!UICONTROL 布尔值]、[!UICONTROL 双精度浮点数]、[!UICONTROL 字节]、[!UICONTROL 长整数]、[!UICONTROL 日期]或[!UICONTROL 日期时间]。
   * **[!UICONTROL 数据集]** - 选择一个或多个数据集。
-  * **[!UICONTROL 数据管理]**：从[!UICONTROL 自定义标签]、[!UICONTROL 合同标签]、[!UICONTROL 身份标签]、[!UICONTROL 敏感度标签]、[!UICONTROL 合作伙伴生态系统]或[!UICONTROL 策略]子类别中选择一个或多个标签。
-  * **[!UICONTROL 其他]** — 选择以下一个或多个选项：
+  * **[!UICONTROL 数据管理]**： Select一个或多个来自[!UICONTROL 自定义标签]、[!UICONTROL 合同标签]、[!UICONTROL 身份标签]、[!UICONTROL 敏感度标签]、[!UICONTROL 合作伙伴生态系统]或[!UICONTROL 策略]子类别的标签。
+  * **[!UICONTROL 其他]** - Select提供以下一个或多个选项：
 
     * [!UICONTROL 包含数据]
 
@@ -363,7 +363,7 @@ ht-degree: 76%
 
    ![数据视图设置](assets/dataview-settings.png)
 
-1. 配置应用于整个数据视图的区段。 请参阅下面的[设置（区段）](#settings-filters)。
+1. 配置应用于整个数据视图的区段。 请参阅下面的[设置（区段）](#segment-settings)。
 1. 配置会话超时和量度。 请参阅下列[会话设置。](#session-settings)
 
 1. 选择&#x200B;**[!UICONTROL “保存并继续”]**，以继续配置新的或现有的数据视图。 选择&#x200B;**[!UICONTROL “保存”]**，以保存现有数据视图的配置。
@@ -371,6 +371,8 @@ ht-degree: 76%
 ### 设置（区段） {#segment-settings}
 
 您可以添加要应用于整个数据视图的区段。 此区段应用于您在 Workspace 中运行的任何报告。 将一个区段从左边栏中的组件拖至&#x200B;**[!UICONTROL 添加区段]**&#x200B;字段。
+
+例如，如果您通过启用了[数据流机器人检测](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/datastreams/bot-detection)的Edge Network收集数据，则每个事件都将包含从`0`到`1`的`botDetection.score`字段中的机器人分数。 将此字段作为量度添加到您的数据视图，然后创建一个区段，以排除该量度大于或等于您选择的阈值的事件。 在此处添加该区段可从使用此数据视图的每个报表中排除机器人流量。
 
 ### 会话设置
 
