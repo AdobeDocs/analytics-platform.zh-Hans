@@ -28,10 +28,10 @@ topic_v2:
     internal-label: Customer journeys
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: ff8dd2ce69882beaf23249929b0a3803dbec3550
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '1377'
-ht-degree: 95%
+source-wordcount: '1412'
+ht-degree: 90%
 ---
 # 将 XDM 数据收集逻辑添加到您的标记中 {#upgrade-tag-xdm}
 
@@ -94,9 +94,7 @@ ht-degree: 95%
 
      ![使用页面信息创建日期元素](assets/create-dataelement-1.png)
 
-     或者您可以使用数据层变量中的值，例如 `pageName` 和 [!UICONTROL JavaScript 变量]数据元素类型来定义数据元素。
-
-     ![使用页面信息创建数据元素](assets/create-dataelement-2.png)
+     或者，如果您的网站使用[Adobe客户端数据层](https://experienceleague.adobe.com/en/docs/experience-platform/collection/acdl/overview)，则原本可以使用数据层中的值。 安装Adobe客户端数据层扩展，然后使用其[数据层计算状态](https://experienceleague.adobe.com/en/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state)数据元素类型以及诸如`page.name`之类的路径。
 
 1. 选择&#x200B;**[!UICONTROL 保存]**。
 
@@ -184,7 +182,7 @@ Adobe Experience Platform 中的标签遵循基于规则的系统。 它们会�
 >
 >您可以在标记中以各种方式使用规则来操作变量（使用数据元素）。
 >
->有关详细信息，请参阅[规则](https://experienceleague.adobe.com/docs/experience-platform/tags/ui/rules.html?lang=zh-Hans)。
+>有关详细信息，请参阅[规则](https://experienceleague.adobe.com/docs/experience-platform/tags/ui/rules.html)。
 
 1. 使用您的 Adobe ID 凭据登录 experience.adobe.com。
 
@@ -236,7 +234,7 @@ Adobe Experience Platform 中的标签遵循基于规则的系统。 它们会�
 
 在定义了数据元素和规则之后，您必须构建和发布该标记。 创建库构建时，必须将其分配给环境。 然后，将会编译该构建版本的扩展、规则和数据元素，并将这些内容放入分配的环境。 每个环境都提供了一个唯一的嵌入代码，从而允许您将其分配的内部版本集成到网站中。
 
-Adobe Experience Platform 标签支持简单到复杂的发布工作流，这些工作流应适合您部署 Adobe Experience Platform Web SDK。 有关详细信息，请参阅[发布概述](https://experienceleague.adobe.com/docs/experience-platform/tags/publish/overview.html?lang=zh-Hans)。
+Adobe Experience Platform 标签支持简单到复杂的发布工作流，这些工作流应适合您部署 Adobe Experience Platform Web SDK。 有关详细信息，请参阅[发布概述](https://experienceleague.adobe.com/docs/experience-platform/tags/publish/overview.html)。
 
 要构建并发布您的标记：
 
