@@ -142,7 +142,7 @@ ht-degree: 80%
 
    >[!NOTE]
    >
-   >如果该字段组不可用，请寻找另一个包含身份标识字段的字段组。 或者[创建一个新的字段组](https://experienceleague.adobe.com/docs/experience-platform/xdm/ui/resources/field-groups.html)，并[将新的身份标识字段](https://experienceleague.adobe.com/docs/experience-platform/xdm/ui/fields/identity.html#define-a-identity-field)（如 `ecid`、`crmId` 以及您需要的其他字段）添加到该字段组中，并选择该新字段组。
+   >如果该字段组不可用，请寻找另一个包含身份标识字段的字段组。 或者[创建一个新的字段组](https://experienceleague.adobe.com/docs/experience-platform/xdm/ui/resources/field-groups.html?lang=zh-Hans)，并[将新的身份标识字段](https://experienceleague.adobe.com/docs/experience-platform/xdm/ui/fields/identity.html?lang=zh-Hans#define-a-identity-field)（如 `ecid`、`crmId` 以及您需要的其他字段）添加到该字段组中，并选择该新字段组。
 
    ![识别对象](./assets/identification-field.png)
 
@@ -172,7 +172,7 @@ ht-degree: 80%
 
    系统会提示您启用轮廓的架构。 一旦启用，当数据被引入基于此架构的数据集中时，该数据将合并到实时客户轮廓。
 
-   有关详细信息，请参阅[启用架构以在实时客户轮廓中使用](https://experienceleague.adobe.com/docs/experience-platform/xdm/tutorials/create-schema-ui.html#profile)。
+   有关详细信息，请参阅[启用架构以在实时客户轮廓中使用](https://experienceleague.adobe.com/docs/experience-platform/xdm/tutorials/create-schema-ui.html?lang=zh-Hans#profile)。
 
    >[!IMPORTANT]
    >
@@ -198,7 +198,7 @@ ht-degree: 80%
 
 - 为轮廓启用架构
 
-请参阅[在 UI 中创建和编辑架构](https://experienceleague.adobe.com/docs/experience-platform/xdm/ui/resources/schemas.html)，了解有关向架构添加和删除字段组和单个字段的更多信息。
+请参阅[在 UI 中创建和编辑架构](https://experienceleague.adobe.com/docs/experience-platform/xdm/ui/resources/schemas.html?lang=zh-Hans)，了解有关向架构添加和删除字段组和单个字段的更多信息。
 
 ### 设置数据集
 
@@ -270,7 +270,7 @@ ht-degree: 80%
 
 您的数据流现已配置为将从您的网站收集的数据转发到 Adobe Experience Platform 中的数据集。
 
-有关如何配置数据流和如何处理敏感数据的更多信息，请参阅[数据流概述](https://experienceleague.adobe.com/docs/experience-platform/datastreams/overview.html)。
+有关如何配置数据流和如何处理敏感数据的更多信息，请参阅[数据流概述](https://experienceleague.adobe.com/docs/experience-platform/datastreams/overview.html?lang=zh-Hans)。
 
 
 
@@ -315,7 +315,7 @@ ht-degree: 80%
 
    选择&#x200B;**[!UICONTROL 保存]**。
 
-有关详细信息，请参阅[配置 Adobe Experience Platform Web SDK 扩展](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/web-sdk/web-sdk-extension-configuration.html)。
+有关详细信息，请参阅[配置 Adobe Experience Platform Web SDK 扩展](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/web-sdk/web-sdk-extension-configuration.html?lang=zh-Hans)。
 
 Web SDK从Edge Network获取ECID，因此您无需将[!UICONTROL Experience Cloud ID服务]标记扩展添加到您的资产。
 
@@ -343,7 +343,7 @@ Web SDK从Edge Network获取ECID，因此您无需将[!UICONTROL Experience Clou
 
      ![使用页面信息创建日期元素](./assets/create-dataelement-1.png)
 
-     或者，如果您的网站使用[Adobe客户端数据层](https://experienceleague.adobe.com/en/docs/experience-platform/collection/acdl/overview)，则原本可以使用数据层中的值。 安装Adobe客户端数据层扩展，然后使用其[数据层计算状态](https://experienceleague.adobe.com/en/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state)数据元素类型以及诸如`page.name`之类的路径。
+     或者，如果您的网站使用[Adobe客户端数据层](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/collection/acdl/overview)，则原本可以使用数据层中的值。 安装Adobe客户端数据层扩展，然后使用其[数据层计算状态](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state)数据元素类型以及诸如`page.name`之类的路径。
 
    - 选择&#x200B;**[!UICONTROL 保存]**。
 
@@ -460,7 +460,7 @@ Adobe Experience Platform 中的标签遵循基于规则的系统。 它们会�
 
 Adobe Experience Platform 标签支持从简单到复杂的发布工作流，应能满足您部署 Adobe Experience Platform Web SDK 的需求。
 
-有关详细信息，请参阅 [发布概述](https://experienceleague.adobe.com/docs/experience-platform/tags/publish/overview.html) 。
+有关详细信息，请参阅 [发布概述](https://experienceleague.adobe.com/docs/experience-platform/tags/publish/overview.html?lang=zh-Hans) 。
 
 
 ### 检索您的标签代码
@@ -485,7 +485,7 @@ Adobe Experience Platform 标签支持从简单到复杂的发布工作流，应
 
 您可以根据自己在部署 Adobe Experience Platform Web SDK 过程中的阶段，选择另一个环境（暂存、生产），而不是开发环境的代码。
 
-有关详细信息，请参阅 [环境](https://experienceleague.adobe.com/docs/experience-platform/tags/publish/environments/environments.html?)。
+有关详细信息，请参阅 [环境](https://experienceleague.adobe.com/docs/experience-platform/tags/publish/environments/environments.html?lang=zh-Hans&)。
 
 ## 部署和验证
 
