@@ -13,7 +13,7 @@ feature_v2:
   - id: ae3aff40-b2f6-4df1-8c01-0b0720d1510f
     internal-label: AI Tools
   - id: d7a261eb-f9ac-4dd6-bd60-1637efcd3d36
-    internal-label: Conversation Insights (CJA)
+    internal-label: Conversation Insights
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Insights
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 113a215e26092c65d6eaf2c321f60d3f3a5015b8
+source-git-commit: 90c5f500d78fb7a9ff92f33d6e5e7f7c1f1e5043
 workflow-type: tm+mt
 source-wordcount: '366'
 ht-degree: 6%
@@ -91,9 +91,9 @@ ht-degree: 6%
 
 1. 执行下列任一操作：
 
-   * 选择要编辑的配置名称。
-   * 选中要编辑的配置旁边的复选框，然后从蓝色操作栏中选择![编辑](/help/assets/icons/Edit.svg) **[!UICONTROL 编辑]**。
-   * 为要编辑的配置选择![更多](/help/assets/icons/More.svg)。 从上下文菜单中选择![编辑](/help/assets/icons/Edit.svg) **[!UICONTROL 编辑]**。
+   * Select要编辑的配置名称。
+   * Select选中要编辑的配置旁边的复选框，然后从蓝色操作栏中选择![编辑](/help/assets/icons/Edit.svg) **[!UICONTROL 编辑]**。
+   * 要编辑的配置的Select ![更多](/help/assets/icons/More.svg)。 从上下文菜单中选择![编辑](/help/assets/icons/Edit.svg) **[!UICONTROL 编辑]**。
 
 1. 使用配置的[**[!UICONTROL 配置/_名称_]**](./configure.md)&#x200B;对话框管理对话见解。
 
@@ -103,7 +103,7 @@ ht-degree: 6%
 
 1. 执行下列任一操作：
 
-   * 选中要删除的配置旁边的复选框，然后从蓝色操作栏中选择![删除](/help/assets/icons/Delete.svg) **[!UICONTROL 删除]**。
-   * 为要编辑的配置选择![更多](/help/assets/icons/More.svg)。 从上下文菜单中选择![删除](/help/assets/icons/Delete.svg) **[!UICONTROL 删除]**。
+   * Select选中要删除的配置旁边的复选框，然后从蓝色操作栏中选择![删除](/help/assets/icons/Delete.svg) **[!UICONTROL 删除]**。
+   * 要编辑的配置的Select ![更多](/help/assets/icons/More.svg)。 从上下文菜单中选择![删除](/help/assets/icons/Delete.svg) **[!UICONTROL 删除]**。
 
 1. 在&#x200B;**[!UICONTROL 删除配置]**&#x200B;对话框中，选择&#x200B;**[!UICONTROL 删除]**&#x200B;以删除配置。 选择&#x200B;**[!UICONTROL 取消]**&#x200B;即可取消。
