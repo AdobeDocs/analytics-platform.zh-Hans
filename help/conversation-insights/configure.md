@@ -13,7 +13,7 @@ feature_v2:
   - id: ae3aff40-b2f6-4df1-8c01-0b0720d1510f
     internal-label: AI Tools
   - id: d7a261eb-f9ac-4dd6-bd60-1637efcd3d36
-    internal-label: Conversation Insights (CJA)
+    internal-label: Conversation Insights
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Insights
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 113a215e26092c65d6eaf2c321f60d3f3a5015b8
+source-git-commit: 90c5f500d78fb7a9ff92f33d6e5e7f7c1f1e5043
 workflow-type: tm+mt
 source-wordcount: '1187'
 ht-degree: 17%
@@ -80,7 +80,7 @@ ht-degree: 17%
 
    当某个数据集同时包含提示和响应时，请为&#x200B;**[!UICONTROL 提示事件数据集]**&#x200B;和&#x200B;**[!UICONTROL 响应事件数据集]**&#x200B;选择相同的数据集。
 
-   [通过&#x200B;**[[!UICONTROL 指定混合会话]](#blend-specification)的选项“配置混合规范”]**&#x200B;仅可用一次：
+   [通过&#x200B;**[!UICONTROL 指定混合会话](#blend-specification)的选项“配置混合规范”]**&#x200B;仅可用一次：
    * 此配置已完成。
    * 所有数据集都可用。
    * 您有Customer Journey Analytics [权限编辑连接](/help/technotes/access-control.md)。
