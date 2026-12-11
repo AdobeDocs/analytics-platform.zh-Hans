@@ -49,16 +49,16 @@ topic_v2:
     internal-label: Implementation
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 2a6805aeba3616c6567aa642dcb4b7e1a92baaa5
+source-git-commit: ee41180fa5d78c0f18c0e8b5025c2cb5e9c83c6c
 workflow-type: tm+mt
-source-wordcount: '1353'
-ht-degree: 16%
+source-wordcount: '1535'
+ht-degree: 14%
 ---
 # 当前Customer Journey Analytics发行说明（2026年10月至12月）
 
-**上次更新时间**：2026年12月7日
+**上次更新时间**：2026年12月11日
 
-这些发行说明涵盖2026年10月发行期。 Adobe Customer Journey Analytics 版本在[持续投放模型](releases.md)上运行，通过该模型可采用更具可扩展性、分阶段的方法部署功能。 因此，这些发行说明每月更新几次。 请定期检查。
+这些发行说明涵盖2026年10月至12月发行期。 Adobe Customer Journey Analytics 版本在[持续投放模型](releases.md)上运行，通过该模型可采用更具可扩展性、分阶段的方法部署功能。 因此，这些发行说明每月更新几次。 请定期检查。
 
 ## 新增功能或更新后的功能
 
@@ -70,7 +70,7 @@ ht-degree: 16%
 | **历程画布：比较百分比**<br/>&#x200B;将历程与前期进行比较时，现在可启用新的[!UICONTROL 比较百分比]选项，以显示每个节点、箭头和流失的百分比变化。 在比较比率（例如节点之间的维系率或流失率）时，这项功能非常有用，因为即使旅程中的人数在日期范围之间不同，比较仍会保持准确。<p>有关详细信息，请参阅[配置历程画布可视化图表](/help/analysis-workspace/visualizations/journey-canvas/configure-journey-canvas.md#configure-visualization-settings)中的“比较百分比”。</p> | | 2026年10月19 |
 | **可视化中的简洁图例标签**<br/>&#x200B;您现在可以缩短可视化图例标签，以便一目了然地区分它们。 [!UICONTROL 简洁标签]设置通过删除每个标签共享的量度、区段、维度项或日期范围名称，智能地关注区分不同标签的信息。<p>如果没有简洁的标签，则每个图例标签都会重复共享名称，这可能会导致标签变长，其差异仅在悬停时可见。</p><p>默认情况下，简洁的标签处于关闭状态，并且可用于区域、条形图、组合图、圆环图、直方图、水平条形图、折线图和维恩图（包括栈叠版本）可视化图表。</p><p>有关详细信息，请参阅[简洁的标签](/help/analysis-workspace/visualizations/freeform-analysis-visualizations.md#concise-labels)。</p> | | 2026年10月29日 |
 | **自动为组件和项目生成描述** <br/>您现在可以自动生成维度、量度、计算量度、区段和日期范围的描述。 这使得Workspace用户能够了解要使用的组件，尤其是在具有大型组件库的组织中。 <p>您可以为单个组件生成描述，或同时为多个组件生成描述。 有关详细信息，请参阅[自动生成描述](/help/components/add-component-descriptions.md#automatically-generate-descriptions)。</p><p>在[保存项目](/help/analysis-workspace/build-workspace-project/save-projects.md)或从[项目信息和设置](/help/analysis-workspace/build-workspace-project/create-projects.md#project-info-settings)中为Workspace项目生成描述。</p> | 2026年10月29日 | 2026年11月18日 |
-| **CX Enterprise Coworker：询问有关您内容的问题** <br/>您现在可以使用同事聊天从Content Analytics获取有关您内容的准确答案。 提出特定问题，例如“哪些图像带来的上一季度收入最多？”，或者提出一般问题，例如“我应该优先考虑哪种内容？” 同事了解Content Analytics数据的结构并应用经验丰富的分析师所制定的报表规则，因此营销人员和其他业务用户无需深入了解Content Analytics专业知识即可获得可靠的结果。<p></p>有关详细信息，请参阅[通过同事聊天询问有关您内容的问题](https://experienceleague.adobe.com/zh-hans/docs/coworker/content/chat/use-cases/data-insights/content-performance/ask-content-questions) | 2026年10月14 | 2026年11月3日 |
+| **CX Enterprise Coworker：询问有关您内容的问题** <br/>您现在可以使用同事聊天从Content Analytics获取有关您内容的准确答案。 提出特定问题，例如“哪些图像带来的上一季度收入最多？”，或者提出一般问题，例如“我应该优先考虑哪种内容？” 同事了解Content Analytics数据的结构并应用经验丰富的分析师所制定的报表规则，因此营销人员和其他业务用户无需深入了解Content Analytics专业知识即可获得可靠的结果。<p>有关详细信息，请参阅[通过同事聊天询问有关您内容的问题](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/data-insights/content-performance/ask-content-questions)。</p> | 2026年10月14 | 2026年11月3日 |
 | 在Analysis Workspace的聊天面板中现在提供了&#x200B;**同事的产品内体验**<br/>&#x200B;同事。 同事使用您已打开的项目作为上下文，因此您可以询问有关分析的问题，而无需解释项目包含的内容。<p>使用同事的产品内体验，您可以：</p><ul><li>汇总打开的项目、查找见解并运行根本原因分析。</li><li>使用自然语言提示构建和编辑项目。 例如，您可以添加面板和表格、划分数据、更改可视化图表类型和日期范围以及创建区段。</li></ul><p>有关详细信息，请参阅[使用同事的产品内体验](/help/analysis-workspace/coworker.md)。</p> | 2026年10月29日 | 2026年12月7日 |
 | **Customer Journey Analytics API：高级日期趋势报表**<br/>&#x200B;新指南介绍了日期趋势报表的高级功能，包括日期范围比较和添加区段。<p>有关详细信息，请参阅Customer Journey Analytics API文档中的[高级日期趋势报表](https://developer.adobe.com/cja-apis/docs/endpoints/reporting/advanced)。</p> | | 2026年11月1日 |
 
@@ -78,22 +78,24 @@ ht-degree: 16%
 
 ### Customer Journey Analytics 中的修复
 
-**Analysis Workspace**： AN-495340、AN-494789、AN-493307、AN-468900
-**组件**： AN-492523
-**连接**： AN-492236
-**Content Analytics**：
-**引导式分析**： AN-495592
-**导出**： AN-495077、AN-494337、AN-486563、AN-469919、AN-462560、AN-462372
-**数据视图**： AN-492093、AN-467770、AN-455367、AN-444467
-**数据摄取**： AN-496439、AN-495339、AN-493456、AN-491984、AN-490515、AN-490479、AN-470065
+<!--The following list is up to Dec 11 @3:25pm-->
+
+**Analysis Workspace**： AN-512027、AN-506723、AN-509075、AN-509084、AN-506166、AN-503554、AN-504059、AN-504714、AN-503131、AN-503120、AN-497754、AN-496202、AN-496176、AN-499785、AN-492837、AN-493675、AN-514215、AN-514246、AN-514354、AN-468343、AN-454991、AN-468242、AN-467910 510057
+**组件**：
+**连接**： AN-511812、AN-510612
+**Content Analytics**： AN-497715
+**引导式分析**： AN-504083、AN-504730
+**导出**：AN-508165、AN-505906、AN-501209、AN-509041、AN-502746、AN-495079、AN-493500、AN-498685、AN-513644、AN-497063
+**数据视图**：AN-511664、AN-506759、AN-505157、AN-501126、AN-503546、AN-504076、AN-504527、AN-497685、AN-497088、AN-496558、AN-460972、AN-442279、AN-517985
+**数据摄取**： AN-506709、AN-504179、AN-503622、AN-504626、AN-504563、AN-502231、AN-500536、AN-498557、AN-496372、AN-499561、AN-499778、AN-490474、AN-494240、AN-492237、AN-494263、AN-498784、AN-512235、AN-512119、AN-499061、AN-491239、AN-513388、AN-509825
 **实施**：
-**Report Builder**： AN-496602、AN-494224、AN-493737、AN-493508、AN-493505、AN-492806、AN-468981、AN-454376
-**报告**： AN-495661、AN-493562、AN-487058、AN-478768
-**分段**：
-**计划报告**： AN-491103、AN-468049
-**共享量度和维度**： AN-493722
-**受众分析**： AN-469101
-**其他**： AN-493865
+**Report Builder**： AN-507040、AN-503623、AN-498671、AN-496203、AN-495591、AN-499565、AN-499494、AN-502100、AN-513348、AN-452887、AN-441864、AN-377504
+**报告**： AN-507802、AN-506816、AN-508473、AN-508011、AN-502941、AN-501642、AN-501548、AN-505577、AN-501963、AN-501894、AN-501767、AN-497724、AN-499212、AN-495639、AN-499369、AN-496254、AN-501809、AN-494375、AN-512476、AN-498854、AN-496975、AN-462471、AN-463210 511755
+**分段**： AN-501768、AN-504667、AN-510436、AN-510285、AN-513289、AN-458284、AN-463078、AN-465305
+**计划报告**： AN-512029、AN-509009、AN-498635、AN-494373、AN-493900
+**共享量度和维度**： AN-503177、AN-496649、AN-512578
+**受众分析**： AN-503070、AN-502214、AN-498642、AN-430065
+**其他**： AN-458463
 
 ## 延迟的功能
 
