@@ -5,6 +5,7 @@ exl-id: b4ac37ca-213b-4118-85e1-8e8f98553c6c
 solution: Customer Journey Analytics
 feature: Connections
 role: Admin
+hold: true
 TQID: 'https://experienceleague.adobe.com/90JULA8fFxPQSbVLHr3hJ8o5algJAfNz9SjjLFecyJc'
 product_v2:
   - id: e98b7246-966c-4318-9e95-cad2f7a17dc7
@@ -33,10 +34,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: cc31e50f01da63eaf1e7b6eb8465d187485b7816
+source-git-commit: ab6df3f1929a8a189878c3bdf394cf99b4b99230
 workflow-type: tm+mt
-source-wordcount: '10677'
-ht-degree: 90%
+source-wordcount: '11011'
+ht-degree: 86%
 ---
 # 创建或编辑连接 {#create-or-edit-a-connection}
 
@@ -194,12 +195,12 @@ ht-degree: 90%
 <!-- End of contextual help entries for CJA connection dialogs -->
 
 
-连接创建和编辑工作流体验通过辅助工作流将所有数据集和连接配置设置集中显示在屏幕中央。 它提供详细的数据集选择、配置和审查体验。 并允许您指定关键信息，如[数据集类型](#dataset-types)、大小、架构、数据集 ID、批处理状态、回填状态、身份标识等，以降低错误连接配置的风险。 以下是功能概述：
+连接创建和编辑工作流体验通过辅助工作流将所有数据集和连接配置设置集中显示在屏幕中央。 该工作流提供了详细的数据集选择、配置和查看体验。 该工作流允许您指定关键信息，如[数据集类型](#dataset-types)、大小、架构、ID、状态和标识，以减少配置错误。 以下是功能概述：
 
 * 您可以在创建连接时启用滚动数据保留窗口。
 * 您可以在连接中添加和删除数据集。 （删除数据集会将其从连接中删除，并影响任何关联的数据视图和基础 Analysis Workspace 项目。）
 * 您可以为每个数据集启用和请求回填数据。
-* 您可以编辑数据集，例如请求另一个回填。
+* 要请求另一个回填，您可以编辑数据集。
 * 您可以按数据集导入现有数据。
 
 
@@ -330,7 +331,7 @@ ht-degree: 90%
 
 >[!NOTE]
 >
->任何类型数据集的某一行中的日期和日期时间字段中早于 1900 年的值，都会在该行摄取之前替换为 `null`。<br/>事件或摘要数据集中时间戳的值早于 1900 年的行，将从数据摄取中删除。
+>“日期”和“日期时间”字段在1900年之前的值在引入之前将被替换为`null`。<br/>丢弃时间戳早于1900的事件或摘要数据集中的行。
 
 
 {{relational-model-based}}
@@ -689,7 +690,7 @@ ht-degree: 90%
      1. Select **[!UICONTROL 应用]**&#x200B;以应用选择，或&#x200B;**[!UICONTROL 取消]**&#x200B;以取消选择。
    * 要显示包含数组或对象数据的列的数据，请选择&#x200B;**[!UICONTROL 值]**。
 
-   **[!UICONTROL 数据集信息]**&#x200B;窗格显示有关数据集的详细信息。 使用&#x200B;**[!UICONTROL 架构]**&#x200B;或&#x200B;**[!UICONTROL 数据集]**&#x200B;的值Select，在新的浏览器选项卡中打开Experience Platform中的相关界面。
+   **[!UICONTROL 数据集信息]**&#x200B;窗格显示有关数据集的详细信息。 Select **[!UICONTROL 架构]**&#x200B;或&#x200B;**[!UICONTROL 数据集]**&#x200B;值，以便在新选项卡中打开Experience Platform中的界面。
 
    * 要从连接中删除数据集，请选择![RemoveCircle](/help/assets/icons/RemoveCircle.svg) **[!UICONTROL Remove]**。
    * 要后退一步，请选择&#x200B;**[!UICONTROL 后退]**。
@@ -720,7 +721,7 @@ ht-degree: 90%
 
 ### 数据集设置
 
-添加数据集或编辑现有数据集时，您需要为每个数据集配置数据集设置。 可用的设置取决于[数据集类型](#dataset-types)，对于某些数据集类型来说取决于连接类型（基于人员或基于 [!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} 帐户）。
+添加数据集或编辑现有数据集时，您需要为每个数据集配置数据集设置。 可用设置取决于[数据集类型](#dataset-types)和连接类型（基于人员或[!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}帐户）。
 
 所有数据集和数据集类型都具有[一般设置和详细信息](#general-dataset-settings-and-details)，例如是否要导入新数据以及请求回填。
 
@@ -733,12 +734,12 @@ ht-degree: 90%
 >[!CONTEXTUALHELP]
 >id="connection_eventdataset_rowfilter"
 >title="启用行筛选"
->abstract="行过滤器用于确定要将哪些事件摄取到 Customer Journey Analytics 中。 仅摄取符合包含规则的事件。 所有其他事件都将永久排除，无法在 Customer Journey Analytics 中用于报告、分段或分析。<ul><li>最多可以创建 10 个过滤器。</li><li> 对过滤器所做的更改仅适用于更改后摄取的新数据，不会追溯影响之前摄取的数据，也不会触发历史数据回填。</li></ul>"
+>abstract="行过滤器用于确定要将哪些事件摄取到 Customer Journey Analytics 中。 仅摄取符合包含规则的事件。 所有其他事件将被永久排除，并且无法用于Customer Journey Analytics中的报表、分段或分析。<ul><li>最多可以创建 10 个过滤器。</li><li> 对过滤器所做的更改仅适用于更改后摄取的新数据，不会追溯影响之前摄取的数据，也不会触发历史数据回填。</li></ul>"
 
 >[!CONTEXTUALHELP]
 >id="connection_eventdataset_rowfilter_field"
 >title="字段"
->abstract="从事件数据集中选择一个字段作为条件。 您可以使用任意类型的任意字段。"
+>abstract="从数据集中Select要用于条件的字段。 您可以使用任意类型的任意字段。"
 
 >[!CONTEXTUALHELP]
 >id="connection_eventdataset_rowfilter_operator"
@@ -763,6 +764,7 @@ ht-degree: 90%
 | **[!UICONTROL 人员 ID]** | 从可用身份标识的下拉菜单中选择一个人员 ID。 这些身份标识在 Experience Platform 的数据集架构中定义。 请参阅[将身份标识图用作人员 ID](#use-identity-map-as-a-person-id)，了解如何将身份标识图用作人员 ID。<p>如果没有可供选择的人员 ID，就意味着架构中尚未定义人员 ID。 请参阅[在 UI 中定义身份标识字段](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/xdm/ui/fields/identity)以了解更多信息。 <p>所选人员 ID 的值区分大小写。 例如，`abc123` 和 `ABC123` 是两个不同的值。<p>如果记录中不包含您已选择用作事件数据集的人员 ID 的身份标识值，就会跳过该记录。 |
 | **[!UICONTROL 启用身份标识拼接]** | 选择此选项可为该事件数据集[启用身份标识拼接](/help/stitching/overview.md)。 |
 | **[!UICONTROL 时间戳]** | 这个设置会自动设为 Experience Platform 中基于事件的架构的默认时间戳字段。 |
+| **[!UICONTROL 启用行筛选]** | Select将[启用行过滤](#enable-row-filtering)。 |
 | **[!UICONTROL 数据源类型]** | 选择数据源类型。 数据源的类型包括： <ul><li>[!UICONTROL Web 数据]</li><li>[!UICONTROL 移动应用程序数据]</li><li>[!UICONTROL POS 数据]</li><li>[!UICONTROL CRM 数据]</li><li>[!UICONTROL 调查数据]</li><li>[!UICONTROL 呼叫中心数据]</li><li>[!UICONTROL 产品数据]</li><li> [!UICONTROL 帐户数据]</li><li> [!UICONTROL 事务数据]</li><li>[!UICONTROL 客户反馈数据]</li><li> [!UICONTROL 其他]</li></ul>该字段用于调查正在使用的数据源的类型。 |
 | **[!UICONTROL 数据源描述]** | 这是在您选择“其他”作为数据源类型后对数据源的描述。 |
 
@@ -785,10 +787,51 @@ ht-degree: 90%
 | **[!UICONTROL 时间戳]** | 这个设置会自动设为 Experience Platform 中基于事件的架构的默认时间戳字段。 |
 | **[!UICONTROL 数据源类型]** | 选择数据源类型。 数据源的类型包括： <ul><li>[!UICONTROL Web 数据]</li><li>[!UICONTROL 移动应用程序数据]</li><li>[!UICONTROL POS 数据]</li><li>[!UICONTROL CRM 数据]</li><li>[!UICONTROL 调查数据]</li><li>[!UICONTROL 呼叫中心数据]</li><li>[!UICONTROL 产品数据]</li><li> [!UICONTROL 帐户数据]</li><li> [!UICONTROL 事务数据]</li><li>[!UICONTROL 客户反馈数据]</li><li> [!UICONTROL 其他]</li></ul>该字段用于调查正在使用的数据源的类型。 |
 | **[!UICONTROL 数据源描述]** | 这是在您选择“其他”作为数据源类型后对数据源的描述。 |
+| **[!UICONTROL 启用行筛选]** | Select将[启用行过滤](#enable-row-filtering)。 |
+
+
+##### 启用行筛选
+
+要确定哪些事件被摄取到Customer Journey Analytics，请启用行过滤。 仅摄取与您的条件匹配的事件。 所有其他事件将被永久排除，并且无法用于Customer Journey Analytics中的报表、分段或分析。
+
+* 您最多可以创建10个条件。
+* 对行过滤条件所做的更改仅适用于更改之后摄取的新数据，而不会影响以前追溯摄取的数据或触发历史回填。
+
+>[!CAUTION]
+>
+>请仔细使用行过滤。 无法通过删除过滤器来恢复摄取期间排除的行。 恢复排除的历史数据需要完全回填。
+>
+
+保存连接后，为任何事件数据集启用的行过滤将应用于从那时起摄取的新行。 Customer Journey Analytics中已有的当前已摄取行不会更新。
+
+系统不会自动重新处理现有的已摄取历史数据。 如果需要将行过滤条件应用于历史数据，则需要数据集回填。 目前，历史回填需要工程部的帮助，客户无法直接启动历史回填。
+
+
+![启用行筛选](./assets/enable-row-filtering.png)
+要添加条件，请执行以下操作：
+
+1. Select ![添加圆圈](/help/assets/icons/AddCircle.svg) **[!UICONTROL 添加条件]**。
+1. 提供条件的详细信息。
+   1. 若要从事件数据中选择字段，请使用&#x200B;**[!UICONTROL 字段]**&#x200B;下拉菜单。 在架构中定义的所有与事件数据集关联的字段都可供选择。
+   1. 若要选择运算符，请使用&#x200B;**[!UICONTROL 运算符]**&#x200B;下拉菜单。 您可以在以下各项之间进行选择：
+      * **[!UICONTROL 等于]**。 包括所选字段等于指定值的行。
+      * **[!UICONTROL 等于任意]**。 包括所选字段等于任何指定值的行。
+      * **[!UICONTROL 不等于]**。 包括所选字段不等于指定值的行。
+      * **[!UICONTROL 不等于]**&#x200B;中的任何一个。 包括所选字段不等于任何指定值的行。
+   1. 输入一个或多个值。 将使用确切的字符串值。 使用逗号(`,`)分隔值。 以逗号分隔的每个值均视为独立值，并包含在条件中。 绿色![复选标记](/help/assets/icons/Checkmark.svg)表示输入有效。
+
+要删除条件，请执行以下操作：
+
+* 条件中的Select ![CrossSize300](/help/assets/icons/CrossSize300.svg)。
+
+要组合条件，请执行以下操作：
+
+* 每个附加条件都用运算符&#x200B;**[!UICONTROL <span style="color: white; background-color: #1473e6;">AND</span>]**&#x200B;或&#x200B;**[!UICONTROL <span style="color: white; background-color: #d83790;">OR</span>]**&#x200B;连接到前面的条件。 使用Select运算符可在值之间切换。
 
 #### 轮廓数据集
 
 轮廓数据集的具体设置取决于连接的类型。
+
 
 ##### 基于人员的连接
 
@@ -868,7 +911,7 @@ ht-degree: 90%
 
 >[!NOTE]
 >
->尽管可以配置和选择，但出于性能原因，您应该避免将临时数据集用于时间序列（事件、摘要）数据。 关系型数据集或基于通用 XDM 的数据集比临时数据集更适合用于时间序列数据。
+>尽管可以配置和选择，但出于性能原因，请避免将临时数据集用于时间序列（事件、摘要）数据。 关系型数据集或基于通用 XDM 的数据集比临时数据集更适合用于时间序列数据。
 
 临时数据集的具体设置包括：
 
@@ -904,7 +947,7 @@ ht-degree: 90%
 
 #### 一般数据集设置和详细信息
 
-每种数据集都有以下常见设置：
+每个（类型）数据集具有以下通用设置：
 
 {{common-dataset-settings}}
 
@@ -959,7 +1002,7 @@ ht-degree: 90%
 
 ## 使用数值字段作为查找键和查找值 {#numeric}
 
-如果要将数值字段（如成本或利润）添加到基于字符串的键字段，则此查找功能会非常有用。 它允许数值以键或值的形式作为查找的一部分。 在查找架构中，您可能有与产品名称、COG、营销活动成本或利润率等相关的数值。 以下是 Adobe Experience Platform 中的查找架构示例：
+如果要将数值字段（如成本或利润）添加到基于字符串的键字段，则此查找功能会非常有用。 它允许数值以键或值的形式作为查找的一部分。 在查找模式中，您可能有与产品名称、COGS、营销成本或利润率相关的数值。 以下是 Adobe Experience Platform 中的查找架构示例：
 
 ![查找架构](assets/schema.png)
 
@@ -1003,7 +1046,7 @@ Customer Journey Analytics 支持将身份标识图用作其人员 ID。 身份�
 
 1. 转到 [Adobe Experience Platform 查询服务](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/query/home)，并创建一个查询。
 
-   查询将如下所示：
+   查询如下所示：
 
    ```
    Select AVG(A.total_events) from (Select DISTINCT COUNT (*) as total_events, date(TIMESTAMP) from analytics_demo_data GROUP BY 2 Having total_events>0) A;

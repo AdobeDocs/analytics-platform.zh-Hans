@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: ec6599d9d27a12ad53d65f4aa16a450cb03efa1c
+source-git-commit: a0a98bb46e4229eb163e8df334d0907c1b52f682
 workflow-type: tm+mt
-source-wordcount: '4292'
+source-wordcount: '4344'
 ht-degree: 14%
 ---
 # 创建数据馈送
@@ -44,6 +44,8 @@ ht-degree: 14%
 * 发送数据的频率（包括用于捕获延迟到达事件的处理延迟）
 
 在创建数据馈送之前，重要的是要对数据馈送有基本的了解，并确保满足所有前提条件。 更多信息请参阅[数据馈送概述](data-feed-overview.md)。
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510442/?quality=12&learn=on)
 
 ## 创建和配置数据馈送 {#create-and-configure-data-feed}
 
@@ -199,7 +201,7 @@ ht-degree: 14%
    | [!UICONTROL **到期日期**] <br/>仅适用于实时馈送 | 数据馈送过期且不再运行的日期。 日期基于数据视图的时区。 |
    | [!UICONTROL **结束日期**]<br/>&#x200B;仅适用于回填馈送 | 数据馈送结束的日期。 结束日期不能是将来的日期。 日期基于数据视图的时区。 |
    | [!UICONTROL **频率**]<br/>&#x200B;仅适用于实时馈送 | Select应多久发送一次数据馈送。 时间戳位于频率范围内的事件将包含在数据馈送交付中。 <p>Select ，可包含1小时数据或1天数据。</p><ul><li>**每日**：馈送包含一整天的数据，从数据视图时区的午夜到午夜。</li><li>**小时**：馈送包含一小时的数据。</li></ul> <p>每次投放还使用滚动的30天处理时段（在频率时段之前或之后），来限定区段、计算会话以及保留维度值。 处理窗口和&#x200B;[!UICONTROL **处理延迟**]&#x200B;设置都会影响包含哪些事件。 有关详细信息，请参阅[了解处理窗口](#data-feed-processing-window)和[了解处理延迟](#data-feed-processing-delay)。</p> |
-   | [!UICONTROL **处理延迟**] | Customer Journey Analytics 在处理数据馈送文件之前等待的时间。 在处理延迟期间到达的所有迟到事件都会包含在数据馈送中。 <p>选择足够长的延迟，以便连接中最慢的数据完成处理。 如果延迟时间过短，仍在处理中的数据将不会包含在数据馈送文件中。</p><p>最小处理延迟为2小时。 默认值基于连接中的数据集。 例如，如果启用了拼接，则默认为6小时。 某些类型的数据需要较长的延迟。 您选择的延迟取决于连接中的数据类型，例如流式传输、批处理、拼接、查找或配置文件数据。</p><p>在配置此选项之前，请参阅以下部分中描述的详细信息和示例，[了解处理延迟](#data-feed-processing-delay)。</p> |
+   | [!UICONTROL **处理延迟**] | Customer Journey Analytics 在处理数据馈送文件之前等待的时间。 在处理延迟期间到达的所有迟到事件都会包含在数据馈送中。 <p>选择足够长的延迟，以便连接中最慢的数据完成处理。 如果延迟时间过短，仍在处理中的数据将不会包含在数据馈送文件中。</p><p>最小处理延迟为2小时。 默认设置取决于您的连接是否包含Analytics源连接器数据集，以及是否启用拼合。 某些类型的数据需要较长的延迟。 您选择的延迟取决于连接中的数据类型，例如流式传输、批处理、拼接、查找或配置文件数据。</p><p>在配置此选项之前，请参阅以下部分中描述的详细信息和示例，[了解处理延迟](#data-feed-processing-delay)。</p> |
    | [!UICONTROL **压缩格式**] | Select为发送到云目标的Parquet输出文件提供的压缩格式。 从以下格式中选择：<ul><li>[!UICONTROL **Snappy**]：文件大小适中的快速压缩和解压缩。 现代数据平台（如BigQuery、Snowflake和Apache Spark）广泛支持。</li><li>[!UICONTROL **GZip**]：广泛兼容，包括与本身不支持Snappy的工具兼容。 如果您的下游管道需要广泛识别的压缩标准，则建议使用。</li><li>[!UICONTROL **Z标准(Zstd)**]：压缩效率高，解压缩速度快。 如果优先考虑最小化文件大小，并且您的工具支持Zstd，则适合。</li></ul><p>所有格式都压缩每个Parquet文件中的数据，一次压缩一列，因此您的数据仓库仍然可以只读取查询所需的列。</p><p>有关Parquet的优势以及如何在文件传送后查询或加载文件的信息，请参阅[在数据馈送中使用Parquet文件](/help/components/exports/cja-data-feeds/df-parquet.md)。</p> |
 
 1. 在&#x200B;[!UICONTROL **投放**]&#x200B;选项卡的&#x200B;[!UICONTROL **目标**]&#x200B;部分中，配置要将数据发送到的目标。
@@ -346,7 +348,16 @@ ht-degree: 14%
 
 选择足够长的处理延迟，以便连接中最慢的数据完成两个阶段。 如果延迟时间过短，仍在处理中的数据将不会包含在数据馈送文件中。
 
-在创建数据馈送时，处理延迟会根据连接中的数据集默认为推荐值。 例如，如果为连接启用了拼接，则默认为6小时。 您可以选择更短的延迟（最少2小时），但会出现警告，因为某些数据可能未包含在数据馈送中。
+在创建数据馈送时，处理延迟会根据连接中的数据集默认为推荐值。 基本延迟为2小时。 包含Analytics Source Connector数据集将增加2小时，而启用任何数据集的拼合将增加4小时：
+
+| 连接中的数据集 | 默认处理延迟 |
+|---|---|
+| 至少一个Analytics Source Connector数据集和至少一个拼接的数据集 | 8 小时 |
+| 至少有一个Analytics Source Connector数据集，没有拼接的数据集 | 4 小时 |
+| 至少一个拼合的数据集，没有Analytics源连接器数据集 | 6 小时 |
+| 无拼接的数据集，无Analytics源连接器数据集 | 2 小时 |
+
+您可以选择更短的延迟（最少2小时），但会出现警告，因为某些数据可能未包含在数据馈送中。
 
 #### 阶段1：数据到达Experience Platform数据湖
 
@@ -355,8 +366,6 @@ ht-degree: 14%
 * **来自Edge Network或流式摄取的事件数据集**：数据通常在60分钟内到达数据湖（请参阅[延迟](/help/technotes/guardrails.md#latencies)）。
 
 * **Analytics源连接器数据集**：数据通常在2.25小时内到达数据湖（请参阅[延迟](/help/technotes/guardrails.md#latencies)）。
-
-  <!--Default delay for Analytics source connector datasets is TBD (Oct 19 decision); add when confirmed.-->
 
 * **来自其他源连接器的数据集**：延迟因源连接器和发送批次的时间而异。 Experience Platform中的上游处理（例如数据准备）可以添加更多时间。
 
@@ -378,7 +387,7 @@ ht-degree: 14%
 
 * **非拼接数据集**：这最多可能需要90分钟（请参阅[延迟](/help/technotes/guardrails.md#latencies)）。
 
-* **拼接的数据集**：在非拼接数据集所需的90分钟基础上，拼接最多可添加4小时（请参阅[延迟](/help/technotes/guardrails.md#latencies)）。 如果为连接启用了拼合，则默认延迟为6小时。 通过拼合重放更新的数据通常不包含在已处理的数据馈送文件中。
+* **拼接的数据集**：在非拼接数据集所需的90分钟基础上，拼接最多可添加4小时（请参阅[延迟](/help/technotes/guardrails.md#latencies)）。 通过拼合重放更新的数据通常不包含在已处理的数据馈送文件中。
 
 >[!BEGINSHADEBOX]
 
