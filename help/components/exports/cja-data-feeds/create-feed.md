@@ -45,7 +45,7 @@ ht-degree: 14%
 
 在创建数据馈送之前，重要的是要对数据馈送有基本的了解，并确保满足所有前提条件。 更多信息请参阅[数据馈送概述](data-feed-overview.md)。
 
->[!VIDEO](https://video.tv.adobe.com/v/3510442/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3510460/?captions=chi_hans&quality=12&learn=on)
 
 ## 创建和配置数据馈送 {#create-and-configure-data-feed}
 
