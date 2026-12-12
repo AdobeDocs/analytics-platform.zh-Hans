@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: a0a98bb46e4229eb163e8df334d0907c1b52f682
+source-git-commit: 16e9418d605faa198af3eea3608ba907d23ae4cc
 workflow-type: tm+mt
-source-wordcount: '4344'
+source-wordcount: '4343'
 ht-degree: 14%
 ---
 # 创建数据馈送
@@ -353,8 +353,8 @@ ht-degree: 14%
 | 连接中的数据集 | 默认处理延迟 |
 |---|---|
 | 至少一个Analytics Source Connector数据集和至少一个拼接的数据集 | 8 小时 |
-| 至少有一个Analytics Source Connector数据集，没有拼接的数据集 | 4 小时 |
 | 至少一个拼合的数据集，没有Analytics源连接器数据集 | 6 小时 |
+| 至少有一个Analytics Source Connector数据集，没有拼接的数据集 | 4 小时 |
 | 无拼接的数据集，无Analytics源连接器数据集 | 2 小时 |
 
 您可以选择更短的延迟（最少2小时），但会出现警告，因为某些数据可能未包含在数据馈送中。
