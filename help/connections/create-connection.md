@@ -5,7 +5,6 @@ exl-id: b4ac37ca-213b-4118-85e1-8e8f98553c6c
 solution: Customer Journey Analytics
 feature: Connections
 role: Admin
-hold: true
 TQID: 'https://experienceleague.adobe.com/90JULA8fFxPQSbVLHr3hJ8o5algJAfNz9SjjLFecyJc'
 product_v2:
   - id: e98b7246-966c-4318-9e95-cad2f7a17dc7
@@ -34,7 +33,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: ab6df3f1929a8a189878c3bdf394cf99b4b99230
+source-git-commit: 7ffe9c7b8c59bbc67c4692f08ae3f6d14117c9f5
 workflow-type: tm+mt
 source-wordcount: '11011'
 ht-degree: 86%
@@ -792,6 +791,8 @@ ht-degree: 86%
 
 ##### 启用行筛选
 
+{{release-limited-testing-section}}
+
 要确定哪些事件被摄取到Customer Journey Analytics，请启用行过滤。 仅摄取与您的条件匹配的事件。 所有其他事件将被永久排除，并且无法用于Customer Journey Analytics中的报表、分段或分析。
 
 * 您最多可以创建10个条件。
@@ -826,7 +827,7 @@ ht-degree: 86%
 
 要组合条件，请执行以下操作：
 
-* 每个附加条件都用运算符&#x200B;**[!UICONTROL <span style="color: white; background-color: #1473e6;">AND</span>]**&#x200B;或&#x200B;**[!UICONTROL <span style="color: white; background-color: #d83790;">OR</span>]**&#x200B;连接到前面的条件。 使用Select运算符可在值之间切换。
+* 每个附加条件都用运算符&#x200B;**[!UICONTROL AND]**&#x200B;或&#x200B;**[!UICONTROL OR]**&#x200B;与前面条件相连。 使用Select运算符可在值之间切换。
 
 #### 轮廓数据集
 

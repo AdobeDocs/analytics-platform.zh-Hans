@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: cd12bd7f6943be6c58694af1374d32a1639d1578
+source-git-commit: ca72ed92ca28fe546e8e4e669e5139c3fc0986f4
 workflow-type: tm+mt
-source-wordcount: '3202'
+source-wordcount: '3201'
 ht-degree: 0%
 ---
 
@@ -63,7 +63,7 @@ GA4的用户客户获取报表使用首次联系归因将每个用户归因于�
 
 1. 将&#x200B;**[!UICONTROL 营销渠道]**&#x200B;维度拖动到[[!UICONTROL 自由格式表]](/help/analysis-workspace/visualizations/freeform-table/freeform-table.md)中。
 2. 右键单击度量列标题并选择&#x200B;**[!UICONTROL 使用非默认归因模型]**。
-3. 选择回溯时段适合您的分析的&#x200B;**[!UICONTROL 首次联系]**。
+3. 带有适合您分析的回顾窗口的Select **[!UICONTROL 首次联系]**。
 
 或者，使用[[!UICONTROL 归因]面板](/help/analysis-workspace/c-panels/attribution.md)对首次联系和最近联系渠道的性能进行并排比较。
 
@@ -92,12 +92,12 @@ ga4的归因报表（位于Advertising下）显示了不同渠道对转化的贡
 
 在Analysis Workspace中，使用[[!UICONTROL 归因]面板](/help/analysis-workspace/c-panels/attribution.md)：
 
-1. 选择“面板”图标并将&#x200B;**[!UICONTROL 归因]**&#x200B;面板拖动到画布上。
+1. Select“面板”图标并将&#x200B;**[!UICONTROL 归因]**&#x200B;面板拖动到画布上。
 2. 将&#x200B;**[!UICONTROL 营销渠道]**&#x200B;维度拖到&#x200B;**[!UICONTROL 添加Dimension]**&#x200B;框中。
 3. 将您的转化量度（例如，购买事件）拖到&#x200B;**[!UICONTROL 添加量度]**&#x200B;框中。
 4. 选择&#x200B;**[!UICONTROL 生成]**。
 
-[!UICONTROL 归因面板]生成了一个模型比较表和[!UICONTROL 渠道流量]可视化图表，其中显示了访客在转换前采用的热门路径。 选择&#x200B;**[!UICONTROL 添加模型]**&#x200B;以同时比较多个归因模型。
+[!UICONTROL 归因面板]生成了一个模型比较表和[!UICONTROL 渠道流量]可视化图表，其中显示了访客在转换前采用的热门路径。 Select **[!UICONTROL 添加模型]**&#x200B;以同时比较多个归因模型。
 
 +++
 
@@ -168,7 +168,7 @@ GA4的购买历程报告显示了用户如何在您的购物funnel中移动 — 
 
 在Analysis Workspace中，使用[**[!UICONTROL 流失]**](/help/analysis-workspace/visualizations/fallout/fallout-flow.md)可视化图表：
 
-1. 选择“可视化图表”图标，然后将&#x200B;**[!UICONTROL 流失]**&#x200B;可视化图表拖动到画布上。
+1. Select“可视化图表”图标，并将&#x200B;**[!UICONTROL 流失]**&#x200B;可视化图表拖动到画布上。
 2. 找到&#x200B;**[!UICONTROL 页面]**&#x200B;维度并将其展开以显示单个页面值。
 3. 将第一个funnel步骤（例如，产品页面）拖动到第一个&#x200B;**[!UICONTROL 添加接触点]**&#x200B;插槽。
 4. 继续为每个步骤添加接触点。
@@ -207,7 +207,7 @@ GA4的“维系概述”报告结合了多种维系视图（新用户与旧用�
 
 **一段时间内的保留率**：使用[**[!UICONTROL 同类群组表]**](/help/analysis-workspace/visualizations/cohort-table/cohort-analysis.md)可视化图表：
 
-1. 选择“可视化”图标，并将&#x200B;**[!UICONTROL 同类群组表]**&#x200B;拖到画布上。
+1. Select“可视化”图标，并将&#x200B;**[!UICONTROL 同类群组表]**&#x200B;拖到画布上。
 2. 将&#x200B;**[!UICONTROL 人员]**&#x200B;指标拖入“包含”和“返回标准”字段，然后选择&#x200B;**[!UICONTROL 生成]**。
 
 [!UICONTROL 同类群组表]按人员的初始回访间隔对人员分组，并跟踪后续回访间隔内的回访行为；包含、回访和粒度标准均可配置。
@@ -266,7 +266,7 @@ GA4的Funnel探索定义了一系列步骤，并测量每个步骤的完成情�
 
 在Analysis Workspace中，使用[**[!UICONTROL 流失]**](/help/analysis-workspace/visualizations/fallout/fallout-flow.md)可视化图表：
 
-1. 选择“可视化图表”图标，然后将&#x200B;**[!UICONTROL 流失]**&#x200B;可视化图表拖动到画布上。
+1. Select“可视化图表”图标，并将&#x200B;**[!UICONTROL 流失]**&#x200B;可视化图表拖动到画布上。
 2. 将代表您第一步的维度、量度或区段拖到第一个&#x200B;**[!UICONTROL 添加接触点]**&#x200B;槽中。
 3. 继续为序列中的每个后续步骤添加接触点。
 
@@ -280,7 +280,7 @@ GA4的路径探索（Universal Analytics称为此用户流）可可视化用户�
 
 在Analysis Workspace中，使用[**[!UICONTROL 流量]**](/help/analysis-workspace/visualizations/c-flow/flow.md)可视化图表：
 
-1. 选择“可视化图表”图标，并将&#x200B;**[!UICONTROL 流量]**&#x200B;可视化图表拖到画布上。
+1. Select“可视化图表”图标，并将&#x200B;**[!UICONTROL 流量]**&#x200B;可视化图表拖到画布上。
 2. 从要路径化的维度中拖动一个值（例如&#x200B;**[!UICONTROL Page]**&#x200B;或&#x200B;**[!UICONTROL 事件类型]**&#x200B;值）到流的中心。
 3. 该可视化图表显示了用户在该时间点之前和之后执行的操作。
 
@@ -294,7 +294,7 @@ GA4的区段重叠探索显示多个用户区段如何相交，以维恩图形�
 
 在Analysis Workspace中，使用[**[!UICONTROL 维恩图]**](/help/analysis-workspace/visualizations/venn.md)可视化图表：
 
-1. 选择“可视化图表”图标，然后将&#x200B;**[!UICONTROL 维恩图]**&#x200B;可视化图表拖到画布上。
+1. Select“可视化图表”图标，并将&#x200B;**[!UICONTROL 维恩图]**&#x200B;可视化图表拖到画布上。
 2. 最多从“组件”面板将三个区段拖入到可视化中。
 
 维恩图显示交叉点大小，下面的[[!UICONTROL 自由格式表]](/help/analysis-workspace/visualizations/freeform-table/freeform-table.md)显示基础数据。
@@ -307,7 +307,7 @@ GA4的同类群组探索按共享特征（通常是客户获取日期）对用�
 
 在Analysis Workspace中，使用[**[!UICONTROL 同类群组表]**](/help/analysis-workspace/visualizations/cohort-table/cohort-analysis.md)可视化图表：
 
-1. 选择“可视化”图标，并将&#x200B;**[!UICONTROL 同类群组表]**&#x200B;拖到画布上。
+1. Select“可视化”图标，并将&#x200B;**[!UICONTROL 同类群组表]**&#x200B;拖到画布上。
 2. 将&#x200B;**[!UICONTROL 人员]**&#x200B;指标拖动到“包含”和“返回标准”字段中。
 3. 选择&#x200B;**[!UICONTROL 生成]**。
 
@@ -404,7 +404,7 @@ GA4的&#x200B;**新用户**&#x200B;计算其首次会话在选定日期范围内
 
 GA4的&#x200B;**跳出率**&#x200B;是未参与的会话的百分比（少于10秒、无键事件、少于2次页面查看）。 这是参与率的倒数。
 
-Customer Journey Analytics的&#x200B;**[!UICONTROL 跳出率]**&#x200B;量度默认使用其他定义，可根据数据视图进行配置。 这些差异会产生截然不同的数字，用于测量不同的行为。
+Customer Journey Analytics不提供开箱即用的&#x200B;**[!UICONTROL 跳出率]**&#x200B;指标。 您可以为每个数据视图配置跳出率量度的定义。
 
 要估算Customer Journey Analytics中GA4的跳出率，请构建一个“参与率”量度，然后使用定义为`1 - Engagement Rate`的第二个计算量度将其反转。 有关分步生成，请参阅[参与会话](compare-data.md#engagement-rate)。
 
