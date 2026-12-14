@@ -22,9 +22,9 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 86424aaa6a40c7d3fb4f8ae6559f9ec2dfa4c6dd
+source-git-commit: ca72ed92ca28fe546e8e4e669e5139c3fc0986f4
 workflow-type: tm+mt
-source-wordcount: '1297'
+source-wordcount: '1259'
 ht-degree: 0%
 ---
 
@@ -57,9 +57,7 @@ Customer Journey Analytics没有内置的参与会话量度或维度；您可以
 
 ### 跳出率
 
-在GA4中，跳出与参与会话相反，因此GA4的跳出率等于`1 - Engagement Rate`。 在Customer Journey Analytics中使用该公式将其构建为第二个计算量度。
-
-Customer Journey Analytics还提供了内置&#x200B;**[!UICONTROL 跳出率]**&#x200B;指标，但其默认定义有所不同：它计算仅记录单个事件的会话数，这与许多网站的GA4定义在方向相反。 将GA4的跳出率与默认的[!UICONTROL 跳出率]量度进行比较（而不是与您的`1 - Engagement Rate`计算进行比较）会生成截然不同的数字。
+在GA4中，跳出与参与会话相反，因此GA4的跳出率等于`1 - Engagement Rate`。 Customer Journey Analytics不提供开箱即用的&#x200B;**[!UICONTROL 跳出率]**&#x200B;指标。 您可以为每个数据视图配置一个与GA4定义类似的跳出率量度定义。
 
 >[!TIP]
 >
