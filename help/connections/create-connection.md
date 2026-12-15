@@ -33,10 +33,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 7ffe9c7b8c59bbc67c4692f08ae3f6d14117c9f5
+source-git-commit: 95fa3554038b5e0e9336b8685a19c8fb783a8058
 workflow-type: tm+mt
-source-wordcount: '11011'
-ht-degree: 86%
+source-wordcount: '11058'
+ht-degree: 85%
 ---
 # 创建或编辑连接 {#create-or-edit-a-connection}
 
@@ -728,27 +728,6 @@ ht-degree: 86%
 
 #### 事件数据集 {#event-dataset-settings}
 
-<!-- RIdM: Lengthy contextual help due to not yey allowed public facing docs. Modify when public facing docs are allowed. -->
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter"
->title="启用行筛选"
->abstract="行过滤器用于确定要将哪些事件摄取到 Customer Journey Analytics 中。 仅摄取符合包含规则的事件。 所有其他事件将被永久排除，并且无法用于Customer Journey Analytics中的报表、分段或分析。<ul><li>最多可以创建 10 个过滤器。</li><li> 对过滤器所做的更改仅适用于更改后摄取的新数据，不会追溯影响之前摄取的数据，也不会触发历史数据回填。</li></ul>"
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_field"
->title="字段"
->abstract="从数据集中Select要用于条件的字段。 您可以使用任意类型的任意字段。"
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_operator"
->title="条件"
->abstract="选择运算符。 运算符用于根据指定值验证所选字段。"
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_values"
->title="值"
->abstract="输入一个或多个值。 将使用完全匹配的字符串值。 使用逗号分隔各个值。 以逗号分隔的每个值均视为独立值，并包含在条件中。"
 
 事件数据集的具体设置取决于连接的类型。
 
@@ -791,43 +770,67 @@ ht-degree: 86%
 
 ##### 启用行筛选
 
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter"
+>title="启用行筛选"
+>abstract="行过滤器用于确定要将哪些事件摄取到 Customer Journey Analytics 中。 仅摄取匹配的事件；其他所有事件将永久排除，不可用于报表、分段或分析。<ul><li>最多可以创建 10 个过滤器。</li><li> 对条件的更改仅适用于新数据，不会追溯影响以前摄取的数据或触发历史回填。</li></ul>"
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_field"
+>title="字段"
+>abstract="从数据集中Select要用于条件的字段。 您可以使用任意类型的任意字段。"
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_operator"
+>title="条件"
+>abstract="选择运算符。 运算符用于根据指定值验证所选字段。"
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_values"
+>title="值"
+>abstract="输入一个或多个值。 将使用完全匹配的字符串值。 使用逗号分隔各个值。 以逗号分隔的每个值均视为独立值，并包含在条件中。"
+
+行过滤功能可限制从事件数据集中摄取的数据量，从而限制Customer Journey Analytics事件容器中可用于报表和分析的数据。 如果您不希望事件数据集中的特定数据在Customer Journey Analytics中可用，请考虑行过滤。
+
 {{release-limited-testing-section}}
 
 要确定哪些事件被摄取到Customer Journey Analytics，请启用行过滤。 仅摄取与您的条件匹配的事件。 所有其他事件将被永久排除，并且无法用于Customer Journey Analytics中的报表、分段或分析。
 
 * 您最多可以创建10个条件。
-* 对行过滤条件所做的更改仅适用于更改之后摄取的新数据，而不会影响以前追溯摄取的数据或触发历史回填。
+* 对行过滤条件所做的更改仅适用于更改后摄取的新数据，而不会影响以前的数据或触发历史回填。
 
 >[!CAUTION]
 >
 >请仔细使用行过滤。 无法通过删除过滤器来恢复摄取期间排除的行。 恢复排除的历史数据需要完全回填。
 >
 
+要启用行筛选，请选择&#x200B;**[!UICONTROL 启用行筛选]**。 然后，您可以添加、修改、合并和删除条件。
+
+![启用行筛选](./assets/enable-row-filtering.png)
+
+* 要添加条件，请执行以下操作：
+
+  1. Select ![添加圆圈](/help/assets/icons/AddCircle.svg) **[!UICONTROL 添加条件]**。
+  1. 提供条件的详细信息。
+     1. 若要从事件数据中选择字段，请使用&#x200B;**[!UICONTROL 字段]**&#x200B;下拉菜单。 在架构中定义的所有与事件数据集关联的字段都可供选择。
+     1. 若要选择运算符，请使用&#x200B;**[!UICONTROL 运算符]**&#x200B;下拉菜单。 您可以在以下各项之间进行选择：
+        * **[!UICONTROL 等于]**。 包括所选字段等于指定值的行。
+        * **[!UICONTROL 等于任意]**。 包括所选字段等于任何指定值的行。
+        * **[!UICONTROL 不等于]**。 包括所选字段不等于指定值的行。
+        * **[!UICONTROL 不等于]**&#x200B;中的任何一个。 包括所选字段不等于任何指定值的行。
+     1. 输入一个或多个值。 将使用确切的字符串值。 使用逗号(`,`)分隔值。 以逗号分隔的每个值均视为独立值，并包含在条件中。 绿色![复选标记](/help/assets/icons/Checkmark.svg)表示输入有效。
+
+* 要删除条件，请执行以下操作：
+
+  * 条件中的Select ![CrossSize300](/help/assets/icons/CrossSize300.svg)。
+
+* 要组合条件，请执行以下操作：
+
+  * 每个附加条件都用运算符&#x200B;**[!UICONTROL AND]**&#x200B;或&#x200B;**[!UICONTROL OR]**&#x200B;与前面条件相连。 使用Select运算符可在值之间切换。
+
 保存连接后，为任何事件数据集启用的行过滤将应用于从那时起摄取的新行。 Customer Journey Analytics中已有的当前已摄取行不会更新。
 
 系统不会自动重新处理现有的已摄取历史数据。 如果需要将行过滤条件应用于历史数据，则需要数据集回填。 目前，历史回填需要工程部的帮助，客户无法直接启动历史回填。
-
-
-![启用行筛选](./assets/enable-row-filtering.png)
-要添加条件，请执行以下操作：
-
-1. Select ![添加圆圈](/help/assets/icons/AddCircle.svg) **[!UICONTROL 添加条件]**。
-1. 提供条件的详细信息。
-   1. 若要从事件数据中选择字段，请使用&#x200B;**[!UICONTROL 字段]**&#x200B;下拉菜单。 在架构中定义的所有与事件数据集关联的字段都可供选择。
-   1. 若要选择运算符，请使用&#x200B;**[!UICONTROL 运算符]**&#x200B;下拉菜单。 您可以在以下各项之间进行选择：
-      * **[!UICONTROL 等于]**。 包括所选字段等于指定值的行。
-      * **[!UICONTROL 等于任意]**。 包括所选字段等于任何指定值的行。
-      * **[!UICONTROL 不等于]**。 包括所选字段不等于指定值的行。
-      * **[!UICONTROL 不等于]**&#x200B;中的任何一个。 包括所选字段不等于任何指定值的行。
-   1. 输入一个或多个值。 将使用确切的字符串值。 使用逗号(`,`)分隔值。 以逗号分隔的每个值均视为独立值，并包含在条件中。 绿色![复选标记](/help/assets/icons/Checkmark.svg)表示输入有效。
-
-要删除条件，请执行以下操作：
-
-* 条件中的Select ![CrossSize300](/help/assets/icons/CrossSize300.svg)。
-
-要组合条件，请执行以下操作：
-
-* 每个附加条件都用运算符&#x200B;**[!UICONTROL AND]**&#x200B;或&#x200B;**[!UICONTROL OR]**&#x200B;与前面条件相连。 使用Select运算符可在值之间切换。
 
 #### 轮廓数据集
 
@@ -998,7 +1001,7 @@ ht-degree: 86%
 
 ![连接图](assets/connectionmap.png)
 
-此地图可帮助您更好地了解您如何定义您的连接。 以及如何使用容器和标识符在事件、用户档案、查找和摘要数据集之间建立关系。
+此地图可帮助您了解如何定义您的连接。 以及如何使用容器和标识符在事件、用户档案、查找和摘要数据集之间建立关系。
 
 
 ## 使用数值字段作为查找键和查找值 {#numeric}
