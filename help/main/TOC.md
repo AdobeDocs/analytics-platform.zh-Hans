@@ -2,10 +2,10 @@
 user-guide-title: Customer Journey Analytics 指南
 user-guide-description: 了解 Adobe Customer Journey Analytics 以及如何将 Analysis Workspace 与来自 Experience Platform 的数据配合使用。
 breadcrumb-title: Customer Journey Analytics 指南
-source-git-commit: 3199a70eee577f4e283208e2c5089c05fe20ed0d
+source-git-commit: d4dd3614d45f87aed10125d7119eb502ef979276
 workflow-type: tm+mt
-source-wordcount: '1528'
-ht-degree: 91%
+source-wordcount: '1535'
+ht-degree: 90%
 ---
 
 # Adobe Customer Journey Analytics 指南 {#using}
@@ -32,6 +32,7 @@ ht-degree: 91%
     + [登陆页面](../getting-started/landing.md)
     + [常见问题解答](../getting-started/cja-faq.md)
     + [与 BI 解决方案比较](../getting-started/cja-vs-bi.md)
+    + {hide-from-toc}[转换和过滤数据](../getting-started/transform-filter-data.md)
     + {hide-from-toc}[Analytics产品比较](/help/getting-started/analytics-product-comparison.md)
   + Customer Journey Analytics B2B Edition {#cja-b2b}
     + [概述](/help/getting-started/cja-b2b-edition.md)
@@ -442,6 +443,7 @@ ht-degree: 91%
       + {hide-from-toc}[准备映射列](/help/components/exports/cja-data-feeds/df-column-mapping-prep.md)
       + {hide-from-toc}[映射列](/help/components/exports/cja-data-feeds/aa-cja-column-reference.md)
       + {hide-from-toc}[创建数据馈送](/help/components/exports/cja-data-feeds/create-feed.md)
+      + {hide-from-toc}[管理数据馈送](/help/components/exports/cja-data-feeds/df-manage-feeds.md)
       + {hide-from-toc}[数据馈送中的分段](/help/components/exports/cja-data-feeds/df-segmentation.md)
       + {hide-from-toc}[应用数据转换](/help/components/exports/cja-data-feeds/df-data-transformations.md)
       + {hide-from-toc}[子事件组件](/help/components/exports/cja-data-feeds/df-sub-event.md)
