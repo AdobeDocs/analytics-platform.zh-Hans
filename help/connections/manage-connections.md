@@ -6,6 +6,7 @@ exl-id: 0a87518c-3608-44ad-b5e3-976f97560433
 solution: Customer Journey Analytics
 feature: Connections
 role: Admin
+hold: true
 autotag-review: '2026-05-19T08:50:02.853Z'
 TQID: 'https://experienceleague.adobe.com/iJ5jp3wtWSrJzCnJqIceIHwwLideF-U2puXvit5GFac'
 product_v2:
@@ -35,10 +36,10 @@ topic_v2:
     internal-label: Insights
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 04c2753d654733b9f66f5bf58385d3d51dc3b994
 workflow-type: tm+mt
-source-wordcount: '7127'
-ht-degree: 87%
+source-wordcount: '7300'
+ht-degree: 84%
 ---
 # 管理连接 {#manage-connections}
 
@@ -113,7 +114,7 @@ ht-degree: 87%
 | **[!UICONTROL 在 CJA 中使用]** | 选择 **[!UICONTROL On]**，只显示启用允许与 Customer Journey Analytics 一起使用的连接。 选择 **[!UICONTROL Off]**，只显示尚未启用允许与 Customer Journey Analytics 一起使用的连接。 |
 | **[!UICONTROL 集成]** | 仅显示具有选定集成的连接。 |
 
-选择![筛选器](/help/assets/icons/Filter.svg) **[!UICONTROL 隐藏筛选器]**&#x200B;以隐藏筛选器窗格。
+Select ![筛选器](/help/assets/icons/Filter.svg) **[!UICONTROL 隐藏筛选器]**&#x200B;以隐藏筛选器窗格。
 
 ### 编辑连接
 
@@ -469,22 +470,22 @@ ht-degree: 87%
 
 
 >[!CONTEXTUALHELP]
->id="connections_b2b_coreportablebpp"
+>id="connections_b2b_coreportablebusinessperson profiles"
 >title="核心业务人员轮廓可报告行数"
 >abstract="当前月份过去 13 个月内可用的业务轮廓可报告行总数，以及与上个月相比的百分比变化。  例如，2024 年 2 月 1 日，该数字显示事件时间戳从 2023 年 1 月到 2024 年 1 月的可用行数总数。"
 
 >[!CONTEXTUALHELP]
->id="connections_b2b_historicalreportablebpp"
+>id="connections_b2b_historicalreportablebusinessperson profiles"
 >title="历史业务轮廓可报告行数"
 >abstract="当前月份超过 13 个月历史期间内可用的业务轮廓可报告行总数，以及与上个月相比的百分比变化。 例如，2024 年 2 月 1 日，该数字显示事件时间戳早于 2023 年 1 月的可用行数总数。"
 
 >[!CONTEXTUALHELP]
->id="connections_breakdown_b2b_corereportablebpp"
+>id="connections_breakdown_b2b_corereportablebusinessperson profiles"
 >title="核心业务轮廓可报告行数"
 >abstract="核心业务轮廓可报告行数为快照值，而非汇总总数。 这些值根据所选日期范围内的最后一个月动态更新。 这些值反映所选月份的快照数据。"
 
 >[!CONTEXTUALHELP]
->id="connections_breakdown_b2b_historicalreportablebpp"
+>id="connections_breakdown_b2b_historicalreportablebusinessperson profiles"
 >title="历史业务轮廓可报告行数"
 >abstract="历史业务轮廓可报告行数为快照值，而非汇总总数。 这些值根据所选日期范围内的最后一个月动态更新。 这些值反映所选月份的快照数据。"
 
@@ -512,33 +513,32 @@ ht-degree: 87%
 
 对于您有权使用的每个模块，都提供了可折叠部分以及使用情况详细信息。
 
-### CJA 使用情况
+### Customer Journey Analytics 使用情况
 
-**[!UICONTROL CJA使用情况]**&#x200B;界面使用以下指标：
+
+**[!UICONTROL Customer Journey Analytics使用情况]**&#x200B;界面使用以下指标：
 
 | 量度名称 | 描述 |
 |---|---|
-| **历史可报告行数** | 超过 13 个月的时间段内的行数。 |
-| **核心可报告行数** | 过去 13 个月的行数。 |
+| **可报告的核心数据行** | 过去 13 个月的行数。 |
+| **扩展数据容量行** | 超过13个月期间的可用行数。 |
+| **摄取的行数** | 在特定时段内摄取了多少行。 |
 | **核心数据量** | 存储在磁盘上的总数据量。 |
 | **平均行大小** | 每行摄取和存储的数据平均消耗的存储空间。 |
-| **摄取的行数** | 特定时期内摄取了多少行。 |
-| **可报告行数** | 在特定时段内，连接中有多少行数据？ |
-| **累计行数** | 截至特定月份已摄取了多少行。 |
 
 >[!NOTE]
 >
 >从 2024 年 7 月开始收集核心、历史和总体记录数据。 请联系您的客户经理获取早期的历史数据。
 >
 
-**[!UICONTROL CJA使用情况]**&#x200B;界面由两个面板组成：
+**[!UICONTROL Customer Journey Analytics使用情况]**&#x200B;界面由两个面板组成：
 
 * **[!UICONTROL 关键使用量度]**&#x200B;面板，显示：
 
   * 四个可视化摘要图表，显示与上月相比此数据的总变化和百分比变化：
 
     * **[!UICONTROL 核心数据可报告行数]**。 当前月份在过去 13 个月内可用的总行数，以及与上个月相比的百分比变化。 例如，2024 年 2 月 1 日，该数字显示事件时间戳从 2023 年 1 月到 2024 年 1 月的可用行数总数。
-    * **[!UICONTROL 扩展数据容量行]**。 当前月份在早于 13 个月的时间段内可用的总行数，以及与上个月相比的百分比变化。 例如，2024 年 2 月 1 日，该数字显示事件时间戳早于 2023 年 1 月的可用行数总数。
+    * **[!UICONTROL 扩展数据容量行]**。 当前月份中 13 个月之前时段内可用的总行数，以及与上个月相比的百分比变化。 例如，2024 年 2 月 1 日，该数字显示事件时间戳早于 2023 年 1 月的可用行数总数。
     * **[!UICONTROL 每月摄取的行]**。 在计费月份摄取的行，与上月相比具有百分比变化
     * **[!UICONTROL 核心数据量]**。 磁盘上存储的带有本月时间戳的数据总量（以 TB 为单位），以及与上个月相比的变化百分比。
     * **[!UICONTROL 平均行大小]**。 当月每个摄取行使用的平均存储量（以kB为单位），与上月相比具有百分比变化。
@@ -583,7 +583,7 @@ ht-degree: 87%
     | **[!UICONTROL 沙盒]** | **[!UICONTROL 连接]** |
     | **[!UICONTROL 标记]** | **[!UICONTROL 连接]** |
 
-  您可以选择希望进行细分的月份。 从&#x200B;**[!UICONTROL 划分月份]**&#x200B;中选择一个月份。
+  您可以选择希望进行细分的月份。 Select从&#x200B;**[!UICONTROL 划分月]**&#x200B;起算一个月。
 
 
   +++
@@ -608,8 +608,8 @@ ht-degree: 87%
 
   * 显示与上月相比总变化和百分位变化的两个摘要可视化图表：
 
-    * **[!UICONTROL 核心Analytics核心可报告行]**。 当前月份过去 13 个月内可用于 Content Analytics 的特定行总数，以及与上个月相比的百分比变化。  例如，2024 年 2 月 1 日，该数字显示事件时间戳从 2023 年 1 月到 2024 年 1 月的可用行数总数。
-    * **每月Content Analytics行**。 跟踪可用于报告的 Content Analytics 行数。 可报告行数是被摄取的行数减去摄取过程中被跳过和删除的行数。 可报告行数是计费和数据使用情况的关键量度。
+    * **[!UICONTROL Core Analytics核心可报告行]**。 当前月份过去 13 个月内可用于 Content Analytics 的特定行总数，以及与上个月相比的百分比变化。  例如，2024 年 2 月 1 日，该数字显示事件时间戳从 2023 年 1 月到 2024 年 1 月的可用行数总数。
+    * **[!UICONTROL 每月Content Analytics行]**。 跟踪可用于报告的 Content Analytics 行数。 可报告行数是被摄取的行数减去摄取过程中被跳过和删除的行数。 可报告行数是计费和数据使用情况的关键量度。
 
   * 显示过去13个月&#x200B;**[!UICONTROL Content Analytics Core可报告行]**&#x200B;的栈叠垂直条形图可视化图表。
 
@@ -640,40 +640,44 @@ ht-degree: 87%
     | **[!UICONTROL 沙盒]** | **[!UICONTROL 连接]** |
     | **[!UICONTROL 标记]** | **[!UICONTROL 连接]** |
 
-  您可以选择希望进行细分的月份。 从&#x200B;**[!UICONTROL 划分月份]**&#x200B;中选择一个月份。
+  您可以选择希望进行细分的月份。 Select从&#x200B;**[!UICONTROL 划分月]**&#x200B;起算一个月。
 
   +++
 
 
-### CJA B2B Edition 使用情况
+### Customer Journey Analytics B2B Edition 使用情况
 
-**[!UICONTROL CJA B2B edition使用情况]**&#x200B;界面使用以下指标：
+**[!UICONTROL Customer Journey Analytics B2B edition使用情况]**&#x200B;界面使用以下指标：
 
 | 量度名称 | 描述 |
 |---|---|
-| **可报告的核心BPP** | 过去13个月内本月可用的业务人员配置文件可报告行总数，与上月相比有百分比变化。  例如，2024 年 2 月 1 日，该数字显示事件时间戳从 2023 年 1 月到 2024 年 1 月的可用行数总数。 |
-| **历史可报告BPP** | 当月超过13个月期间可用的业务人员配置文件可报告行总数，与上月相比具有百分比变化。 例如，2024 年 2 月 1 日，该数字显示事件时间戳早于 2023 年 1 月的可用行数总数。 |
+| **核心可报告业务人员配置文件** | 过去13个月内本月可用的业务人员配置文件可报告行总数，与上月相比有百分比变化。  例如，2024 年 2 月 1 日，该数字显示事件时间戳从 2023 年 1 月到 2024 年 1 月的可用行数总数。 |
+| **历史可报告业务人员配置文件** | 当月超过13个月期间可用的业务人员配置文件可报告行总数，与上月相比具有百分比变化。 例如，2024 年 2 月 1 日，该数字显示事件时间戳早于 2023 年 1 月的可用行数总数。 |
+
+>[!IMPORTANT]
+>
+>所报告的业务人员配置文件数是每个连接的业务人员配置文件总和。 业务人员配置文件不会跨连接进行重复数据删除，而是可添加的。
 
 >[!NOTE]
 >
 >从 2024 年 7 月开始收集核心、历史和总体记录数据。 请联系您的客户经理获取早期的历史数据。
 >
 
-**[!UICONTROL CJA B2B edition使用情况]**&#x200B;界面包含一个面板，该面板显示以下项目的子面板：
+**[!UICONTROL Customer Journey Analytics B2B edition使用情况]**&#x200B;界面包含一个面板，该面板显示以下项目的子面板：
 
-+++ 核心可报告BPP。
++++ 核心可报告业务人员配置文件。
 
-**[!UICONTROL Core Reportable BPP]**&#x200B;子面板可测量每月添加到系统中的核心可报告业务人员配置文件记录的总数，从而提供insight的数据增长和摄取率。 该子面板提供了本月总摄取行数以及与上个月相比的变化的摘要。
+**[!UICONTROL 核心可报告业务人员配置文件]**&#x200B;子面板可测量每月添加到系统中的核心可报告业务人员配置文件记录的总数，从而提供insight的数据增长和摄取率。 该子面板提供了本月总摄取行数以及与上个月相比的变化的摘要。
 
-您可以将鼠标悬停在可视化图表中的数据点上，以显示包含适用于&#x200B;**[!UICONTROL Core Reportable BPP]**&#x200B;和&#x200B;**[!UICONTROL Historical Reportable BPP]**&#x200B;的更多详细信息的弹出窗口。 使用![日程表](/help/assets/icons/Calendar.svg)来选择时间范围。
+您可以将鼠标悬停在可视化图表中的数据点上，以显示包含适用于&#x200B;**[!UICONTROL 核心可报告业务人员配置文件]**&#x200B;和&#x200B;**[!UICONTROL 历史可报告业务人员配置文件]**&#x200B;的更多详细信息的弹出窗口。 使用![日程表](/help/assets/icons/Calendar.svg)来选择时间范围。
 
 +++
 
-+++ 历史可报告BPP。
++++ 历史可报告业务人员配置文件。
 
-**[!UICONTROL 历史可报告BPP]**&#x200B;子面板测量每月添加到系统中的每月历史可报告业务人员配置文件记录的总数，从而提供insight的数据增长和摄取率。 该子面板提供了本月总摄取行数以及与上个月相比的变化的摘要。
+**[!UICONTROL 历史可报告业务人员配置文件]**&#x200B;子面板可测量每月添加到系统中的历史可报告业务人员配置文件记录的总数，从而提供insight的数据增长和摄取率。 该子面板提供了本月总摄取行数以及与上个月相比的变化的摘要。
 
-您可以将鼠标悬停在可视化图表中的数据点上，以显示包含适用于&#x200B;**[!UICONTROL Core Reportable BPP]**&#x200B;和&#x200B;**[!UICONTROL Historical Reportable BPP]**&#x200B;的更多详细信息的弹出窗口。 使用![日程表](/help/assets/icons/Calendar.svg)来选择时间范围。
+您可以将鼠标悬停在可视化图表中的数据点上，以显示包含适用于&#x200B;**[!UICONTROL 核心可报告业务人员配置文件]**&#x200B;和&#x200B;**[!UICONTROL 历史可报告业务人员配置文件]**&#x200B;的更多详细信息的弹出窗口。 使用![日程表](/help/assets/icons/Calendar.svg)来选择时间范围。
 
 +++
 
@@ -688,14 +692,31 @@ ht-degree: 87%
   | **[!UICONTROL 查看方式]**&#x200B;选项 | **[!UICONTROL 细分方式]** 选项 |
   |---|---|
   | **[!UICONTROL 连接]** | **[!UICONTROL -]** 和&#x200B;**[!UICONTROL 数据集]** |
-  | **[!UICONTROL 数据集]** | **[!UICONTROL -]** |
   | **[!UICONTROL 沙盒]** | **[!UICONTROL 连接]** |
   | **[!UICONTROL 标记]** | **[!UICONTROL 连接]** |
 
-您可以选择希望进行细分的月份。 从&#x200B;**[!UICONTROL 划分月份]**&#x200B;中选择一个月份。
+您可以选择希望进行细分的月份。 Select从&#x200B;**[!UICONTROL 划分月]**&#x200B;起算一个月。
 
 +++
 
+
+#### 报告连接的业务人员配置文件
+
+您可以通过简单报表获取Analysis Workspace中单个连接的大致业务人员配置文件。
+
+1. 使用包含单个连接的所有事件且未应用事件过滤器的数据视图。
+1. 创建自由格式表。
+   1. 使用&#x200B;**[!UICONTROL Month]**&#x200B;维度。
+   1. 使用&#x200B;**[!UICONTROL 人员]**&#x200B;指标。
+   1. 按数据集应用分段，以按数据集查看业务人员配置文件。
+
+
+   ![Workspace项目，用于报告单个连接中的业务人员配置文件](assets/report-bpp-connection.png)
+
+每月的&#x200B;**[!UICONTROL 人员]**&#x200B;指标与业务人员配置文件匹配，因为：
+
+* 在基于帐户的连接中，摄取数据时，将为在事件数据集中找到的每个帐户+人员对创建一个唯一的ID。 此帐户+人员对用作人员量度的人员标识符。 如果人员ID绑定到两个不同的帐户，则它们将被视为两个人员。
+* Analysis Workspace仅报告事件计数，而Adobe的计费仅查看事件数据集。
 
 ### 流媒体使用情况
 
@@ -748,7 +769,7 @@ ht-degree: 87%
     | **[!UICONTROL 沙盒]** | **[!UICONTROL 连接]** |
     | **[!UICONTROL 标记]** | **[!UICONTROL 连接]** |
 
-  您可以选择希望进行细分的月份。 从&#x200B;**[!UICONTROL 划分月份]**&#x200B;中选择一个月份。
+  您可以选择希望进行细分的月份。 Select从&#x200B;**[!UICONTROL 划分月]**&#x200B;起算一个月。
 
   +++
 
