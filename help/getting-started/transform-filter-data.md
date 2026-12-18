@@ -30,9 +30,9 @@ ht-degree: 8%
 | # | 选项 | 这有什么作用 | 执行 | 类型 | 应用于 |
 | --- | --- | --- | --- | --- | --- |
 | 1 | [数据流机器人检测](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/datastreams/bot-detection) | 为您通过Edge Network收集的每个事件添加一个机器人分数。 | Edge Network | 转换 | 仅转发数据 |
-| 2 | [动态数据流配置](https://experienceleague.adobe.com/en/docs/experience-platform/datastreams/configure-dynamic-datastream) | 根据规则删除事件，或将其路由到其他数据集或服务。 | Edge Network | 过滤器 | 仅转发数据 |
+| 2 | [动态数据流配置](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/datastreams/configure-dynamic-datastream) | 根据规则删除事件，或将其路由到其他数据集或服务。 | Edge Network | 过滤器 | 仅转发数据 |
 | 3 | [数据准备](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/data-prep/home) | 在将字段值写入数据集之前，对其进行映射和转换。 | Edge Network或源连接器 | 转换 | 仅转发数据 |
-| 4 | [数据Distiller](https://experienceleague.adobe.com/en/docs/experience-platform/query/data-distiller/overview) | 使用SQL将转换后的数据写入新数据集。 需要使用Data Distiller加载项。 | 数据湖 | 转换 | 写入新数据集的历史数据和前进数据 |
+| 4 | [数据Distiller](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/query/data-distiller/overview) | 使用SQL将转换后的数据写入新数据集。 需要使用Data Distiller加载项。 | 数据湖 | 转换 | 写入新数据集的历史数据和前进数据 |
 | 5 | 连接中的[筛选器](/help/connections/create-connection.md#enable-row-filtering) (Beta) | 在摄取之前排除与您的条件不匹配的事件行。 | 连接 | 过滤器 | 仅转发数据，除非Adobe运行回填 |
 | 6 | [同意筛选](/help/connections/consent-reporting-filtering/consent-overview.md#consent-filtering) | 排除摄取数据前与适用的同意政策不匹配的人员。 需要Adobe Healthcare Shield或Privacy &amp; Security Shield。 | 连接 | 过滤器 | 仅转发数据 |
 | 7 | [查找数据](/help/getting-started/cja-upgrade/cja-upgrade-dataset-lookup.md) | 通过将键字段与查找数据集匹配来将字段添加到事件。 | 连接 | 转换 | 历史数据和未来数据 |
