@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: bd396cb4909d131ed60c97e7101cf85946555e38
+source-git-commit: 4b9c0d74867a21ec8a77e007030b15b1325b0fcd
 workflow-type: tm+mt
-source-wordcount: '562'
+source-wordcount: '582'
 ht-degree: 1%
 ---
 # 数据馈送概述
@@ -67,7 +67,7 @@ ht-degree: 1%
 
 ## 快速入门
 
-使用以下文章来规划、迁移和创建数据馈送。
+使用以下文章来规划、迁移、创建和管理数据馈送。
 
 ### 规划您的数据馈送
 
@@ -85,9 +85,11 @@ ht-degree: 1%
 
 1. [将Adobe Analytics数据馈送列映射到Customer Journey Analytics](/help/components/exports/cja-data-feeds/aa-cja-column-reference.md)：查找要保留的每个Adobe Analytics列的Customer Journey Analytics等效项。
 
-### 创建和配置数据馈送
+### 创建、配置和管理数据馈送
 
 * [创建数据馈送](/help/components/exports/cja-data-feeds/create-feed.md)：选择组件、配置计划并设置投放。
+
+* [管理数据馈送](/help/components/exports/cja-data-feeds/df-manage-feeds.md)：编辑、停止、暂停、激活、标记和存档数据馈送。 还可以查看数据馈送作业历史记录。
 
 * [数据馈送中的分段](/help/components/exports/cja-data-feeds/df-segmentation.md)：应用区段以过滤数据馈送中的数据。
 

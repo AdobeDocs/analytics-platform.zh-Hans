@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 16e9418d605faa198af3eea3608ba907d23ae4cc
+source-git-commit: 4b9c0d74867a21ec8a77e007030b15b1325b0fcd
 workflow-type: tm+mt
-source-wordcount: '4343'
+source-wordcount: '4403'
 ht-degree: 14%
 ---
 # 创建数据馈送
@@ -45,7 +45,7 @@ ht-degree: 14%
 
 在创建数据馈送之前，重要的是要对数据馈送有基本的了解，并确保满足所有前提条件。 更多信息请参阅[数据馈送概述](data-feed-overview.md)。
 
->[!VIDEO](https://video.tv.adobe.com/v/3510460/?captions=chi_hans&quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3510442/?quality=12&learn=on)
 
 ## 创建和配置数据馈送 {#create-and-configure-data-feed}
 
@@ -97,8 +97,8 @@ ht-degree: 14%
    | 字段 | 功能 |
    |---------|----------|
    | [!UICONTROL **名称**] | 数据馈送的名称。 名称在所选数据视图中必须是唯一的，长度最多为255个字符。<!--[Learn more](/help/export/analytics-data-feed/df-faq.md#must-feed-names-be-unique)--> |
-   | [!UICONTROL **标记**] | 将任何标记应用到数据馈送以方便分类。<!--You can filter on tags as described in [Filter and search the list of data feeds](/help/export/analytics-data-feed/df-manage-feeds.md#filter-and-search-the-list-of-data-feeds) in [Manage data feeds](/help/export/analytics-data-feed/df-manage-feeds.md).--> |
-   | [!UICONTROL **描述**] | 指定数据馈送的说明（最多500个字符）。 编辑数据馈送时，您添加的描述可见。 |
+   | [!UICONTROL **标记**] | 将任何标记应用到数据馈送以方便分类。 您也可以稍后添加标记，如[标记数据馈送](/help/components/exports/cja-data-feeds/df-manage-feeds.md#tag-a-data-feed)中所述。 |
+   | [!UICONTROL **描述**] | 指定数据馈送的说明（最多500个字符）。 当您[查看数据馈送详细信息](/help/components/exports/cja-data-feeds/df-manage-feeds.md#view-data-feed-details)或[编辑数据馈送](/help/components/exports/cja-data-feeds/df-manage-feeds.md#edit-a-data-feed)时，您添加的描述可见。 |
    | [!UICONTROL **数据视图**] | Select包含要导出数据的数据视图。<p>选择数据视图时，请考虑以下事项：</p> <ul><li>如果为同一数据视图创建了多个数据馈送，则每个数据馈送必须具有不同的列定义。</li><li>可用列的列表取决于所选数据视图所属的登录公司。 如果更改数据视图，则可用列的列表可以更改。 </li></ul> |
 
 1. 选择&#x200B;[!UICONTROL **下一步**]。
@@ -222,14 +222,16 @@ ht-degree: 14%
    | 字段 | 功能 |
    |---------|----------|
    | [!UICONTROL **查看所有用户的目标**] | 如果您是系统管理员，则可以启用此选项以查看由组织中的所有用户创建的目标。 禁用此选项后，仅显示您创建的目标。 |
-   | [!UICONTROL **帐户**] | 执行以下其中一项操作：<ul><li>**使用现有帐户：** Select **[!UICONTROL 帐户]**&#x200B;字段旁边的下拉菜单。 或者，开始键入帐户名称，然后从下拉菜单中选择该名称。 <p>只有在配置帐户或与您所属的某个组织共享帐户后，您才可以使用帐户。</p></li><li>**创建新帐户：** Select **[!UICONTROL 在**&#x200B;[!UICONTROL &#x200B;帐户&#x200B;]&#x200B;**下拉菜单中添加帐户]**。 有关如何配置帐户的信息，请参阅[配置云导出帐户](/help/components/exports/cloud-export-accounts.md)。</li></ul> |
-   | [!UICONTROL **位置**] | 执行以下其中一项操作：<ul><li>**使用现有位置：** Select **[!UICONTROL 位置]**&#x200B;字段旁边的下拉菜单。 或者，开始键入位置名称，然后从下拉菜单中选择该位置。</li><li>**创建新位置：** Select **[!UICONTROL 在**&#x200B;[!UICONTROL &#x200B;位置&#x200B;]&#x200B;**下拉菜单中添加位置]**。 有关如何配置位置的信息，请参阅[配置云导出位置](/help/components/exports/cloud-export-locations.md)。</li></ul> |
+   | [!UICONTROL **帐户**] | 执行以下其中一项操作：<ul><li>**使用现有帐户：** Select **[!UICONTROL 帐户]**&#x200B;字段旁边的下拉菜单。 或者，开始键入帐户名称，然后从下拉菜单中选择该名称。 <p>只有在配置帐户或与您所属的某个组织共享帐户后，您才可以使用帐户。</p></li><li>**创建新帐户：** Select **[!UICONTROL 在**[!UICONTROL &#x200B;帐户&#x200B;]**下拉菜单中添加帐户]**。 有关如何配置帐户的信息，请参阅[配置云导出帐户](/help/components/exports/cloud-export-accounts.md)。</li></ul> |
+   | [!UICONTROL **位置**] | 执行以下其中一项操作：<ul><li>**使用现有位置：** Select **[!UICONTROL 位置]**&#x200B;字段旁边的下拉菜单。 或者，开始键入位置名称，然后从下拉菜单中选择该位置。</li><li>**创建新位置：** Select **[!UICONTROL 在**[!UICONTROL &#x200B;位置&#x200B;]**下拉菜单中添加位置]**。 有关如何配置位置的信息，请参阅[配置云导出位置](/help/components/exports/cloud-export-locations.md)。</li></ul> |
    | [!UICONTROL **覆盖默认路径或文件名**] | 启用此选项可覆盖为所选位置设置的默认路径或文件名。 覆盖仅适用于这个数据馈送，并决定了数据馈送文件发送到哪里。<p>启用此选项后，将显示&#x200B;[!UICONTROL **路径或文件名**]&#x200B;字段。</p> |
    | [!UICONTROL **路径或文件名**]<br/>&#x200B;仅在启用&#x200B;[!UICONTROL **覆盖默认路径或文件名**]&#x200B;时可用 | 指定一个路径或文件名（或两者），以确定文件发送到选定位置中的什么地方。 要将文件保存到位置的顶层文件夹，请指定`/`。<p>对于实时馈送，您可以使用以下任意变量使路径或文件名成为动态路径：</p><ul><li>**{yyyy}**： 4位数的日历年（区分大小写）</li><li>**{yy}**：2位数的日历年（区分大小写）</li><li>**{MM}**：2位数月份（区分大小写）</li><li>**{dd}**：2位数日（区分大小写）</li><li>**{HH}**：2位数小时（区分大小写）</li><li>**{mm}**：2位数的分钟数（区分大小写）</li><li>**{ss}**：2位数秒数（区分大小写）</li><li>**{fff}**： 3位数纳秒（区分大小写）</li><li>**{instance_id}**：请求（实例） UUID</li><li>**{export_id}**：导出（计划） UUID</li><li>**{idx}**：索引从0开始（每个文件都增加）</li><li>**{total}**：整个传输作业的文件总数</li><li>**{completion_millis}**：传输时间（以毫秒为单位）</li></ul><p>例如，如果您指定`${yyyy}/${MM}/${dd}/my-feed-${instance_id}-${idx}`，则在2027年1月15日交付的实时馈送将具有以下文件路径和名称： `[prefix_folder_name]/2027/01/15/my-feed-[UUID]-1.parquet`</p> |
    | [!UICONTROL **完成时和到期时通知问题**] | 指定一个或多个电子邮件地址，以便在数据馈送完成、即将过期或遇到问题时接收通知。 请使用逗号分隔多个电子邮件地址。 |
    | [!UICONTROL **启用清单**] | 选择是否在每次数据馈送传递时附带一个清单文件。 清单文件包含数据馈送中包含的每个文件的信息。 |
 
 1. 选择&#x200B;**[!UICONTROL 保存]**。
+
+   数据馈送已添加到[!UICONTROL 导出]页面的[!UICONTROL 数据馈送]选项卡。 有关如何编辑、停止、暂停、激活、标记和存档数据馈送以及查看其作业历史记录的信息，请参阅[管理数据馈送](/help/components/exports/cja-data-feeds/df-manage-feeds.md)。
 
 ## 了解处理窗口 {#data-feed-processing-window}
 
@@ -307,7 +309,7 @@ ht-degree: 14%
 
 * 在处理时段&#x200B;**内的某个时间该用户符合原始营销活动**&#x200B;的资格。
 
-  如果用户在9天前符合原始营销活动的资格，则原始营销活动&#x200B;**包含在数据馈送中**。 如果用户在45天前符合条件，则不包括原始营销活动&#x200B;**&#x200B;**，因为它在30天处理窗口之外。
+  如果用户在9天前符合原始营销活动的资格，则原始营销活动&#x200B;**包含在数据馈送中**。 如果用户在45天前符合条件，则不包括原始营销活动&#x200B;****，因为它在30天处理窗口之外。
 
 >[!ENDSHADEBOX]
 
