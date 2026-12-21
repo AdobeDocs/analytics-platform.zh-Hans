@@ -6,7 +6,6 @@ exl-id: 0a87518c-3608-44ad-b5e3-976f97560433
 solution: Customer Journey Analytics
 feature: Connections
 role: Admin
-hold: true
 autotag-review: '2026-05-19T08:50:02.853Z'
 TQID: 'https://experienceleague.adobe.com/iJ5jp3wtWSrJzCnJqIceIHwwLideF-U2puXvit5GFac'
 product_v2:
@@ -36,9 +35,9 @@ topic_v2:
     internal-label: Insights
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 04c2753d654733b9f66f5bf58385d3d51dc3b994
+source-git-commit: 6c97e9e61e670ea622d01df0c0f90fd0a1b6f413
 workflow-type: tm+mt
-source-wordcount: '7300'
+source-wordcount: '7306'
 ht-degree: 84%
 ---
 # 管理连接 {#manage-connections}
@@ -72,7 +71,7 @@ ht-degree: 84%
 
 **[!UICONTROL 列表]**&#x200B;界面是“连接”的默认界面。 如果未选择，请选择&#x200B;**[!UICONTROL 列表]**&#x200B;选项卡以访问该界面。
 
-**[!UICONTROL 列表]**&#x200B;界面会显示所有可用连接的表格。
+**[!UICONTROL 列表]**界面会显示所有可用连接的表格。
 △
 ![列表视图](assets/list-view.png)
 
@@ -347,8 +346,8 @@ Select ![筛选器](/help/assets/icons/Filter.svg) **[!UICONTROL 隐藏筛选器
 
 | 详细信息 | 描述 |
 | --- | --- |
-| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL 全球帐户 ID &#x200B;]** | 您为连接指定作为全球帐户 ID 的身份标识。 仅适用于配置了全球帐户容器的基于帐户的连接。 |
-| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL 帐户 ID &#x200B;]** | 您为连接指定作为帐户 ID 的身份标识。 仅适用于未配置全球帐户容器的基于帐户的连接。 |
+| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL 全球帐户 ID ]** | 您为连接指定作为全球帐户 ID 的身份标识。 仅适用于配置了全球帐户容器的基于帐户的连接。 |
+| [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}<br/>**[!UICONTROL 帐户 ID ]** | 您为连接指定作为帐户 ID 的身份标识。 仅适用于未配置全球帐户容器的基于帐户的连接。 |
 | **[!UICONTROL 人员 ID]** | 您为该连接指定为人员 ID 的身份标识。 |
 | **[!UICONTROL 键]** | 您为查找数据集指定的键。 |
 | **[!UICONTROL 匹配键]** | 您为查找数据集指定的匹配键。 |
@@ -538,7 +537,7 @@ Select ![筛选器](/help/assets/icons/Filter.svg) **[!UICONTROL 隐藏筛选器
   * 四个可视化摘要图表，显示与上月相比此数据的总变化和百分比变化：
 
     * **[!UICONTROL 核心数据可报告行数]**。 当前月份在过去 13 个月内可用的总行数，以及与上个月相比的百分比变化。 例如，2024 年 2 月 1 日，该数字显示事件时间戳从 2023 年 1 月到 2024 年 1 月的可用行数总数。
-    * **[!UICONTROL 扩展数据容量行]**。 当前月份中 13 个月之前时段内可用的总行数，以及与上个月相比的百分比变化。 例如，2024 年 2 月 1 日，该数字显示事件时间戳早于 2023 年 1 月的可用行数总数。
+    * **[!UICONTROL 扩展数据容量行]**。 当前月份在早于 13 个月的时间段内可用的总行数，以及与上个月相比的百分比变化。 例如，2024 年 2 月 1 日，该数字显示事件时间戳早于 2023 年 1 月的可用行数总数。
     * **[!UICONTROL 每月摄取的行]**。 在计费月份摄取的行，与上月相比具有百分比变化
     * **[!UICONTROL 核心数据量]**。 磁盘上存储的带有本月时间戳的数据总量（以 TB 为单位），以及与上个月相比的变化百分比。
     * **[!UICONTROL 平均行大小]**。 当月每个摄取行使用的平均存储量（以kB为单位），与上月相比具有百分比变化。
@@ -708,7 +707,7 @@ Select ![筛选器](/help/assets/icons/Filter.svg) **[!UICONTROL 隐藏筛选器
 1. 创建自由格式表。
    1. 使用&#x200B;**[!UICONTROL Month]**&#x200B;维度。
    1. 使用&#x200B;**[!UICONTROL 人员]**&#x200B;指标。
-   1. 按数据集应用分段，以按数据集查看业务人员配置文件。
+   1. （可选）按数据集ID应用分段，以查看连接中数据集的业务人员配置文件。
 
 
    ![Workspace项目，用于报告单个连接中的业务人员配置文件](assets/report-bpp-connection.png)
