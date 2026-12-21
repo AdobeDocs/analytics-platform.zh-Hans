@@ -21,7 +21,7 @@ role_v2:
 source-git-commit: f0d52263c41937e480bca0da7f5884c49c3fec11
 workflow-type: tm+mt
 source-wordcount: '1816'
-ht-degree: 1%
+ht-degree: 2%
 ---
 
 # 矩阵概述 {#matrix-overview}
@@ -31,7 +31,7 @@ ht-degree: 1%
 >[!CONTEXTUALHELP]
 >id="cja_matrix_button"
 >title="矩阵"
->abstract="显示来自两个维度的维度项如何根据您选择的量度进行重叠或关联。"
+>abstract="根据您选择的量度，显示两个维度中的维度项如何重叠或相关。"
 
 <!-- markdownlint-enable MD034 -->
 

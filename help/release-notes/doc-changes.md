@@ -55,9 +55,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: e182afd27c3541b9cf06170e75d63b6b3082c724
+source-git-commit: acf1605d9a65fb7b9dde7cd890e3ebfb3acd6274
 workflow-type: tm+mt
-source-wordcount: '7581'
+source-wordcount: '7634'
 ht-degree: 90%
 ---
 
@@ -70,6 +70,7 @@ Customer Journey Analytics 文档自创建以来进行了以下更新。
 | 功能 | 描述 |
 |---|---|
 | **2026年12月** | |
+| 转换和过滤数据 | 添加了[转换和过滤数据](/help/getting-started/transform-filter-data.md)，用于比较Experience Platform和Customer Journey Analytics中转换和过滤数据的选项。 对于每个选项，本文介绍了它在数据流中的位置，它是否影响历史数据和其他Experience Platform应用程序，以及它的优势和限制。 |
 | B2B人员帐户拼接的护栏 | 为每个帐户的可报告行添加了[护栏](/help/technotes/guardrails.md)，并将B2B人员添加到帐户拼接回顾窗口和重播频率。 还删除了重复行并阐明了数据视图护栏的名称。 |
 | 每年每个连接的行数的护栏 | 对于某些数据中心，更新了每年[&#128279;](/help/technotes/guardrails.md#data-transfer-limits)每个连接行数的护栏，上限较高。 |
 | **2026年11月** | |

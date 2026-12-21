@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 16e9418d605faa198af3eea3608ba907d23ae4cc
+source-git-commit: 4b9c0d74867a21ec8a77e007030b15b1325b0fcd
 workflow-type: tm+mt
-source-wordcount: '4343'
+source-wordcount: '4403'
 ht-degree: 14%
 ---
 # 创建数据馈送
@@ -97,8 +97,8 @@ ht-degree: 14%
    | 字段 | 功能 |
    |---------|----------|
    | [!UICONTROL **名称**] | 数据馈送的名称。 名称在所选数据视图中必须是唯一的，长度最多为255个字符。<!--[Learn more](/help/export/analytics-data-feed/df-faq.md#must-feed-names-be-unique)--> |
-   | [!UICONTROL **标记**] | 将任何标记应用到数据馈送以方便分类。<!--You can filter on tags as described in [Filter and search the list of data feeds](/help/export/analytics-data-feed/df-manage-feeds.md#filter-and-search-the-list-of-data-feeds) in [Manage data feeds](/help/export/analytics-data-feed/df-manage-feeds.md).--> |
-   | [!UICONTROL **描述**] | 指定数据馈送的说明（最多500个字符）。 编辑数据馈送时，您添加的描述可见。 |
+   | [!UICONTROL **标记**] | 将任何标记应用到数据馈送以方便分类。 您也可以稍后添加标记，如[标记数据馈送](/help/components/exports/cja-data-feeds/df-manage-feeds.md#tag-a-data-feed)中所述。 |
+   | [!UICONTROL **描述**] | 指定数据馈送的说明（最多500个字符）。 当您[查看数据馈送详细信息](/help/components/exports/cja-data-feeds/df-manage-feeds.md#view-data-feed-details)或[编辑数据馈送](/help/components/exports/cja-data-feeds/df-manage-feeds.md#edit-a-data-feed)时，您添加的描述可见。 |
    | [!UICONTROL **数据视图**] | Select包含要导出数据的数据视图。<p>选择数据视图时，请考虑以下事项：</p> <ul><li>如果为同一数据视图创建了多个数据馈送，则每个数据馈送必须具有不同的列定义。</li><li>可用列的列表取决于所选数据视图所属的登录公司。 如果更改数据视图，则可用列的列表可以更改。 </li></ul> |
 
 1. 选择&#x200B;[!UICONTROL **下一步**]。
@@ -230,6 +230,8 @@ ht-degree: 14%
    | [!UICONTROL **启用清单**] | 选择是否在每次数据馈送传递时附带一个清单文件。 清单文件包含数据馈送中包含的每个文件的信息。 |
 
 1. 选择&#x200B;**[!UICONTROL 保存]**。
+
+   数据馈送已添加到[!UICONTROL 导出]页面的[!UICONTROL 数据馈送]选项卡。 有关如何编辑、停止、暂停、激活、标记和存档数据馈送以及查看其作业历史记录的信息，请参阅[管理数据馈送](/help/components/exports/cja-data-feeds/df-manage-feeds.md)。
 
 ## 了解处理窗口 {#data-feed-processing-window}
 

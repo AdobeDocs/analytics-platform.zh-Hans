@@ -1,6 +1,6 @@
 ---
 title: Customer Journey Analytics产品比较
-description: 比较历程 Analytics报告和导出工具的客户属性，例如Analysis Workspace、Report Builder、完整表格导出、数据馈送、API和MCP。
+description: 比较Customer Journey Analytics报表和导出工具的属性，例如Analysis Workspace、Report Builder、完整表格导出、数据馈送、API和MCP。
 keywords: 点击流；数据馈送；数据馈送；产品比较；Analysis Workspace；Report Builder；完整表导出
 feature: Components
 hold: true
@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Reporting
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
+source-git-commit: 4b9c0d74867a21ec8a77e007030b15b1325b0fcd
 workflow-type: tm+mt
-source-wordcount: '399'
-ht-degree: 43%
+source-wordcount: '411'
+ht-degree: 42%
 ---
 
 # Analytics产品比较
@@ -43,12 +43,12 @@ ht-degree: 43%
 | **应用机器人过滤的位置** <br> [了解详情](/help/data-views/create-dataview.md#segment-settings) | 数据视图 | 数据视图 | 数据视图 | 数据视图 | 数据视图 | 数据视图 | 数据视图 | 数据视图 |
 | **可见的行限制（分页前）** | 400 | 50,000 | 限额为 300 万、3000 万、1.5 亿或 3 亿，具体取决于等级 | 依赖层 | 50,000 | 50,000 | 50,000 | 50,000 |
 | **多个数据视图** | 是，一个项目可以包含来自多个数据视图的数据 | 是，一个项目可以包含来自多个数据视图的数据 | 否，导出只能包含一个数据视图中的数据 | 否，导出只能包含一个数据视图中的数据 | 否，每个查询只能引用一个数据视图 | 否，每个查询只能引用一个数据视图 | 否，每个查询只能引用一个数据视图 | 是，如果用户提示 |
-| **维度列数** | 最多5个 | ? | 最多10 | 无限制 | 最多5个 | ? | ? | ? |
-| **量度列数** | ? | ? | 最多10 | 无限制 | ? | ? | ? | ? |
+| **维度列数** | 最多5个 | ? | 最多10 | 无限制，适用于[支持的维度](/help/components/exports/cja-data-feeds/df-components.md#unsupported-dimensions) | 最多5个 | ? | ? | ? |
+| **量度列数** | ? | ? | 最多10 | 无限制，适用于[支持的指标](/help/components/exports/cja-data-feeds/df-components.md#unsupported-metrics) | ? | ? | ? | ? |
 | **区段划分** <br> [了解详情](/help/components/segments/seg-overview.md) | 是 | 是 | 是 | 是，具有[限制](/help/components/exports/cja-data-feeds/df-segmentation.md) | 是 | 是 | 是 | 是 |
 | **计算指标** <br> [了解详情](/help/components/calc-metrics/calc-metr-overview.md) | 是 | 是 | 是，具有[限制](/help/analysis-workspace/export/export-cloud.md#calculated-metric-functions-support) | 否 | 是 | 是 | 是 | 是 |
 | **派生字段** <br> [了解详情](/help/data-views/derived-fields/derived-fields.md) | 是 | 是 | 是 | 是 | 是 | 是 | 是 | 是 |
-| **归因** <br> [了解详情](/help/analysis-workspace/attribution/overview.md) | 是 | 有限制 | 是，具有[限制](/help/analysis-workspace/export/export-cloud.md#attribution-behavior) | 否 | 是 | 是 | 是 | 是 |
+| **归因** <br> [了解详情](/help/analysis-workspace/attribution/overview.md) | 是 | 有限制 | 是，具有[限制](/help/analysis-workspace/export/export-cloud.md#attribution-behavior) | 否<p>应用数据视图持久性设置。</p> | 是 | 是 | 是 | 是 |
 | **计划提交** | 是 | 是 | 是 | 是 | – | – | – | – |
 | **提交目标** | 电子邮件 | 电子邮件 | Amazon S3、Azure RBAC、Azure SAS、GCP | Amazon S3、Azure RBAC、Azure SAS、GCP | – | – | – | — |
 

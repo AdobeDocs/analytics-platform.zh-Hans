@@ -126,7 +126,7 @@ ht-degree: 74%
 >[!CONTEXTUALHELP]
 >id="cja-enable-data-insights-data-view"
 >title="为 Data Insights 代理启用"
->abstract="此选项可启用与 Data Insights 代理一起使用的数据视图。 Data Insights 代理是一款生成式 AI 对话代理，可帮助您通过文本提示快速分析数据。 它使用来自数据视图的组件和您的实际数据在 Analysis Workspace 中构建相关的可视化图表。"
+>abstract="此选项可启用与 Data Insights 代理一起使用的数据视图。 Data Insights 代理是一款生成式 AI 对话代理，可帮助您通过文本提示快速分析数据。 它使用您数据视图中的组件和您的实际数据，在 Analysis Workspace 中构建相关的可视化图表。"
 
 <!-- markdownlint-enable MD034 -->
 

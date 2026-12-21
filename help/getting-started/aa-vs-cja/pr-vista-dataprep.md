@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Reporting
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: ff8dd2ce69882beaf23249929b0a3803dbec3550
+source-git-commit: 2da1c7c78e46205bb143a287e7d24431deb76af7
 workflow-type: tm+mt
-source-wordcount: '632'
-ht-degree: 92%
+source-wordcount: '629'
+ht-degree: 90%
 ---
 # 处理规则、VISTA 和分类与数据准备
 
@@ -43,7 +43,7 @@ Adobe Analytics [处理规则和 VISTA 规则](https://experienceleague.adobe.co
 
 ## 使用数据准备进一步转换 {#data-prep}
 
-Adobe Analytics 收集并存储的数据可以通过处理规则或 VISTA 规则或同时使用两者进行转换。 但随后通过 Analytics Source Connector 转发到 Platform 的报告包可能会再次使用数据准备进行转换。 这可以用于许多目的：
+Adobe Analytics 收集并存储的数据可以通过处理规则或 VISTA 规则或同时使用两者进行转换。 但随后通过 Analytics Source Connector 转发到 Platform 的报告包可能会再次使用数据准备进行转换。 这可用于多种目的：
 
 * **解决 Customer Journey Analytics 和/或 RTCDP 中使用的报告包之间的架构差异。** 例如，报告包 A 将 `eVar1` 定义为“搜索词”，报告包 B 将 `eVar2` 定义为“搜索词”。 您可以使用数据准备功能将两个不同的 eVar 映射到一个公共字段中，该字段包含来自两个 eVar 的数据。 这使得在 [Customer Journey Analytics 连接](/help/connections/overview.md)中或在 [Real-time Customer Data Platform](https://experienceleague.adobe.com/docs/platform-learn/tutorials/application-services/rtcdp/understanding-the-real-time-customer-data-platform.html?lang=zh-Hans) 中能够[合并具有不同架构的报告包。](https://experienceleague.adobe.com/docs/analytics-platform/using/cja-usecases/combine-report-suites.html?lang=zh-Hans)
 * **将 `eVars` 字段映射到语义上有意义的名称**。 通过 Analytics Source Connector 的 `eVars` 和 `props` 被映射到 _\_ experience.analytics.customDimensions.eVars.eVar1_ 等字段。 数据准备可用于将 `eVar` 和 `prop` 字段映射到名称对用户更有意义或与来自其他数据源的名称相匹配的新字段。 （这也可以通过其他方式实现，例如重命名 [Customer Journey Analytics 数据视图](/help/data-views/create-dataview.md)中的字段。）

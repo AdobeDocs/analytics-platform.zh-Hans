@@ -32,10 +32,10 @@ topic_v2:
     internal-label: Reporting
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 388edf58e0950e0d018ce08b2aa2d0a562252c5a
+source-git-commit: acf1605d9a65fb7b9dde7cd890e3ebfb3acd6274
 workflow-type: tm+mt
-source-wordcount: '1373'
-ht-degree: 58%
+source-wordcount: '1417'
+ht-degree: 56%
 ---
 # 比较 Adobe Analytics 和 Customer Journey Analytics 的数据处理
 
@@ -51,6 +51,8 @@ ht-degree: 58%
 相比之下，Customer Journey Analytics设计为在组织和存储数据之前只需最少的前期收集时间处理。 Customer Journey Analytics的底层架构设计用于在报告时处理存储的数据。 Customer Journey Analytics不仅在Analysis Workspace中提供了强大的报表时间处理功能。 通过定义数据视图中的[组件](/help/data-views/component-settings/overview.md)和[派生字段](/help/data-views/derived-fields/derived-fields.md)，还可以使用其他报表时间处理功能。
 
 ![Customer Journey Analytics 报告时处理](../assets/cja-processing.png)
+
+有关从Experience Platform转换和过滤数据过程中所用数据的所有选项与报表的比较，请参阅[转换和过滤数据](/help/getting-started/transform-filter-data.md)。
 
 了解各种报表功能的数据处理差异，有助于了解哪些量度在哪里可用以及它们存在差异的可能原因。
 
@@ -94,6 +96,6 @@ Adobe Analytics和Customer Journey Analytics执行的数据处理步骤以及这
 | Adobe Analytics [高级归因功能](https://experienceleague.adobe.com/zh-hans/docs/analytics/analyze/analysis-workspace/attribution/overview) | <ul><li>处理规则</li><li>VISTA 规则</li><li>访问的定义（见注释）</li><li>Cross-Device Analytics（见注释）</li></ul> | <ul><li>点击级别的营销渠道规则（见注释）</li><li>访问级别的营销渠道规则（见注释） 归因逻辑</li><li>区段逻辑</li><li>计算量度</li></ul> |  | <ul><li>跨设备分析需要使用具有报表时间处理的虚拟报表包。</li><li>核心Analytics中的高级归因功能使用在报告时完全派生的营销渠道（即派生的中间值）。</li><li>高级归因功能使用处理时间访问定义，但在报表时间处理虚拟报表包中使用时除外。</li></ul> |
 | 具有[报告时处理](https://experienceleague.adobe.com/zh-hans/docs/analytics/components/virtual-report-suites/vrs-report-time-processing)的 Adobe Analytics 虚拟报告包 | <ul><li>处理规则</li><li>VISTA 规则</li><li>[跨设备分析](https://experienceleague.adobe.com/zh-hans/docs/analytics/components/cda/overview)</li></ul> | <ul><li>访问的定义</li><li>属性逻辑</li><li>区段逻辑</li><li>计算量度</li><li>其他虚拟报告包报告时处理设置</li></ul> | <ul><li>点击级别的营销渠道规则</li><li>访问级别的营销渠道规则</li></ul> | <ul><li>请参阅虚拟报告包报告时处理[文档](https://experienceleague.adobe.com/zh-hans/docs/analytics/components/virtual-report-suites/vrs-report-time-processing)。</li></ul> |
 | Adobe Experience Platform 数据湖中基于数据集的 [Analytics Source Connector](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/sources/connectors/adobe-applications/analytics) | <ul><li>处理规则</li><li>VISTA 规则</li><li>点击级别的营销渠道规则</li><li>基于字段的拼接（参见注释）</li></ul> |   | <ul><li>[访问级别的营销渠道规则](https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-usecases/aa-data/marketing-channels)</li><li>访问逻辑</li><li>属性逻辑</li><li>区段逻辑</li></ul> | <ul><li>应用您自己的区段逻辑和计算量度</li><li>基于字段的拼接除了由 Analytics 源连接器创建的数据集之外，还会创建一个单独的拼接数据集。</li></ul> |
-| [Customer Journey Analytics](https://experienceleague.adobe.com/cn/docs/analytics-platform/using/cja-landing) 报告 | <ul><li>作为 Adobe Experience Platform 数据收集的一部分实施</li></ul> | <ul><li>会话定义</li><li>[数据视图](https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-dataviews/data-views)设置<li>属性逻辑</li><li>计算量度</li><li>区段逻辑</li></ul> | <ul><li>访问级别的营销渠道规则</li></ul> | <ul><li>使用拼合的数据集以利用跨渠道分析。</li></ul> |
+| [Customer Journey Analytics](https://experienceleague.adobe.com/cn/docs/analytics-platform/using/cja-landing) 报告 | <ul><li>作为 Adobe Experience Platform 数据收集的一部分实施</li></ul> | <ul><li>会话定义</li><li>[数据视图](https://experienceleague.adobe.com/zh-hans/docs/analytics-platform/using/cja-dataviews/data-views)设置<li>属性逻辑</li><li>计算量度</li><li>区段逻辑</li></ul> | <ul><li>访问级别的营销渠道规则</li></ul> | <ul><li>使用拼合的数据集以利用跨渠道分析。</li></ul><p>有关转换和筛选数据的所有可用选项的详细信息，请参阅[转换和筛选数据](/help/getting-started/transform-filter-data.md)。</p> |
 
 {style="table-layout:auto"}

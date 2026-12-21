@@ -170,7 +170,7 @@ B2B人员与帐户拼合使用以下操作可防止忽略且不摄取事件：
 
 >[!CONTEXTUALHELP]
 >id="connection_b2b_stitching_person_to_account_dataset"
->title="人员到帐户数据集"
+>title="人员到帐户的映射数据集"
 >abstract="选择用于将人员 ID 映射到帐户 ID 的查找数据集。"
 
 >[!CONTEXTUALHELP]
@@ -201,7 +201,7 @@ B2B人员与帐户拼合使用以下操作可防止忽略且不摄取事件：
 
 1. 请确保选择要在B2B连接中使用的&#x200B;**[!UICONTROL 可选容器]**。 将B2B人员保存到帐户拼接配置后，就无法修改这些容器的选择。
 
-1. 选择&#x200B;**[!UICONTROL 打开B2B拼接配置]**。
+1. Select **[!UICONTROL 打开B2B拼接配置]**。
 
    ![B2B帐户标题配置](../assets/b2b-account-stitching-configuration.png)
 
@@ -215,13 +215,13 @@ B2B人员与帐户拼合使用以下操作可防止忽略且不摄取事件：
 
    1. 配置&#x200B;**[!UICONTROL 人员]**&#x200B;部分：
 
-      * 为您的报表选择最相关的人员身份命名空间，如电子邮件。 任何启用了人员到帐户拼合的事件数据集都会将永久人员ID提升到此人员标识符命名空间。 此字段为必填字段。
+      * Select是与您的报表最相关的人员身份命名空间，例如电子邮件。 任何启用了人员到帐户拼合的事件数据集都会将永久人员ID提升到此人员标识符命名空间。 此字段为必填字段。
 
    1. 在&#x200B;**[!UICONTROL Person to Account]**&#x200B;下配置&#x200B;**[!UICONTROL 帐户]**&#x200B;部分。
 
       | 字段 | 必需 | 描述 |
       |---|:---:|---|
-      | **[!UICONTROL 个人到帐户数据集]** | ![必需](/help/assets/icons/Required.svg) | 选择将人员映射到帐户的查找（记录或非时间序列数据集）。 |
+      | **[!UICONTROL 个人到帐户数据集]** | ![必需](/help/assets/icons/Required.svg) | Select可将人员映射到帐户的查找（记录或非时间序列数据集）。 |
       | **[!UICONTROL 人员 ID]** | ![必需](/help/assets/icons/Required.svg) | 选择数据集中包含人员 ID 的字段。 此字段的命名空间可以与选定的人员标识符命名空间不同或相同。 如果两者不同，就需要在身份标识图中将这两个命名空间关联在一起。  该字段必须标记为标识，并且不能与&#x200B;**[!UICONTROL 帐户ID]**&#x200B;字段或&#x200B;**[!UICONTROL 映射创建时间]**&#x200B;字段相同。 字段的完整路径显示在字段下方。 |
       | **[!UICONTROL 帐户 ID]** | ![必需](/help/assets/icons/Required.svg) | 选择数据集中包含唯一帐户标识符值的字段。 启用了“人员到帐户”拼接的任何事件数据集的行中都会提供帐户 ID 信息。 该字段不能与&#x200B;**[!UICONTROL 人员ID]**&#x200B;字段或&#x200B;**[!UICONTROL 映射创建时间]**&#x200B;字段相同。 字段的完整路径显示在字段下方。 |
       | **映射创建时间** | | 或者，也可以选择“人员到帐户”映射的创建日期和时间的字段。 适合某个人在一段时间内切换多个帐户的情况。<br/><br/>**示例**（当选择&#x200B;**update_date**&#x200B;字段时）：<table><thead><tr><th>update_date</th><th>人员</th><th>account</th></tr></thead><tbody><tr><td>20260401</td><td>a@b.com</td><td>Apple</td></tr><tr><td>20260501</td><td>a@b.com</td><td>Adobe</td></tr></tbody></table><ul><li>对于2026年5月1日之前在&#x200B;**[!UICONTROL update_date]**&#x200B;字段中具有时间戳的所有事件： a@b.com已映射到Apple。</li><li>对于2026年5月1日或之后在&#x200B;**[!UICONTROL update_date]**&#x200B;字段中具有时间戳的所有事件： a@b.com已映射到Adobe。</li></ul>未指定映射时间时，将使用词典第一帐户。 当两个不同的帐户名称具有完全相同的&#x200B;**[!UICONTROL update_date]**&#x200B;值并且指定了映射创建时间时，也会使用此相同的算法。 |
@@ -230,7 +230,7 @@ B2B人员与帐户拼合使用以下操作可防止忽略且不摄取事件：
       >
       >如果在加载字段选项时发生错误，下拉菜单将显示为空，并且每个受影响的字段下方会显示一个错误指示符。 请验证您的数据集架构并重试。
 
-   1. 选择&#x200B;**[!UICONTROL 保存]**&#x200B;以关闭&#x200B;**[!UICONTROL B2B拼接配置]**&#x200B;对话框并返回连接设置。
+   1. Select **[!UICONTROL 保存]**&#x200B;以关闭&#x200B;**[!UICONTROL B2B拼接配置]**&#x200B;对话框并返回连接设置。
 
    1. **[!UICONTROL _未保存的更改_]**&#x200B;指示器显示在&#x200B;**打开B2B拼接配置**&#x200B;按钮旁边，直到您[保存](#save)连接。
 
